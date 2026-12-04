@@ -4,9 +4,9 @@ uid: ""
 title: "A world's copy runs anywhere: each fleet machine makes, every night, a self-contained zip of each world it serves"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-10-10T12:00:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-156"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-10T12:00:00+02:00"
 paths: [principles/PRI-012-what-is-yours-stays-with-you.md, system/]
 related: ["MIS-156", "MIS-160", "ADR-069", "PRI-012"]

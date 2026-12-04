@@ -4,9 +4,9 @@ uid: ""
 title: "Shelve the principles by company section and drop the drawer strip"
 type: mission
 status: done
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-29T09:25:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -22,7 +22,7 @@ completed: "2026-10-29T09:25:00Z"
 started: "2026-10-25T15:30:00Z"
 in_review_at: "2026-10-25T16:20:00Z"
 context: "2026-10-25T15:30:00Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 paths: ["web/src/lib/corpus.ts", "web/src/pages/[series].astro", "machine/scripts/test/standards-index.test.mjs"]
 related: ["STD-030", "STD-007", "PRI-001"]
 ---

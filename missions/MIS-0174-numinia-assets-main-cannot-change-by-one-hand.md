@@ -4,9 +4,9 @@ uid: ""
 title: "numinia-assets' main cannot change by one hand: one approval from someone other than the last pusher, stale approvals dismissed, the CI check required, no bypass"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-12T16:58:38+02:00"
-updated: "2026-10-12T16:58:38+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -19,7 +19,7 @@ executor: human
 assigned_to: null
 completed: null
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T16:58:38+02:00"
 paths: [standards/STD-015-engineering-checks.md]
 related: ["MIS-173"]

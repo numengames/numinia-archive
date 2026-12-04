@@ -4,9 +4,9 @@ uid: ""
 title: "Bring the seven selling procedures into force"
 type: mission
 status: done
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-15T12:21:57Z"
-updated: "2026-10-25T18:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Sales and partners"
@@ -20,7 +20,7 @@ assigned_to: "ursa"
 completed: "2026-10-15T12:33:24Z"
 
 started: "2026-10-15T12:21:57Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-15T12:21:57Z"
 in_review_at: "2026-10-15T12:26:21Z"
 depends_on: ["MIS-192"]

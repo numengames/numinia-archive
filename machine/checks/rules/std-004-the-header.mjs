@@ -68,15 +68,16 @@ const RETIRED = {
   type_execution: 'renamed to executor, with values agent · human · hybrid: biological agent is a hazard in safety law',
   ratified_by: 'renamed to approved_by: document control says approval; treaties are ratified',
   freeze_reason: 'renamed to hold_reason with the state on-hold: the board word for a paused card',
+  requires_oracle_approval: 'renamed to requires_owner_approval: the header speaks the plain word, and the owner field says whose approval',
 };
 
 /* HDR-033..038: the closed vocabularies of the header, held by STD-001. Each
    drifted the same three ways before it was enforced: a Spanish value, a
    lowercase variant, a template comment glued to the value. */
-const VOCAB = {
+export const VOCAB = {
   guild: ['Sentinels', 'Alchemists', 'Exegetes', 'Procurators'],
   executor: ['agent', 'human', 'hybrid'],
-  visibility: ['public', 'restricted-oracle'],
+  visibility: ['public', 'restricted'],
   section: ['Strategy and governance', 'Products and services', 'Brand and marketing', 'Sales and partners', 'Operations', 'People and culture', 'Finance', 'Legal and compliance', 'Technology', 'Knowledge and quality'],
   priority: ['critical', 'high', 'medium', 'low'],
   effort: ['XS', 'S', 'M', 'L', 'XL'],

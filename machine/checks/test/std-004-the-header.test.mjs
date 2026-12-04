@@ -13,8 +13,9 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { parseFM } from '../../scripts/lib/frontmatter.mjs';
-import { run, meta } from '../rules/std-004-the-header.mjs';
+import { run, meta, VOCAB } from '../rules/std-004-the-header.mjs';
 
 const GOOD = {
   id: 'DBT-900', title: 'T', type: 'documentation', status: 'active', version: '0.1.0',
@@ -128,6 +129,28 @@ test('HDR-030 / HDR-031: a field in no ring; a retired field', () => {
 
 test('HDR-032: TBA with no owning mission', () => {
   assert.deepEqual(one({ ...GOOD, section: 'TBA' }), ['HDR-032']);
+});
+
+test('HDR-031 / HDR-035: the header speaks the plain word (owner approval, restricted)', () => {
+  const mission = { ...GOOD, id: 'MIS-0900', type: 'mission', status: 'todo' };
+  const rel = 'missions/MIS-0900-a.md';
+  assert.deepEqual(one({ ...mission, requires_owner_approval: true }, rel), []);
+  assert.deepEqual(one({ ...mission, requires_oracle_approval: true }, rel), ['HDR-031']);
+  assert.deepEqual(one({ ...GOOD, visibility: 'restricted' }), []);
+  assert.deepEqual(one({ ...GOOD, visibility: 'restricted-oracle' }), ['HDR-035']);
+});
+
+test('HDR-033..038: the check\'s closed lists are the standard\'s, word for word', () => {
+  // Two copies of a list drift one value at a time; this ties them.
+  const std = readFileSync(new URL('../../../standards/STD-004-the-header.md', import.meta.url), 'utf8');
+  const table = std.slice(std.indexOf('### Vocabularies'), std.indexOf('### Status lifecycles'));
+  for (const field of ['guild', 'executor', 'visibility', 'priority', 'effort', 'weight']) {
+    const row = table.split('\n').find((l) => l.startsWith(`| \`${field}\` |`));
+    assert.ok(row, `STD-004 has a Vocabularies row for ${field}`);
+    const values = row.split('|')[2].split(' — ')[0];
+    const words = [...values.matchAll(/`([^`]+)`/g)].map((m) => m[1]);
+    assert.deepEqual(words, VOCAB[field], `${field}: the check and STD-004 list the same values`);
+  }
 });
 
 test('HDR-033..038: closed vocabularies, template comment stripped', () => {

@@ -4,9 +4,9 @@ uid: ""
 title: "Bring joining and leaving into force"
 type: mission
 status: done
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-15T12:34:02Z"
-updated: "2026-10-25T18:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "People and culture"
@@ -20,7 +20,7 @@ assigned_to: "ursa"
 completed: "2026-10-15T12:44:45Z"
 
 started: "2026-10-15T12:34:02Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-15T12:34:02Z"
 in_review_at: "2026-10-15T12:34:44Z"
 paths: [procedures/PRO-015-joining.md, procedures/PRO-024-leaving.md, AGENTS.md, machine/scripts/test/regime.test.mjs]

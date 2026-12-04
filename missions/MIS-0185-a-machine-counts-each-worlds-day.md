@@ -4,9 +4,9 @@ uid: ""
 title: "A machine counts each world's day by state and size, keeps 35 days of it, and gives each day to the till on a signed read"
 type: mission
 status: todo
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T14:17:50+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 parent_mission: "MIS-169"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md, decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md]
 related: ["ADR-070", "MIS-169", "MIS-162", "MIS-163", "MIS-167", "MIS-172", "MIS-178", "MIS-181", "SYS-014"]

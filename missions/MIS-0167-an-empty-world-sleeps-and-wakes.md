@@ -4,9 +4,9 @@ uid: ""
 title: "An empty world sleeps and wakes when someone arrives: the machine stops a world left empty and brings it back for its first visitor, who waits a few seconds"
 type: mission
 status: on-hold
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-10-12T13:11:36+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-162", "MIS-163"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T13:04:00+02:00"
 hold_reason: "The Oracle parked it on 2026-10-12 until a machine holds more worlds than room; MIS-163 refusing a Start for lack of room is the signal to open it."
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md]

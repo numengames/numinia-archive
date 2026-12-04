@@ -4,9 +4,9 @@ uid: ""
 title: "Split the living pieces into two procedures and bring both into force"
 type: mission
 status: done
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-25T11:34:00Z"
-updated: "2026-10-25T18:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -22,7 +22,7 @@ completed: "2026-10-25T11:51:31Z"
 started: "2026-10-25T11:34:00Z"
 in_review_at: "2026-10-25T12:45:00Z"
 context: "2026-10-25T11:34:00Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 paths: [procedures/PRO-022-building-the-living-pieces.md, standards/STD-023-design-values.md, designs/DES-011-book-and-veil.md, procedures/PRO-014-producing-a-design-piece.md]
 related: ["PRO-022", "PRO-014", "PRO-023", "STD-007", "STD-023"]
 ---

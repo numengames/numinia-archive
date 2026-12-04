@@ -17,11 +17,11 @@ completed: null
 # REGISTRO — not consumed by the build, but every document in this archive
 # carries them (`STD-024`).
 type: mission
-version: "1.0.4"
+version: "1.0.5"
 created: "2026-09-02T15:10:00Z"
 created_source: "git:db37686"
 created_confidence: exact
-updated: "2026-10-05T10:38:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 tags: [debt, security, dependencies, dependabot, triage, DBT-007]
@@ -29,7 +29,7 @@ license: "CC0-1.0"
 
 # OPCIONALES
 depends_on: []
-requires_oracle_approval: false
+requires_owner_approval: false
 paths:
   - debt/DBT-007-dependabot-advisories-untriaged.md
   - package.json

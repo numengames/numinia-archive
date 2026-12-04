@@ -4,9 +4,9 @@ uid: ""
 title: "The norms follow the pay-per-use decision: prices without VAT for companies, the tariff instead of a price typed in the record, the account with teams and the till, team roles apart from ranks, and the offer record in test"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T08:24:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 parent_mission: "MIS-169"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 paths: [standards/STD-033-every-charge-delivers-something.md, procedures/PRO-020-putting-something-on-sale.md, system/SYS-008-the-account.md, standards/STD-003-platform-ranks.md]
 related: ["ADR-070", "MIS-169", "MIS-188", "STD-033", "PRO-020", "SYS-008", "STD-003", "STD-036", "OPS-014", "OPS-016"]

@@ -4,9 +4,9 @@ uid: ""
 title: "Small weaknesses the first security audit of the sites found"
 type: documentation
 status: active
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T20:42:00+02:00"
-updated: "2026-10-13T20:42:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -15,7 +15,7 @@ license: "CC-BY-4.0"
 severity: low
 severity_reason: "none of the rows lets anyone in or reads anyone's data; one may leave a visitor's own contact details in a URL, the rest are hardening left undone"
 detected: "2026-10-13T15:22:00+02:00"
-visibility: "restricted-oracle"
+visibility: "restricted"
 visibility_reason: "it names weak points of the live sites; PRO-036 asks that a weakness be written up publicly only once it is closed"
 opened_by: "ursa"
 related: ["PRO-036", "STD-022"]

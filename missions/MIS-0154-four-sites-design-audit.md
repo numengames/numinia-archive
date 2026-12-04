@@ -12,15 +12,15 @@ assigned_to: null
 completed: null
 
 type: mission
-version: "0.1.4"
+version: "0.1.5"
 created: "2026-09-24T17:00:00+02:00"
-updated: "2026-10-05T10:38:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 tags: [design-system, audit, web, day-night, four-sites]
 license: "CC0-1.0"
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-09-24T17:10:00+02:00"
 paths: [standards/STD-008-design-tokens.md, standards/STD-023-design-values.md, designs/DES-009-web-pieces.md, standards/STD-032-the-design-system.md]
 ---

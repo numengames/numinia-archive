@@ -4,9 +4,9 @@ uid: ""
 title: "The archive names its own things with the industry's words"
 type: adr
 status: draft
-version: "0.1.1"
+version: "0.2.0"
 created: "2026-10-03T20:30:00+02:00"
-updated: "2026-10-03T22:00:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 guild: "Alchemists"
@@ -85,7 +85,11 @@ the source; the sentence "sources are left out on purpose" is withdrawn.
 
 The words of the narrative layer (mission, guild, rank, adventure, Oracle)
 are not house words for structures: they are the Numinia stop of the dial,
-translated to the business word by `STD-030`, and they stay.
+translated to the business word by `STD-030`, and they stay — in the text
+and on the dial, not in the header. Tools and other organisations read the
+header, so its field names and closed values are the business stop (the
+Oracle, 2026-12-04; `STD-004`). `guild` keeps its four values until each
+has a business word.
 
 The cuts, in order:
 
@@ -96,9 +100,11 @@ The cuts, in order:
 | 3 | `canon/` → `principles/`, `type: seminal` → `principle`, prefix `CAN-` → `PRI-` | 14 |
 | 4 | `blueprints/` → `designs/`, `type: blueprint` → `design`, prefix `BLU-` → `DES-` (not `DSN-`, as first written: `DSN-NNN` is the rule-ID family of `STD-008`, sixteen rules cited in five standards, a procedure, a mission and a report; a prefix that is also a rule family makes `DSN-007` two things) | 12 |
 | 5 | `machine/guards/` → `machine/checks/`, `npm run guards` → `npm run checks` | none public |
+| 6 | the header in business words: `requires_oracle_approval` → `requires_owner_approval`; `visibility: restricted-oracle` → `restricted`; `guild` stays, the open case | no |
 
 Binds from the merge of each cut. `STD-001`, `STD-004` and `STD-026` are
-active; their changes are the Oracle's, by his decision of 2026-10-03.
+active; their changes are the Oracle's, by his decision of 2026-10-03, and
+for cut 6 by his decision of 2026-12-04.
 
 ---
 

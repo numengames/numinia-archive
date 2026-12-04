@@ -4,9 +4,9 @@ uid: ""
 title: "Make the public pages of the four sites work at phone width"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-31T11:00:00Z"
-updated: "2026-10-31T11:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "talos"
 owner: "oracle"
 section: "Technology"
@@ -22,7 +22,7 @@ executor: agent
 assigned_to: "ursa"
 completed: null
 
-requires_oracle_approval: true
+requires_owner_approval: true
 paths: ["machine/tools/check-responsive.mjs", "web/package.json", ".github/workflows/ci.yml"]
 related: ["MIS-0203", "MIS-0237", "MIS-0239", "MIS-0260"]
 context: "2026-10-31T11:00:00Z"

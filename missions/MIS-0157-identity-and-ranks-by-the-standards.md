@@ -4,9 +4,9 @@ uid: ""
 title: "Bring numinia.com's sign-in, sessions, ranks and bans up to published industry standards, and make its code keep STD-003"
 type: mission
 status: todo
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-09T20:02:00+02:00"
-updated: "2026-10-09T20:52:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -19,7 +19,7 @@ executor: hybrid
 assigned_to: null
 completed: null
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-09T20:02:00+02:00"
 paths: [standards/STD-003-platform-ranks.md, decisions/, system/, debt/]
 related: ["STD-003", "PRI-015", "PRO-034", "PRO-036", "SYS-013"]

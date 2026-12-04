@@ -22,7 +22,7 @@ severity_reason: "what the severity is measured against"
 # nobody recorded is 09:00 Madrid time (OPS-022)
 detected: "YYYY-MM-DDTHH:MM:SS+02:00"
 # debt/ publishes ONLY with visibility: public. Absent means invisible on the web.
-visibility: "restricted-oracle"
+visibility: "restricted"
 visibility_reason: "why this entry is not public"
 
 # OPTIONAL — use when they apply, omit without guilt.

@@ -4,9 +4,9 @@ uid: ""
 title: "The Worlds room shows machines, copies and owners: an owner sees and downloads their own worlds, the Oracle sees all"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-10-10T12:00:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-156", "MIS-158"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-10T12:00:00+02:00"
 paths: [standards/STD-003-platform-ranks.md, decisions/ADR-069-a-world-has-a-card-an-order-and-a-key-each-in-its-place.md]
 related: ["MIS-156", "MIS-158", "MIS-160", "MIS-157", "ADR-069", "STD-003"]

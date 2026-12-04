@@ -4,9 +4,9 @@ uid: ""
 title: "Split the opportunity record into three one-page standards"
 type: mission
 status: done
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-15T10:30:03Z"
-updated: "2026-10-25T18:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Sales and partners"
@@ -21,7 +21,7 @@ completed: "2026-10-15T10:46:51Z"
 
 in_review_at: "2026-10-15T10:31:34Z"
 started: "2026-10-15T10:30:03Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-15T10:30:03Z"
 paths: [standards/STD-039-an-opportunity-has-a-record.md, machine/packages/sales-kit/pipeline.mjs, designs/DES-016-one-question-per-standard.md]
 related: ["STD-039", "STD-038", "STD-035", "DES-016", "PRO-029", "PRO-030", "PRO-021"]

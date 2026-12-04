@@ -4,9 +4,9 @@ uid: ""
 title: "A person has a personal account and can create teams: four roles, invitations by email that expire in seven days, and each role does only what its row allows"
 type: mission
 status: todo
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-15T10:48:49+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177"]
-requires_oracle_approval: false
+requires_owner_approval: false
 context: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md, standards/STD-003-platform-ranks.md]
 related: ["ADR-070", "ADR-071", "STD-051", "STD-052", "MIS-169", "MIS-177", "MIS-180", "MIS-181", "MIS-157", "STD-003", "SYS-015"]

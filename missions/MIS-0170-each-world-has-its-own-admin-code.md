@@ -4,9 +4,9 @@ uid: ""
 title: "Each world has its own admin code, and an Oracle changes it with one signature: a client's code opens the client's world and nothing else"
 type: mission
 status: done
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-12T16:48:26+02:00"
-updated: "2026-10-27T02:30:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: "2026-10-27T02:30:00Z"
 
 depends_on: []
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T16:48:26+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md, debt/DBT-025-the-worlds-fleet-runs-on-unreviewed-shortcuts.md]
 in_review_at: "2026-10-12T22:13:00+02:00"

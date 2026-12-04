@@ -36,7 +36,9 @@ export const RING3 = {
     // the industry's words — ISO/IEC 22989 says human, Kanban says on hold.
     'completed', 'executor', 'hold_reason', 'in_review_at',
     'depends_on', 'parent_mission', 'sub_missions', 'blocked_by',
-    'requires_oracle_approval', 'human_approval_score', 'paths', 'context',
+    // requires_oracle_approval → requires_owner_approval (2026-12-04): the
+    // header speaks the plain word; whose approval is the `owner` field's.
+    'requires_owner_approval', 'human_approval_score', 'paths', 'context',
     'divergence_log',
     // registered 2026-08-30 (final sweep): notes on origin and series
     // metadata that were always written, never registered (STD-004 Ring 3)

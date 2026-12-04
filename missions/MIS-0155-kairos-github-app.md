@@ -4,9 +4,9 @@ uid: ""
 title: "Give Kairos its own GitHub App, installed on the feed only, and take the feed out of Ursa's"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-07T21:57:34+02:00"
-updated: "2026-10-07T21:57:34+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -19,7 +19,7 @@ executor: hybrid
 assigned_to: null
 completed: null
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-07T21:57:34+02:00"
 paths: [agents/kairos/, procedures/PRO-035-watching-for-opportunities.md]
 ---

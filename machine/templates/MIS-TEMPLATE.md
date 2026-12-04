@@ -47,7 +47,7 @@ completed: null
 # depends_on: ["MIS-NNN"]           # missions that must land first
 # blocked_by: "MIS-NNN"
 # parent_mission: "MIS-NNN"         # when this is a phase of a larger mission
-# requires_oracle_approval: false   # true when the mission leaves the system
+# requires_owner_approval: false    # true when the mission leaves the system
 # context: "YYYY-MM-DDTHH:MM:SS+02:00" # when the premise was last checked
 # paths: []                         # repo paths to start from — a hint, not a fence
 # hold_reason: "why this is on hold"

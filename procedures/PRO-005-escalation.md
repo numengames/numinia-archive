@@ -4,11 +4,11 @@ uid: ""
 title: "Escalating to the Oracle"
 type: procedure
 status: active
-version: "3.2.0"
+version: "3.2.1"
 created: "2026-04-06T18:48:56Z"
 created_source: "git:84a9f71"
 created_confidence: exact
-updated: "2026-10-15T10:12:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "nimrod"
 owner: "oracle"
 section: "Strategy and governance"
@@ -40,7 +40,7 @@ SPDX-License-Identifier: CC0-1.0
 
 Any of: a mission contradicts the principles (`PRE-003`); the decision exceeds
 the agent's rank (`AUT-065`); the agent is blocked; a possible security
-issue; `requires_oracle_approval: true`; doubt about whether an act is
+issue; `requires_owner_approval: true`; doubt about whether an act is
 appropriate (`AUT-010`). A matter of taste is not a trigger: a preference
 does not stop the work, so do not escalate it as if it did. The cost of a
 wrong escalation is a message; the cost of a wrong autonomous decision is

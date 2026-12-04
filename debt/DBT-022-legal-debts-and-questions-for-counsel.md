@@ -4,9 +4,9 @@ uid: ""
 title: "Legal debts and questions for counsel"
 type: documentation
 status: active
-version: "0.8.0"
+version: "0.8.1"
 created: "2026-09-29T18:00:00+02:00"
-updated: "2026-10-18T14:40:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 guild: "Procurators"
@@ -16,7 +16,7 @@ license: "CC-BY-4.0"
 severity: high
 severity_reason: "the four sites publish legal texts that do not describe what the sites do, and numinia.com is about to sell to consumers without consumer terms"
 detected: "2026-09-29T15:20:00+02:00"
-visibility: "restricted-oracle"
+visibility: "restricted"
 visibility_reason: "working list for the Oracle and the company's lawyers (ATH21); it names gaps a reader could mistake for commitments"
 opened_by: "ursa"
 related: ["DES-017", "LEG-001", "LEG-002", "LEG-003", "LEG-004", "PRO-021", "STD-048", "STD-049", "ADR-070", "MIS-169", "DBT-026"]

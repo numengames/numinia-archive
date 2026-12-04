@@ -13,18 +13,18 @@ started: null
 completed: null
 
 type: mission
-version: "1.2.5"
+version: "1.2.6"
 created: "2026-08-18T14:47:39Z"
 created_source: "git:b91848e"
 created_confidence: exact
-updated: "2026-10-03T21:30:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "claude-opus-5"
 owner: "oracle"
 requested_by: "oracle"
 tags: [engineering-standards, ci, documentation, numinia-nwos]
 license: "CC0-1.0"
 
-requires_oracle_approval: false
+requires_owner_approval: false
 human_approval_score: 5
 parent_mission: null
 sub_missions: []

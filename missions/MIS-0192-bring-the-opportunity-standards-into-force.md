@@ -4,9 +4,9 @@ uid: ""
 title: "Bring the four opportunity standards into force"
 type: mission
 status: done
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-15T12:01:28Z"
-updated: "2026-10-25T18:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Sales and partners"
@@ -20,7 +20,7 @@ assigned_to: "ursa"
 completed: "2026-10-15T12:20:29Z"
 
 started: "2026-10-15T12:01:28Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-15T12:01:28Z"
 in_review_at: "2026-10-15T12:03:26Z"
 paths: [standards/STD-038-the-stages-of-an-opportunity.md, standards/STD-039-an-opportunity-has-a-record.md, standards/STD-054-a-client-is-named-by-consent.md, standards/STD-055-only-a-call-that-passes-is-recorded.md, AGENTS.md, machine/scripts/test/regime.test.mjs]

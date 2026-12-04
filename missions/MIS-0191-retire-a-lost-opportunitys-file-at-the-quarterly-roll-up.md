@@ -4,9 +4,9 @@ uid: ""
 title: "Retire a lost opportunity's file at the quarterly roll-up, after 90 days"
 type: mission
 status: done
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-15T10:55:00Z"
-updated: "2026-10-25T18:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Sales and partners"
@@ -20,7 +20,7 @@ assigned_to: "ursa"
 completed: "2026-10-15T11:17:07Z"
 
 started: "2026-10-15T10:55:00Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-15T10:55:00Z"
 paths: [standards/STD-039-an-opportunity-has-a-record.md, procedures/PRO-017-rolling-up-the-week.md, machine/packages/sales-kit/pipeline.mjs, machine/templates/RPT-TEMPLATE-QUARTER.md]
 related: ["MIS-190", "STD-039", "STD-012", "STD-043", "PRO-017"]

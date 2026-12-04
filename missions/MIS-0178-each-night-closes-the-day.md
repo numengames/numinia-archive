@@ -4,9 +4,9 @@ uid: ""
 title: "Each night closes the day: at 00:30 UTC the till charges one line per world by its state and size, waits for a day nobody measured, and at zero stops the running worlds and keeps the stopped ones 90 days for free"
 type: mission
 status: todo
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T10:15:09+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177"]
-requires_oracle_approval: false
+requires_owner_approval: false
 context: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md]
 related: ["ADR-070", "MIS-169", "MIS-177", "MIS-181", "MIS-182", "MIS-185", "MIS-186", "DBT-026"]

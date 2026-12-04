@@ -4,9 +4,9 @@ uid: ""
 title: "The till keeps each account's balance in euros as lines that are only ever added: each top-up a lot spent oldest first, each world's day a line, and the tariff as dated versions"
 type: mission
 status: todo
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T10:15:09+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 parent_mission: "MIS-169"
-requires_oracle_approval: false
+requires_owner_approval: false
 context: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md]
 related: ["ADR-070", "MIS-169", "MIS-178", "MIS-179", "MIS-180", "STD-036", "DBT-026"]
