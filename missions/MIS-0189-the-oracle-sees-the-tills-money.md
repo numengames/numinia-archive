@@ -4,9 +4,9 @@ uid: ""
 title: "The Oracle sees the till's money: collected against consumed in a month, the client balances, the month's cross-check with Stripe, and every adjustment by hand with who and why"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T14:17:50+02:00"
-updated: "2026-10-13T14:17:50+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177", "MIS-180"]
-requires_oracle_approval: false
+requires_owner_approval: false
 context: "2026-10-13T14:17:50+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md, standards/STD-036-one-account.md, system/SYS-008-the-account.md]
 related: ["ADR-070", "MIS-169", "MIS-177", "MIS-180", "MIS-184", "STD-036", "SYS-008", "DBT-022"]

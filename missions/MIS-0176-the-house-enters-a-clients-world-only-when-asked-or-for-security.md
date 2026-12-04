@@ -4,9 +4,9 @@ uid: ""
 title: "The house enters a client's world only when the client asks or for security: the signed request says why, the door's log keeps it, and the contract says so"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-12T22:13:00+02:00"
-updated: "2026-10-12T22:13:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -19,7 +19,7 @@ executor: hybrid
 assigned_to: null
 completed: null
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T22:13:00+02:00"
 paths: [legal/LEG-002-terms-and-conditions-numengames.md, system/SYS-014-the-worlds-fleet-as-wired.md]
 related: ["MIS-169", "MIS-159", "MIS-165", "LEG-002"]

@@ -19,11 +19,11 @@ completed: null
 # REGISTRO — not consumed by the build, but every document in this archive
 # carries them (`STD-024`).
 type: mission
-version: "2.0.6"
+version: "2.0.7"
 created: "2026-09-02T09:40:00Z"
 created_source: "git:68bd5f1"
 created_confidence: exact
-updated: "2026-10-05T10:38:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 tags: [ursa, bootstrap, context, hermes, onboarding, continuity, cold-start]
@@ -31,7 +31,7 @@ license: "CC0-1.0"
 
 # OPCIONALES
 depends_on: ["MIS-135"]
-requires_oracle_approval: true
+requires_owner_approval: true
 paths:
   - AGENTS.md
   - README.md

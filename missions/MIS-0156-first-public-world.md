@@ -4,9 +4,9 @@ uid: ""
 title: "The first machine of the public fleet obeys the order book: open-1 brings up the first world from its card and its order"
 type: mission
 status: todo
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-09T17:30:00+02:00"
-updated: "2026-10-12T11:53:57+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: []
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-10T12:00:00+02:00"
 paths: [objects/, system/suppliers/, system/SYS-013-the-repositories-as-wired.md]
 related: ["ADR-069", "SYS-013", "SYS-014", "MIS-158", "MIS-159", "MIS-160", "MIS-161", "DBT-025"]

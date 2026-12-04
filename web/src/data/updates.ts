@@ -53,6 +53,13 @@ export interface PendingItem {
 
 export const UPDATES: readonly UpdateVersion[] = [
   {
+    version: "v0.179.0",
+    date: "2026-12-04",
+    entries: [
+      { type: "CHG", text: "A note in the code names the debt that stays off the site by its new value, restricted." },
+    ],
+  },
+  {
     version: "v0.178.0",
     date: "2026-11-12",
     entries: [

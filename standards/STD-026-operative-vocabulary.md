@@ -5,9 +5,9 @@ title: "Operative vocabulary"
 type: standard
 subtype: register
 status: active
-version: "0.11.0"
+version: "0.11.1"
 created: "2026-09-18T12:00:00+02:00"
-updated: "2026-10-16T16:25:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 guild: "Exegetes"
@@ -358,7 +358,7 @@ its source, and a house word says that the industry has none (`ADR-067`).
 | **View** *(page)* | A page that composes what the archive states and states nothing of its own. | Change the document and the view changes; the view has no second copy. | Reading a board, a pipeline or a map that is always current. | Convention: view — the derived, read-only presentation of databases and MVC. |
 | **Virtual reality** *(technology)* | Technology that fully replaces what you see and hear with a digital world, usually through a headset. | The immersive end of the spectrum: total presence. | The horizon: Numinia's worlds visited with a headset, not only a screen. | Also: VR. |
 | **Virtual world** *(space)* | A shared digital place people enter as avatars to meet, play or work. | A world is a place, not a web page; people are present in it. | Hosting events and sessions in worlds of our own or of others. |  |
-| **Visibility** *(field)* | The header field saying who may read a document: `public` or `restricted-oracle`. | What the public archive hides is declared, not implied. | Keeping a record out of the public site by one line. | Convention: visibility — GitLab and GitHub usage; `dcterms:accessRights`. |
+| **Visibility** *(field)* | The header field saying who may read a document: `public` or `restricted`. | What the public archive hides is declared, not implied. | Keeping a record out of the public site by one line. | Convention: visibility — GitLab and GitHub usage; `dcterms:accessRights`. |
 | **Visual identity** *(system)* | How the house looks: one foundation that speaks through three forces, the Umbral, the Veil and the Prisma. | Each piece declares its force before its medium. | Recognising the house in a website, an invoice or a world. |  |
 | **VRM** *(format)* | An open format for humanoid 3D avatars: one file with the model, its bones and its usage permissions. | Interoperability made format: one avatar for every world is engineering, not promise. | The format of Numinia's avatars, which any compatible world accepts. |  |
 

@@ -4,9 +4,9 @@ uid: ""
 title: "Gather the engine's rules into the Summa by kind"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-16T14:20:00Z"
-updated: "2026-10-16T14:30:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -21,7 +21,7 @@ completed: null
 
 started: "2026-10-16T14:20:00Z"
 context: "2026-10-16T14:30:00Z"
-requires_oracle_approval: true
+requires_owner_approval: true
 paths: [principles/, standards/, procedures/, standards/STD-026-operative-vocabulary.md, standards/STD-050-what-an-agent-in-a-world-reads.md, procedures/PRO-037-placing-an-agent-in-a-3d-world.md]
 related: ["ADR-073", "ADR-074", "ADR-075", "ADR-076", "ADR-077", "ADR-078", "ADR-068", "STD-012", "STD-024", "STD-026", "STD-031", "PRO-023"]
 ---

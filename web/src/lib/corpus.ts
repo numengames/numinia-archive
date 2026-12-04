@@ -300,8 +300,9 @@ export const SERIES: SeriesPage[] = [
 /**
  * How many documents this section holds that the build does NOT publish.
  *
- * Without this number an empty index cannot tell the truth. `debt/` today
- * holds one entry marked `restricted-oracle`, so "nothing is outstanding"
+ * Without this number an empty index cannot tell the truth. `debt/` holds
+ * entries marked `restricted` (`restricted-oracle` until 2026-12-04), so
+ * "nothing is outstanding"
  * would be a lie — the debt exists, the reader just may not read it. With the
  * count, the page says which of the two silences it is looking at.
  */

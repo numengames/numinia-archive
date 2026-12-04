@@ -4,9 +4,9 @@ uid: ""
 title: "Each rank sees the fleet at its own depth: an owner sees their worlds, an Archon every number without acting, the Oracle everything — written in STD-003 and built in the worlds room"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-10-12T13:11:36+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-162"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T13:04:00+02:00"
 paths: [standards/STD-003-platform-ranks.md, system/SYS-014-the-worlds-fleet-as-wired.md, system/SYS-015-signing-in-to-numinia-com-as-wired.md]
 related: ["MIS-159", "MIS-157", "MIS-162", "MIS-163", "MIS-166", "STD-003", "SYS-015"]

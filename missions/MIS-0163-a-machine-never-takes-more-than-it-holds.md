@@ -4,9 +4,9 @@ uid: ""
 title: "A machine never takes more than it holds: each world reserves its share, the machine refuses a world that does not fit, and the room says why"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-10-12T13:11:36+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-162"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T13:04:00+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md]
 related: ["MIS-162", "MIS-164", "MIS-167", "MIS-161", "SYS-014", "DBT-025"]

@@ -4,9 +4,9 @@ uid: ""
 title: "A machine obeys a world's owners and the till: the order names the world's account and owners, only an owner signs the delicate, a team pass with the person's own signature does the daily, a client's world starts only with credit, and stops for balance after saving"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T08:24:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-179", "MIS-181"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md, decisions/ADR-069-a-world-has-a-card-an-order-and-a-key-each-in-its-place.md, decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md]
 related: ["ADR-070", "ADR-069", "MIS-169", "MIS-159", "MIS-165", "MIS-176", "MIS-178", "MIS-181", "MIS-183", "SYS-014", "DBT-025"]

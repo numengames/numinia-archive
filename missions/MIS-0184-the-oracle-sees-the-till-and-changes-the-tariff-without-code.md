@@ -4,9 +4,9 @@ uid: ""
 title: "The Oracle sets the worlds' prices from a room of his own: a calculator shows what each size costs the house and what it leaves, and Publish schedules a dated tariff version in the till"
 type: mission
 status: in-progress
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T14:17:50+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -22,7 +22,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177"]
-requires_oracle_approval: false
+requires_owner_approval: false
 context: "2026-10-13T14:17:50+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md, debt/DBT-026-pay-per-use-runs-on-example-figures.md]
 related: ["ADR-070", "MIS-169", "MIS-177", "MIS-161", "MIS-163", "MIS-182", "MIS-183", "MIS-189", "DBT-026"]

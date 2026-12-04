@@ -4,9 +4,9 @@ uid: ""
 title: "A world is paid for by the day from a prepaid balance: an account tops up on Stripe's page, each night charges each of its worlds by state and size, and at zero the worlds stop and nothing is lost"
 type: mission
 status: in-progress
-version: "0.4.0"
+version: "0.4.1"
 created: "2026-10-12T13:27:54+02:00"
-updated: "2026-10-13T14:17:50+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -20,7 +20,7 @@ assigned_to: "ursa"
 completed: null
 
 depends_on: ["MIS-177", "MIS-178", "MIS-179", "MIS-180", "MIS-181", "MIS-183", "MIS-185", "MIS-186"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 started: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md, standards/STD-033-every-charge-delivers-something.md, procedures/PRO-020-putting-something-on-sale.md, system/SYS-008-the-account.md]

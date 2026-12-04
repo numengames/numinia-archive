@@ -4,9 +4,9 @@ uid: ""
 title: "The till writes to whoever may pay when money runs low: below a few days at the current pace, at zero, each week a world is kept for free, twice before a deletion and before a price rises — through Amazon SES in Paris"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T08:24:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-178", "MIS-179"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md]
 related: ["ADR-070", "MIS-169", "MIS-178", "MIS-179", "MIS-184", "STD-022", "DBT-022", "DBT-026"]

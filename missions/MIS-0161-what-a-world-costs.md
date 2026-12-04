@@ -4,9 +4,9 @@ uid: ""
 title: "What a world costs: a cost model by piece — machine share, hours on, voice, agents, event boost — before any public price"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-10-10T12:00:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-156"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-10T12:00:00+02:00"
 paths: [operations/OPS-012-training-the-offer.md, designs/]
 related: ["MIS-156", "MIS-159", "OPS-012", "OPS-018"]

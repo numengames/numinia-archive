@@ -4,9 +4,9 @@ uid: ""
 title: "A world's size changes with one signature for an event, and goes back by itself: the event boost numen.games/hosting sells"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-12T16:48:26+02:00"
-updated: "2026-10-12T16:48:26+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -19,7 +19,7 @@ executor: hybrid
 assigned_to: null
 completed: null
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T16:48:26+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md]
 related: ["MIS-163", "MIS-169"]

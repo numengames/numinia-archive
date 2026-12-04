@@ -5,11 +5,11 @@ title: "The header"
 type: standard
 subtype: standard
 status: active
-version: "4.19.2"
+version: "4.20.0"
 created: "2026-08-28T15:10:00Z"
 created_source: "git:4c0a02e"
 created_confidence: exact
-updated: "2026-10-10T11:53:10+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 approved_by: "ADR-043"
 absorbs: ["STD-016"]
 author: "ursa"
@@ -209,7 +209,7 @@ where the industry's name is the better one.
 
 | Series | Registered fields |
 |---|---|
-| `missions/` | `priority` (HDR-037) `weight` (HDR-038) `model_planned` `budget_usd` `budget_minutes` `effort` (HDR-038, written before 2026-10-25) `assigned_to` `started` `completed` `executor` (HDR-034) `hold_reason` `in_review_at` `depends_on` `parent_mission` `sub_missions` `blocked_by` `requires_oracle_approval` `human_approval_score` `paths` `context` `divergence_log` |
+| `missions/` | `priority` (HDR-037) `weight` (HDR-038) `model_planned` `budget_usd` `budget_minutes` `effort` (HDR-038, written before 2026-10-25) `assigned_to` `started` `completed` `executor` (HDR-034) `hold_reason` `in_review_at` `depends_on` `parent_mission` `sub_missions` `blocked_by` `requires_owner_approval` `human_approval_score` `paths` `context` `divergence_log` |
 | `reports/` | `severity` `period` `subtype` `model` `agent` `week` `scope` `former_id` `former_id_note` `absorbs` |
 | `decisions/` | `deciders` `consulted` `outcome` `decision` `absorbs` `amends` |
 | `standards/` | `absorbs` |
@@ -228,7 +228,8 @@ Deprecated fields are reported wherever they remain: `area` and `territory`
 (now `section`, `ADR-066`), `blocked_reason`, `threshold` (the series
 register states the approval level once per series), `provenance` (now
 `digital_source_type`), `type_execution` (now `executor`), `ratified_by` (now
-`approved_by`), `freeze_reason` (now `hold_reason`), `semaforo` (a Spanish-era
+`approved_by`), `freeze_reason` (now `hold_reason`), `requires_oracle_approval`
+(now `requires_owner_approval`, 2026-12-04), `semaforo` (a Spanish-era
 key never used) and the other field names from the Spanish era (`ADR-067`).
 
 ### Vocabularies
@@ -240,7 +241,7 @@ key never used) and the other field names from the Spanish era (`ADR-067`).
 | `subtype` | reports: `audit` `analysis` `proposal` `rollup` (`daily` deprecated, `STD-012`) · standard: `standard` `register` · documentation: `register` `guide` `reference` | HDR-018 |
 | `guild` | `Sentinels` · `Alchemists` · `Exegetes` · `Procurators` | HDR-033 |
 | `executor` | `agent` · `human` · `hybrid` — who carries the work out (ISO/IEC 22989's *human* and *AI agent*; until 2026-10-03 `type_execution: digital · biological · hybrid`) | HDR-034 |
-| `visibility` | `public` · `restricted-oracle` | HDR-035 |
+| `visibility` | `public` · `restricted` — not published on the site (`restricted-oracle` until 2026-12-04) | HDR-035 |
 | `section` | the ten sections of the front door, as written in `STD-030` (`ADR-066`) | HDR-036 |
 | `priority` | `critical` · `high` · `medium` · `low` | HDR-037 |
 | `weight` | a card of the deck: `0` · `1` · `2` · `3` · `5` · `8` · `13` · `20` · `40` · `100` · `inf` · `?` — how much thinking a mission needs, which picks the model; the time it takes goes in `budget_minutes` (`ADR-083`, 2026-10-25) | HDR-038 |

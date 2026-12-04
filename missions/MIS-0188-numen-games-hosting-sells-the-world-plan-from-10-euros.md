@@ -4,9 +4,9 @@ uid: ""
 title: "numen.games/hosting sells the World plan from 10 euros: 'Start with 10 €' leads to numinia.com, the prices per day come from the tariff in force, and the dedicated plan and events stay by proposal"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T08:24:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177", "MIS-187"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md]
 related: ["ADR-070", "MIS-169", "MIS-177", "MIS-183", "MIS-187", "STD-033"]

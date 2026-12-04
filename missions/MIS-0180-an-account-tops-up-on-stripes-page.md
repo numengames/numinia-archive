@@ -4,9 +4,9 @@ uid: ""
 title: "An account tops up on Stripe's page: one Stripe customer per account, each country's tax computed and the tax ID collected, invoices on Stripe's portal, and every Stripe event counted once"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-10-13T08:24:00+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -21,7 +21,7 @@ completed: null
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177", "MIS-179"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-13T08:24:00+02:00"
 paths: [decisions/ADR-070-a-world-is-paid-for-by-the-day-from-a-prepaid-balance.md, standards/STD-033-every-charge-delivers-something.md, standards/STD-044-every-purchase-ends-in-thanks.md, system/SYS-008-the-account.md]
 related: ["ADR-070", "MIS-169", "MIS-177", "MIS-179", "MIS-183", "MIS-184", "STD-033", "STD-044", "STD-022", "SYS-008", "DBT-022"]

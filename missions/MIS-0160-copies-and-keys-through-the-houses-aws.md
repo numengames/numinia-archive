@@ -4,9 +4,9 @@ uid: ""
 title: "Copies and keys reach the console through the house's AWS: S3 for the zips, Secrets Manager for each world's keys"
 type: mission
 status: todo
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-10-12T16:51:33+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: ["MIS-158", "MIS-159"]
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-10T12:00:00+02:00"
 paths: [decisions/ADR-069-a-world-has-a-card-an-order-and-a-key-each-in-its-place.md, standards/STD-022-secrets.md, system/suppliers/]
 related: ["MIS-158", "MIS-159", "ADR-069", "STD-022"]

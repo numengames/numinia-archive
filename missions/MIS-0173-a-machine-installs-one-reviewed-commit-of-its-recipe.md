@@ -4,9 +4,9 @@ uid: ""
 title: "A machine installs one reviewed commit of its recipe: the bootstrap line names the commit, the machine installs exactly that one and says which it runs"
 type: mission
 status: done
-version: "0.3.0"
+version: "0.3.1"
 created: "2026-10-12T16:48:26+02:00"
-updated: "2026-10-18T19:00:00Z"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -19,7 +19,7 @@ executor: hybrid
 assigned_to: null
 completed: "2026-10-18T19:00:00Z"
 
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T16:48:26+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md, standards/STD-015-engineering-checks.md]
 in_review_at: "2026-10-12T22:13:00+02:00"
@@ -156,6 +156,6 @@ its debts.
 `"recipe": "880ff114c8cf2b4f4705300e8bc0224c7dbf0a41"` — a full 40-character commit,
 the shape the acceptance criteria require. The three criteria of §2 were already
 met and evidenced in the execution log on 2026-10-12; this closure only adds the
-Oracle's explicit approval, which the mission's `requires_oracle_approval: true`
+Oracle's explicit approval, which the mission's `requires_owner_approval: true`
 makes the one missing step. `MIS-174` (the rule on numinia-assets' `main`) stays
 open and deferred, as noted above — a pin is only as good as the commit it names.

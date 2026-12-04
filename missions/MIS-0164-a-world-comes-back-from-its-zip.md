@@ -4,9 +4,9 @@ uid: ""
 title: "A world comes back from its zip: an Oracle uploads a world's copy from the room and a fleet machine brings it up with its data"
 type: mission
 status: todo
-version: "0.2.0"
+version: "0.2.1"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-10-12T16:51:33+02:00"
+updated: "2026-12-04T17:18:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ assigned_to: null
 completed: null
 
 depends_on: []
-requires_oracle_approval: true
+requires_owner_approval: true
 context: "2026-10-12T13:04:00+02:00"
 paths: [principles/PRI-012-what-is-yours-stays-with-you.md, system/SYS-014-the-worlds-fleet-as-wired.md]
 related: ["MIS-158", "MIS-160", "MIS-163", "PRI-012", "SYS-014", "ADR-069"]
