@@ -254,6 +254,7 @@ adding a dependency, changing a LICENSE or making anything public.
 | `PRO-039` | Opening the brain to the worlds | draft | the Oracle who holds the brain's key… |
 | `PRO-040` | Configuring an agent from the platform | draft | whoever manages a community's agents,… |
 | `PRO-041` | Building the night backdrop | in force | whoever builds, changes or reviews the… |
+| `PRO-042` | Closing a community | draft | whoever closes a community, whoever… |
 | `STD-001` | The series | in force | every tracked document of the archive |
 | `STD-003` | Platform ranks | draft | the Numinia digital-goods platform —… |
 | `STD-004` | The header | in force | every document's header, and every date… |
@@ -303,7 +304,7 @@ adding a dependency, changing a LICENSE or making anything public.
 | `STD-054` | A client is named by consent | in force | every record of an opportunity kept in… |
 | `STD-055` | Only a call that passes is recorded | in force | every tender and every grant recorded… |
 
-99 rule documents, of which 52 are in force; a `draft` is on trial until promoted: followed, warns, never blocks; 10 are registers and take their scope from the standard that cites them; every other document names whom it binds.
+100 rule documents, of which 52 are in force; a `draft` is on trial until promoted: followed, warns, never blocks; 10 are registers and take their scope from the standard that cites them; every other document names whom it binds.
 <!-- rule-index:end -->
 
 ## Canonical changes
