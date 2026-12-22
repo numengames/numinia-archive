@@ -4,9 +4,9 @@ uid: ""
 title: "Show human agents in the archive, starting with Pablo"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-12-22T11:22:12+01:00"
+updated: "2026-12-22T18:06:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -81,6 +81,13 @@ The rest of MIS-217: its other children.
 ---
 
 ## 5. What we learned
+
+### Evidence, 2026-12-22
+
+`main` builds `/agents/pablo` and its parts; `agents/pablo` arrived with #788,
+so no further pull request is needed; the video was requested on 2026-10-17.
+Open: card `t_1487b25b` (waiting for the video) is still `blocked`, and
+numinia.org serves v0.176.0, older than the page.
 
 ---
 

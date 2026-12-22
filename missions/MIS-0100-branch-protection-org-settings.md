@@ -17,11 +17,11 @@ started: null
 completed: null
 
 type: mission
-version: "1.2.6"
+version: "1.2.7"
 created: "2026-08-18T14:47:39Z"
 created_source: "git:b91848e"
 created_confidence: exact
-updated: "2026-12-22T09:30:00Z"
+updated: "2026-12-22T18:06:50+01:00"
 author: "claude-opus-5"
 owner: "oracle"
 requested_by: "oracle"
@@ -259,6 +259,12 @@ work. The API hides `security_and_analysis` from unauthenticated reads, so the
 honest state is *unknown*, not *absent*.
 
 - **Signed by:** Oracle, 2026-08-25.
+
+### Evidence, 2026-12-22
+
+`numengames-web`: one approval, force push and deletion blocked, only `build`
+required, no signature rule. 2FA, base permission, secret scanning, push
+protection and Dependabot settings can only be read by an organisation owner.
 
 ---
 
