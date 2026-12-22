@@ -4,9 +4,9 @@ uid: ""
 title: "Finish the Mars Auditorium: dome, big screen, night and the blue-star adventure"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-225 — Finish the Mars Auditorium: dome, big screen, night and the blue-star adventure
 
-> **Summary:** A child of MIS-201. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-225 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Finishes the Mars Auditorium: dome, big screen, night look and
+> the first part of the blue-star adventure.
+> **Epistemic:** Can a visitor see the presentation and complete the
+> auditorium adventure at night?
+> **Pragmatic:** Run the blue-star experience in the Mars Auditorium.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As a visitor, I want the Auditorium on Mars finished, so that I can walk into a 
 ---
 
 ## 2. Scope
+
+- Bronze-ribbed geodesic dome
+- Big screen as a slot with signs
+- Night environment with fill lights
+- Adventure «El lucero azul» starts (part 1 of 3)
 
 The 5 cards titled `MIS-225 · …` on the board `motor-vr`, in the repository
 numinia-engine.

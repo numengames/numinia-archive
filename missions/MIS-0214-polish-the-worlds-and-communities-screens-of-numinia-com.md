@@ -4,9 +4,9 @@ uid: ""
 title: "Polish the worlds and communities screens of numinia.com"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-25T15:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -33,10 +33,9 @@ SPDX-License-Identifier: CC0-1.0
 > **Summary:** A parent mission, split into 8 child missions
 > (MIS-262, MIS-263, MIS-264, MIS-265, MIS-266, MIS-267, MIS-268, MIS-269); each child holds the board cards
 > titled with its own number.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-214 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** Where do people lose their way between a community and its
+> worlds?
+> **Pragmatic:** Find the right community and enter its world.
 > **Audience:** Agents · Oracles
 
 ---

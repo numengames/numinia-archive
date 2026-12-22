@@ -4,9 +4,9 @@ uid: ""
 title: "Publish and pin engine releases for the fleet from the Worlds Room"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-29T09:25:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-267 — Publish and pin engine releases for the fleet from the Worlds Room
 
-> **Summary:** A child of MIS-214. Its 4 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-267 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets the Worlds Room publish and pin engine releases for the
+> whole fleet. For fleet operators.
+> **Epistemic:** Which release is intended for each machine, and which one is
+> actually running?
+> **Pragmatic:** Identify machines awaiting a release or intentionally pinned
+> elsewhere.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,11 @@ As a fleet operator, I want to publish and pin a release from the Worlds Room, s
 ---
 
 ## 2. Scope
+
+- «Publish» button fixing the engine release for the fleet and stragglers
+- Pin and «Pin to another version» show the gate's new fields
+- Till stores the signed FleetRelease and serves it publicly
+- House filter says «community», not «organisation»
 
 The 4 cards titled `MIS-267 · …` on the board `numinia-com`, in the repository
 numinia-web.

@@ -4,9 +4,9 @@ uid: ""
 title: "A client's own domain is added with one signature: the machine serves it once the name points at it, and nobody logs into the machine"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T16:48:26+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, dns, custom-domains, tls, numinia-web]
 license: "CC0-1.0"
 
 priority: medium
+weight: 5
+model_planned: sonnet
+budget_usd: 6.25
+budget_minutes: 38
 effort: M
 executor: hybrid
 assigned_to: null
@@ -32,14 +36,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-171 — A client's own domain is added with one signature
 
-> **Summary:** numen.games/hosting tells a client to point their domain at
-> our server, with the exact instructions we give. A fleet machine serves a
-> name outside numinia.com and numen.games today only when it is listed in a
-> file on the machine itself, written there by an Oracle — someone logged
-> into the machine. This mission makes the Oracle's signature on the world's
-> creation the authorisation: the machine writes the world's site only once
-> the name already resolves to it, and the room tells the client which DNS
-> record to set.
+> **Summary:** The Oracle's signature on a world's creation authorises a
+> client's own domain; the machine serves it once the name points at it, with
+> nobody logging into the machine.
 > **Epistemic:** Which names a machine serves, who allowed each one, and
 > whether the machine can answer for it.
 > **Pragmatic:** A client's world opens at the client's own address with no
@@ -48,7 +47,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want my own domain added to my world with one
+signature, so that visitors reach it at my address.
+
+---
+
+## 2. Scope
 
 - **The signature authorises the name.** A `CreateWorld` whose address is
   outside the house's zones is accepted when it is signed by an Oracle on
@@ -67,7 +73,7 @@ SPDX-License-Identifier: CC0-1.0
 - **What the machine says:** a world waiting for its name shows so at the
   door, like any other phase.
 
-### Standards to select when the mission opens (not the selection)
+#### Standards to select when the mission opens (not the selection)
 
 | Area | What it covers here | Candidates |
 |---|---|---|
@@ -84,7 +90,7 @@ client's domain.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A world created with one signature at a domain outside numinia.com and
   numen.games opens over HTTPS at that address once its DNS points at the
@@ -102,6 +108,36 @@ client's domain.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5, not sealed by a round of estimators.
+- Why this card: signature authorisation, a DNS check before any
+  certificate and a waiting state shown in the room and at the door.
+- Process: sonnet, about $6.25.
+
+**Time — how much work there is**
+- 38 minutes.
+- Like: MIS-261 (in progress; card 5, sonnet, $6.25, 38 min) and MIS-269
+  (in progress; card 5, sonnet, $6.25, 38 min). These are budgets, not
+  measured costs.
+- Over 30 minutes: the template asks to split it into more missions.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

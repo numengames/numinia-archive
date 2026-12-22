@@ -4,9 +4,9 @@ uid: ""
 title: "Close the design of conditions in worlds with Pablo's examples"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-262 — Close the design of conditions in worlds with Pablo's examples
 
-> **Summary:** A child of MIS-214. Its 1 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-262 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Closes the design of conditions in worlds, using the owner's
+> examples. For the engine and website work that depends on it.
+> **Epistemic:** Which examples settle the remaining questions about world
+> conditions?
+> **Pragmatic:** Apply a consistent decision to each entry scenario.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,9 @@ As Pablo, I want the conditions design finished, so that the engine work follows
 ---
 
 ## 2. Scope
+
+- Closed conditions-in-worlds design based on the examples
+- Closed design available to engine and website work
 
 The 1 cards titled `MIS-262 · …` on the board `motor-vr`, in the repository
 numinia-engine.

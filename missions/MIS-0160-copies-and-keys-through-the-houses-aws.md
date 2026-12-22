@@ -4,9 +4,9 @@ uid: ""
 title: "Copies and keys reach the console through the house's AWS: S3 for the zips, Secrets Manager for each world's keys"
 type: mission
 status: todo
-version: "0.2.1"
+version: "0.2.2"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, secrets, aws, s3, backups]
 license: "CC0-1.0"
 
 priority: medium
+weight: 5
+model_planned: sonnet
+budget_usd: 6.25
+budget_minutes: 38
 effort: S
 executor: hybrid
 assigned_to: null
@@ -33,13 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-160 — Copies and keys reach the console through the house's AWS
 
-> **Summary:** The house already owns an AWS account with the two stores
-> the Alchemists' Tower used: an S3 bucket (with its `backups/` prefix and
-> expiry rule) and Secrets Manager (one secret per world). Both outlive the
-> paused cluster and cost cents. This mission has each fleet machine upload
-> its nightly zips to that bucket and read its worlds' keys from that
-> secret manager, and has the Worlds room list the copies, sign the download
-> links and show the admin code from the same two stores.
+> **Summary:** Fleet machines upload nightly world zips to the house's S3
+> bucket and read world keys from its secrets manager; the Worlds room lists
+> copies and signs downloads.
 > **Epistemic:** `ADR-069` decision 1 said "keys only on the server" and decision 5 said
 > "object storage in the EU" meaning Cloudflare R2. The Oracle chose to
 > reuse what is already mounted and paid for. The ADR gets a patch: keys in
@@ -53,7 +53,15 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want world copies held in the house's cloud store with no
+cloud key in the website, so that they survive the machine and a stolen
+website takes none.
+
+---
+
+## 2. Scope
 
 - **Two IAM users, least privilege**, created by the Oracle from policies
   written here:
@@ -78,7 +86,7 @@ cluster; anything that lets the room write to the bucket or the secrets.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] IAM simulator (or a failed call) shows `worlds-room` cannot
   `PutObject` or `DeleteObject`, and `fleet-machine` cannot `ListBucket` or
@@ -96,7 +104,32 @@ cluster; anything that lets the room write to the bucket or the secrets.
 
 ---
 
-## Execution log
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5, one agent's estimate, no round.
+- Why this card: least-privilege access to the copies, a bucket, uploads
+  and presigned links, where a mistake exposes clients' worlds.
+- Process: sonnet, about $6.25 (compared with MIS-246 and MIS-249 (weight
+  5, $6.25, 38 min, budgeted, not closed); an estimate, not a measured
+  cost).
+
+**Time — how much work there is**
+- 38 minutes.
+- Like: MIS-246 and MIS-249 (weight 5, $6.25, 38 min, budgeted, not
+  closed).
+- Biggest risk: the Oracle's own steps in AWS and reading the criteria
+  against the newer design in the log; over 30 minutes, so it should be
+  split.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 **2026-10-12 — the Oracle's direction: the copies go to AWS first, and the
 website holds no AWS key.** The Oracle put the copies in AWS ahead of the
@@ -148,8 +181,12 @@ for the copies' place (`copies/<organisation>/<world>/` rather than
 `backups/<id>/`) and for the keys, which stay on the machine rather than in
 Secrets Manager.
 
----
-
-## 3. Closure
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

@@ -4,9 +4,9 @@ uid: ""
 title: "Shorten gateway restarts, vacuum state.db and trim the radar and work folder"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Operations"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-275 — Shorten gateway restarts, vacuum state.db and trim the radar and work folder
 
-> **Summary:** A child of MIS-216. Its 4 cards on the Hermes board
-> `hermes-mejora` carry the title prefix `MIS-275 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Shortens gateway restarts and trims the radar and work folder.
+> For whoever runs the Hermes host.
+> **Epistemic:** Which maintenance step accounts for gateway downtime or
+> storage growth?
+> **Pragmatic:** Schedule maintenance using measured disruption and space
+> recovered.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,11 @@ As Pablo, I want Hermes cheaper and lighter, so that restarts do not cut crons a
 ---
 
 ## 2. Scope
+
+- Shorter gateway restarts that do not cut crons
+- VACUUM of state.db during the gateway stop
+- radar_scan.py filters by minimum amount/CPV before waking the agent
+- Delete work/_sueltos-20261018 after 25-10 if unreferenced
 
 The 4 cards titled `MIS-275 · …` on the board `hermes-mejora`, in the repository
 hermes-mejora.

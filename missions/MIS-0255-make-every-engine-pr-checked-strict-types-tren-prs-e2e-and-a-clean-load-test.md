@@ -4,9 +4,9 @@ uid: ""
 title: "Make every engine PR checked: strict types, tren PRs, e2e and a clean load test"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-255 — Make every engine PR checked: strict types, tren PRs, e2e and a clean load test
 
-> **Summary:** A child of MIS-211. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-255 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes every engine PR checked: strict types, checks on tren
+> PRs, an e2e check and a clean load test. For engine maintainers.
+> **Epistemic:** Which types of engine changes reach review without complete
+> checks?
+> **Pragmatic:** Use the appropriate automated checks on each contribution.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As an engine maintainer, I want checks on every PR, so that errors are caught be
 ---
 
 ## 2. Scope
+
+- Strict TypeScript (tsc --noEmit) and repo checks on PRs towards tren/*
+- E2E check of the «Awakening» column on screen
+- Up-to-date node_modules in the main clone
+- Clean rerun of the server load test
 
 The 5 cards titled `MIS-255 · …` on the board `motor-vr`, in the repository
 numinia-engine.

@@ -4,9 +4,9 @@ uid: ""
 title: "Hear Pablo while he plays and name the headset icon as agreed"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-236 — Hear Pablo while he plays and name the headset icon as agreed
 
-> **Summary:** A child of MIS-202. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-236 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets the Oracle hear the owner while they play, fixes the
+> headset icon name, and adds a note on headset building and an elder
+> character. For the headset player and the Oracle.
+> **Epistemic:** Can a tester identify the headset control and hear the
+> speaker during play?
+> **Pragmatic:** Follow spoken guidance while staying in the world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,13 @@ As Pablo, I want to talk and reload a world with the headset on, so that I can t
 ---
 
 ## 2. Scope
+
+- Let Ursa hear the player while playing, with the world reloading without
+  removing the headset
+- Rename the headset icon to the agreed name
+- Write a note on what can be built with the headset and which piece is
+  missing first
+- Add the elder moñoñi (grey hair, glasses, wrinkles)
 
 The 4 cards titled `MIS-236 · …` on the board `motor-vr`, in the repository
 numinia-engine.

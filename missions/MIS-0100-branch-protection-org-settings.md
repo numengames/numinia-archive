@@ -4,6 +4,10 @@ uid: ""
 title: "The real gate: branch protection and organization settings"
 status: todo
 priority: "critical"
+weight: 2
+model_planned: haiku
+budget_usd: 2.10
+budget_minutes: 18
 effort: "S"
 guild: "Sentinels"
 section: "Technology"
@@ -13,11 +17,11 @@ started: null
 completed: null
 
 type: mission
-version: "1.2.5"
+version: "1.2.6"
 created: "2026-08-18T14:47:39Z"
 created_source: "git:b91848e"
 created_confidence: exact
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "claude-opus-5"
 owner: "oracle"
 requested_by: "oracle"
@@ -44,17 +48,30 @@ SPDX-License-Identifier: CC0-1.0
 > **Pragmatic:** A red build stops being information and starts being a wall.
 > **Audience:** Oracle · Sentinels
 
-**Guild:** Sentinels
-**Executor:** human (GitHub settings — no agent can do this)
-**Priority:** critical
-**Effort:** S
+---
 
-## Story
+## 1. Story
 
 As the Oracle, I want `main` to refuse a broken merge in every repository of
 the organization, so that the checks we just wrote stop being decoration.
 
-## Context (2026-08-18)
+---
+
+## 2. Scope
+
+- The three active repositories first: `numengames-web`, `nwos-deploy`,
+  `numinia-nwos`. Required checks, by job name: `pipeline` and `presence`
+  (plus `license-check` and `cla` in `nwos-deploy`).
+- Then the organization-level switches, which are a single act for all repos.
+- The rest of the org's repositories inherit the org settings; their per-repo
+  protection is scoped by MIS-095, not here.
+
+**Out of scope:** repository visibility (LEG-001 gate), licence regimes
+(PRI-005), and any change to what the pipelines actually run.
+
+**Executor:** human (GitHub settings — no agent can do this)
+
+### Context (2026-08-18)
 
 MIS-091 shipped `type-check → lint → test → build` to `numengames-web` and
 `nwos-deploy`, and `numinia-nwos` already had its own CI. **None of the three
@@ -82,19 +99,19 @@ them failing today:
 This is the mission that makes the Scorecard number move: Branch-Protection,
 Code-Review and Token-Permissions are among its heaviest checks.
 
-## Scope
+### Epistemic value
 
-- The three active repositories first: `numengames-web`, `nwos-deploy`,
-  `numinia-nwos`. Required checks, by job name: `pipeline` and `presence`
-  (plus `license-check` and `cla` in `nwos-deploy`).
-- Then the organization-level switches, which are a single act for all repos.
-- The rest of the org's repositories inherit the org settings; their per-repo
-  protection is scoped by MIS-095, not here.
+Whether "we have CI" and "broken code cannot ship" are the same sentence. The
+org has believed they were for as long as it has had platform deploys.
 
-**Out of scope:** repository visibility (LEG-001 gate), licence regimes
-(PRI-005), and any change to what the pipelines actually run.
+### Pragmatic value
 
-## Acceptance criteria
+Every future mission that adds a check gets enforcement for free. Until this
+is done, each one has to argue for its own relevance.
+
+---
+
+## 3. Acceptance criteria
 
 ```gherkin
 Feature: main refuses what CI rejects
@@ -140,23 +157,37 @@ Feature: main refuses what CI rejects
       a written statement per repo. A setting nobody can verify later is a
       setting that will drift.
 
-## Epistemic value
+---
 
-Whether "we have CI" and "broken code cannot ship" are the same sentence. The
-org has believed they were for as long as it has had platform deploys.
+## 4. Budget
 
-## Pragmatic value
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
 
-Every future mission that adds a check gets enforcement for free. Until this
-is done, each one has to argue for its own relevance.
+**Weight — how much thinking it needs**
+- Card: 2 «pequeña». Known settings on a few repositories; the care is in
+  recording evidence for each.
+- Process: haiku, about $2.10 (compared with MIS-272, budgeted: harden
+  repository settings, weight 2, $2.10).
 
-## Execution log
+**Time — how much work there is**
+- 18 minutes. This covers agent work, not the wait for the person who sets
+  the switches.
+- Like: MIS-272, budgeted at 18 minutes.
+- Biggest risk: a setting that cannot be read or changed without
+  organization-owner access.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 - 2026-08-18 — Opened from the standards review requested by the Oracle. The
   finding is the audit's 🟠 5, unresolved by MIS-091 by design: an agent
   cannot set branch protection.
 
-## Board triage — 2026-08-25: stays open, with two scenarios resolved
+### Board triage — 2026-08-25: stays open, with two scenarios resolved
 
 **Category E — alive.** Classified by running the brief's Gherkin scenarios
 against the ruleset that went live today (`infra/github/ruleset-protect-main.json`,
@@ -171,7 +202,7 @@ design, one cannot be checked without authentication.
 | Nothing reaches `main` without review | **covered by design** | see below |
 | Secrets never enter the history | **unverified** | `security_and_analysis` is not visible without authentication |
 
-### Why `required_approving_review_count: 0` is not a failure
+#### Why `required_approving_review_count: 0` is not a failure
 
 I first read this as a failing criterion. **It is not.** GitHub does not let an
 author approve their own pull request, so on a single-operator repository a
@@ -186,7 +217,7 @@ it is evidence that the criterion assumed more than one person.
 It becomes a real requirement the day a second person can merge. Until then:
 **covered by design, with the reason on the record.**
 
-### Correction — 2026-09-11: the trap is gone and the setting moved
+#### Correction — 2026-09-11: the trap is gone and the setting moved
 
 The paragraph above is no longer true of the live ruleset, and it is left
 standing because a signed record is evidence: it is amended, not rewritten.
@@ -221,10 +252,16 @@ Recorded, not decided: whether Workers Builds should be required again is the
 Oracle's call, and the remaining boxes are still org-admin work no agent can
 do.
 
-### What remains
+#### What remains
 
 Push protection / secret scanning: pending, and pending **authentication**, not
 work. The API hides `security_and_analysis` from unauthenticated reads, so the
 honest state is *unknown*, not *absent*.
 
 - **Signed by:** Oracle, 2026-08-25.
+
+---
+
+## 6. Invoice
+
+Not measured yet.

@@ -4,9 +4,9 @@ uid: ""
 title: "Browse and enter worlds from a clearer Worlds screen"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-265 — Browse and enter worlds from a clearer Worlds screen
 
-> **Summary:** A child of MIS-214. Its 8 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-265 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes the Worlds screen clearer to browse and enter. For
+> visitors and players.
+> **Epistemic:** Can a visitor identify and enter the intended world from the
+> list?
+> **Pragmatic:** Go from browsing to entry without hunting for the correct
+> control.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +51,15 @@ As a visitor, I want a clear worlds list, so that I can pick a live world and en
 
 The 8 cards titled `MIS-265 · …` on the board `numinia-com`, in the repository
 numinia-web.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Worlds as buttons with a detail card, ordered by first then by people
+- Named venues and a camera-shot cover
+- Enter opens a new tab
+- Entry works with a real session and signed pass without hanging on retry;
+  light GLB preview tested
 
 ### Out of scope
 

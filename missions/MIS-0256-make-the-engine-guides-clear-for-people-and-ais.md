@@ -4,9 +4,9 @@ uid: ""
 title: "Make the engine guides clear for people and AIs"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-256 — Make the engine guides clear for people and AIs
 
-> **Summary:** A child of MIS-211. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-256 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes the engine guides clear for people and AIs and speeds up
+> local world changes. For engine maintainers and agents.
+> **Epistemic:** Can a reader follow the engine guide without undocumented
+> setup knowledge?
+> **Pragmatic:** Build an extension from the published instructions.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As a contributor or AI builder, I want clear guides, so that I know which docume
 ---
 
 ## 2. Scope
+
+- AGENTS.md cites the Summa; build guide says which document rules
+- A LEEME-IA file in each world
+- Slim the numinia-browser-mmo skill to ~70k characters
+- Live-development mode to change the local world instantly
 
 The 5 cards titled `MIS-256 · …` on the board `motor-vr`, in the repository
 numinia-engine.

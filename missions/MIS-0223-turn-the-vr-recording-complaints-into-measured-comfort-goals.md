@@ -4,9 +4,9 @@ uid: ""
 title: "Turn the VR recording complaints into measured comfort goals"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-223 — Turn the VR recording complaints into measured comfort goals
 
-> **Summary:** A child of MIS-200. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-223 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Turns the VR recording complaints into measured comfort goals,
+> with every complaint mapped to work.
+> **Epistemic:** Which observed discomfort can be reproduced and measured?
+> **Pragmatic:** Compare two headset builds against the same comfort
+> criteria.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,13 @@ As Pablo, I want VR sessions measured against industry metrics, so that we fix t
 
 The 3 cards titled `MIS-223 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- 18-10 VR recording transcribed, each complaint mapped to a card
+- List of industry VR/AR comparison metrics
+- Test world running the newest build
 
 ### Out of scope
 

@@ -4,9 +4,9 @@ uid: ""
 title: "Let a world ask visitors to accept its conditions before they enter"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-25T15:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Legal and compliance"
@@ -33,10 +33,9 @@ SPDX-License-Identifier: CC0-1.0
 > **Summary:** A parent mission, split into 2 child missions
 > (MIS-260, MIS-261); each child holds the board cards
 > titled with its own number.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-213 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** When does the world know which conditions a visitor has
+> accepted?
+> **Pragmatic:** Offer the correct terms before admitting a visitor.
 > **Audience:** Agents · Oracles
 
 ---

@@ -4,9 +4,9 @@ uid: ""
 title: "A machine installs one reviewed commit of its recipe: the bootstrap line names the commit, the machine installs exactly that one and says which it runs"
 type: mission
 status: done
-version: "0.3.1"
+version: "0.3.2"
 created: "2026-10-12T16:48:26+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -23,7 +23,7 @@ requires_owner_approval: true
 context: "2026-10-12T16:48:26+02:00"
 paths: [system/SYS-014-the-worlds-fleet-as-wired.md, standards/STD-015-engineering-checks.md]
 in_review_at: "2026-10-12T22:13:00+02:00"
-related: ["MIS-170", "MIS-168", "MIS-174", "DBT-025"]
+related: ["MIS-170", "MIS-0168", "MIS-174", "DBT-025"]
 ---
 
 <!--

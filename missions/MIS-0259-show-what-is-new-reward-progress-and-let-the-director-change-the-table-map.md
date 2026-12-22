@@ -4,9 +4,9 @@ uid: ""
 title: "Show what is new, reward progress and let the Director change the table map"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-259 — Show what is new, reward progress and let the Director change the table map
 
-> **Summary:** A child of MIS-212. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-259 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Shows what is new on entering a world, rewards progress, and
+> lets a Director scene change the table map. For players and Directors.
+> **Epistemic:** Does a player understand what changed and what progress was
+> recognised?
+> **Pragmatic:** Resume play from the next meaningful objective.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,14 @@ As a player, I want to notice each version, so that I feel the world improving.
 
 The 4 cards titled `MIS-259 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- «What's new» shown on entering a world
+- Achievements board encouraging turning on metrics
+- Director scene can change the table map
+- UX wave 1 verified, with a design gallery
 
 ### Out of scope
 

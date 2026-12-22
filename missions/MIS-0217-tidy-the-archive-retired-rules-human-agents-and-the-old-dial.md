@@ -4,9 +4,9 @@ uid: ""
 title: "Tidy the archive: retired rules, human agents and the old dial"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-25T15:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -33,10 +33,8 @@ SPDX-License-Identifier: CC0-1.0
 > **Summary:** A parent mission, split into 3 child missions
 > (MIS-280, MIS-281, MIS-282); each child holds the board cards
 > titled with its own number.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-217 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** Which archive entries still point to retired conventions?
+> **Pragmatic:** Find the current rule and the people responsible for it.
 > **Audience:** Agents · Oracles
 
 ---

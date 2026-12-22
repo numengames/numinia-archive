@@ -4,9 +4,9 @@ uid: ""
 title: "Report Hermes' wrong restart button, false usage warning and session refresh"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Operations"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-274 — Report Hermes' wrong restart button, false usage warning and session refresh
 
-> **Summary:** A child of MIS-216. Its 4 cards on the Hermes board
-> `hermes-mejora` carry the title prefix `MIS-274 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Reports three Hermes problems upstream and adjusts the panel's
+> quota check. For Hermes users and maintainers.
+> **Epistemic:** Which reported desktop behaviours can be reproduced
+> consistently?
+> **Pragmatic:** Send maintainers a report with expected and observed
+> behaviour.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,11 @@ As Pablo, I want Hermes' misleading behaviour reported, so that upstream fixes i
 ---
 
 ## 2. Scope
+
+- Issue for the restart button that searches the wrong process
+- Diff and upstream issue for the false usage warning
+- Reproduce and explain the session-switch «refresh»
+- Panel scales quota cross-check tolerance by sample age
 
 The 4 cards titled `MIS-274 · …` on the board `hermes-mejora`, in the repository
 hermes-mejora.

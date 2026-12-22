@@ -4,9 +4,9 @@ uid: ""
 title: "numinia-assets' main cannot change by one hand: one approval from someone other than the last pusher, stale approvals dismissed, the CI check required, no bypass"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T16:58:38+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [fleet, supply-chain, branch-protection, code-review, numinia-assets]
 license: "CC0-1.0"
 
 priority: low
+weight: 1
+model_planned: haiku
+budget_usd: 0.34
+budget_minutes: 2
 effort: XS
 executor: human
 assigned_to: null
@@ -32,13 +36,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-174 — numinia-assets' main cannot change by one hand
 
-> **Summary:** numinia-assets holds the recipe every fleet machine
-> installs, and its `main` takes a merge with no approval and no green
-> check: one account with write access, or the house's GitHub App, could
-> merge a change alone. This mission raises the rule on `main` so that no
-> single hand can: one approving review from someone other than the last
-> pusher, stale approvals dismissed, the CI check `build` required, and
-> nobody allowed to bypass it.
+> **Summary:** Tightens the rule on numinia-assets' main so no single account
+> can merge: one other reviewer, stale approvals dismissed, the build check
+> required, no bypass.
 > **Epistemic:** Who must agree before the recipe's `main` can change.
 > **Pragmatic:** With `MIS-173`'s pin, a change reaches a machine only after
 > a second person approved it and the tests passed.
@@ -46,7 +46,15 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an engine maintainer, I want changes to main to need an independent
+approval and a green check, so that no one hand can change what every fleet
+machine installs.
+
+---
+
+## 2. Scope
 
 - **Deferred by the Oracle on 2026-10-12:** "it can wait; there are more
   relevant things now".
@@ -73,7 +81,7 @@ of what a machine installs (`MIS-173`).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] numinia-assets' rule on `main` requires one approving review from
   someone other than the last pusher, dismisses stale approvals, requires the
@@ -88,6 +96,34 @@ of what a machine installs (`MIS-173`).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 1, one agent's estimate, no round.
+- Why this card: a known setting in GitHub, set by a person, verified with
+  one API call.
+- Process: haiku, about $0.34 (compared with MIS-282 and MIS-279 (weight 1,
+  $0.34, 2 min, budgeted, not closed); an estimate, not a measured cost).
+
+**Time — how much work there is**
+- 2 minutes.
+- Like: MIS-282 and MIS-279 (weight 1, $0.34, 2 min, budgeted, not closed).
+- Biggest risk: naming who reviews the Oracle's own pull requests; the
+  Scorecard reading only changes at its next scan.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

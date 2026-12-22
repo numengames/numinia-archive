@@ -4,9 +4,9 @@ uid: ""
 title: "Play-test the sample worlds and the dice table on headset and phone"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-235 — Play-test the sample worlds and the dice table on headset and phone
 
-> **Summary:** A child of MIS-202. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-235 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Play-tests the sample worlds and the dice table on a headset
+> and a phone, so results come from real devices. For engine maintainers.
+> **Epistemic:** Which steps of the sample adventures and dice table work on
+> a headset?
+> **Pragmatic:** Repeat a playable acceptance route in VR.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As Pablo, I want each sample world played on real devices, so that I can sign th
 ---
 
 ## 2. Scope
+
+- Play the Tower, the Auditorium and the Ship in Event Hall on Quest and
+  phone
+- Measure the jump circuit with real controllers
+- Check the role-play dice tower and /tirar on phone and headset
 
 The 5 cards titled `MIS-235 · …` on the board `motor-vr`, in the repository
 numinia-engine.

@@ -4,9 +4,9 @@ uid: ""
 title: "Give each community its own cover, owners and presence"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-266 — Give each community its own cover, owners and presence
 
-> **Summary:** A child of MIS-214. Its 8 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-266 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Gives each community its own cover, owners and presence. For
+> community members and organisation admins.
+> **Epistemic:** What distinguishes one community’s identity and ownership
+> from another’s?
+> **Pragmatic:** Recognise the community and find its responsible people.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,15 @@ As a community owner, I want my community page to be right, so that people see w
 
 The 8 cards titled `MIS-266 · …` on the board `numinia-com`, in the repository
 numinia-web.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Own cover per community
+- Real account id and a team derived from its id
+- Big acts need two owners or a Safe multisig
+- Presence states with a heartbeat route; role colours agree between domain
+  and store
 
 ### Out of scope
 

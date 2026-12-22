@@ -4,9 +4,9 @@ uid: ""
 title: "Finish the Town Hall: clean room, own models, one place per ball"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-224 — Finish the Town Hall: clean room, own models, one place per ball
 
-> **Summary:** A child of MIS-201. Its 7 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-224 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Finishes the Town Hall world: tidy room, own models for its
+> characters, and one engine slot per ball.
+> **Epistemic:** What interrupts the route from the Town Hall entrance to the
+> meeting point?
+> **Pragmatic:** Host a meeting in a room with a clear gathering place.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,12 @@ As a visitor, I want a finished Town Hall, so that the first sample world looks 
 ---
 
 ## 2. Scope
+
+- Town Hall hides the narrator and session robots
+- Window no longer covers the character Tobías
+- Each ball takes one engine slot
+- Square has only meaningful objects
+- Own models for Lyra, Tobías and the Oracle; photo for steam machines
 
 The 7 cards titled `MIS-224 · …` on the board `motor-vr`, in the repository
 numinia-engine.

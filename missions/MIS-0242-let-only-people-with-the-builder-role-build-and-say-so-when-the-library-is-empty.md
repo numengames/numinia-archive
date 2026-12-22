@@ -4,9 +4,9 @@ uid: ""
 title: "Let only people with the builder role build, and say so when the library is empty"
 type: mission
 status: in-review
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-29T09:25:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -32,10 +32,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-242 — Let only people with the builder role build, and say so when the library is empty
 
-> **Summary:** A child of MIS-204. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-242 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Restricts building to people with the builder role and
+> explains an empty library. For world owners and builders.
+> **Epistemic:** Does the interface correctly explain who may build?
+> **Pragmatic:** Recognise the builder role before starting an edit.
 > **Audience:** Agents · Oracles
 
 ---
@@ -50,6 +50,14 @@ As a world owner, I want building to need a role, so that only allowed people ch
 
 The 3 cards titled `MIS-242 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Building (step 4) requires a pass that allows it
+- Installer fixes MOTOR_DOMINIO from --dominio so tickets cannot be
+  forwarded
+- Empty library says it is empty because the user lacks the build role
 
 ### Out of scope
 

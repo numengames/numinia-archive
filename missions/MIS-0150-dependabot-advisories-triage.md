@@ -7,6 +7,10 @@ status: todo
 # ^ todo — the board's state for a mission awaiting assignment (`STD-001` (mission status);
 #   the retired 'backlog' value maps to this).
 priority: high
+weight: 3
+model_planned: sonnet
+budget_usd: 2.00
+budget_minutes: 18
 effort: S
 guild: "Sentinels"
 section: "Technology"
@@ -17,11 +21,11 @@ completed: null
 # REGISTRO — not consumed by the build, but every document in this archive
 # carries them (`STD-024`).
 type: mission
-version: "1.0.5"
+version: "1.0.6"
 created: "2026-09-02T15:10:00Z"
 created_source: "git:db37686"
 created_confidence: exact
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 tags: [debt, security, dependencies, dependabot, triage, DBT-007]
@@ -46,14 +50,9 @@ SPDX-License-Identifier: CC0-1.0
 -->
 # MIS-150 — Triage the open Dependabot advisories on main and close DBT-007
 
-> **Summary:** GitHub's push banner reported **10 vulnerabilities on the
-> default branch — 3 high, 4 moderate, 3 low** on 2026-08-25, a number that
-> exists only in that banner and nowhere in the corpus. `npm audit` on
-> 2026-09-04 reports **4** (2 high, 2 low) — see the execution log. Neither
-> figure is the measurement this mission owes; both are inputs to it. This
-> mission enumerates each advisory from the live source with package,
-> severity and reach, gives each a verdict (patch, accept with reason, or
-> not applicable), and closes `DBT-007`.
+> **Summary:** Lists every open dependency advisory on the main branch with
+> package, severity and reach, gives each a verdict (patch, accept or not
+> applicable) and closes debt item DBT-007.
 > **Epistemic:** whether the repository's security surface is real exposure
 > or static-build noise — measured, not assumed (DBT-007 refuses to state
 > the counts as measured; this mission measures them).
@@ -63,31 +62,15 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## Origin
+## 1. Story
 
-`debt/DBT-007-dependabot-advisories-untriaged.md` (active, severity medium).
-Its own "What would close it" block is the contract this mission executes:
-
-- [ ] The 10 are enumerated with package, severity, and whether they reach
-      built output or stop at dev/build dependencies
-- [ ] Each has a verdict: patch, accept with reason, or not applicable
-- [ ] The accepted ones carry a reason and a date, like the orphan allow-list
-- [ ] A decision on whether advisory state is surfaced anywhere the corpus
-      can see it, rather than only in a push banner
-
-The count comes from GitHub's push banner (10 · 3 high · 4 moderate ·
-3 low) and is **unverified** — the counts may have changed since 2026-08-25.
-The first act of execution is to re-measure from the live source. A partial
-re-measurement on 2026-09-04 already contradicts it (see the execution log):
-`npm audit` reports 4, and the Dependabot API returned HTTP 403 to the
-agent's token. The enumeration this mission owes still has to come from the
-Dependabot alerts themselves, which is what DBT-007 asks for; `npm audit`
-sees the npm tree, not GitHub's advisory state, and the two are not the same
-source.
+As an agent, I want every open dependency advisory enumerated with a
+verdict and a reason, so that the repository's security exposure is
+measured instead of read off a banner.
 
 ---
 
-## Scope
+## 2. Scope
 
 Triage the Dependabot advisory state of **this repository only**
 (`numengames/numinia-nwos`), on `main`:
@@ -122,7 +105,29 @@ Triage the Dependabot advisory state of **this repository only**
 - No dependency audit beyond the advisories themselves (no "while we're
   here" upgrades).
 
-## Out of scope
+### Origin
+
+`debt/DBT-007-dependabot-advisories-untriaged.md` (active, severity medium).
+Its own "What would close it" block is the contract this mission executes:
+
+- [ ] The 10 are enumerated with package, severity, and whether they reach
+      built output or stop at dev/build dependencies
+- [ ] Each has a verdict: patch, accept with reason, or not applicable
+- [ ] The accepted ones carry a reason and a date, like the orphan allow-list
+- [ ] A decision on whether advisory state is surfaced anywhere the corpus
+      can see it, rather than only in a push banner
+
+The count comes from GitHub's push banner (10 · 3 high · 4 moderate ·
+3 low) and is **unverified** — the counts may have changed since 2026-08-25.
+The first act of execution is to re-measure from the live source. A partial
+re-measurement on 2026-09-04 already contradicts it (see the execution log):
+`npm audit` reports 4, and the Dependabot API returned HTTP 403 to the
+agent's token. The enumeration this mission owes still has to come from the
+Dependabot alerts themselves, which is what DBT-007 asks for; `npm audit`
+sees the npm tree, not GitHub's advisory state, and the two are not the same
+source.
+
+### Out of scope
 
 What someone would reasonably expect to be included and is not:
 
@@ -134,7 +139,7 @@ What someone would reasonably expect to be included and is not:
 
 ---
 
-## Acceptance criteria
+## 3. Acceptance criteria
 
 > Every criterion must be FALSE at the base commit (`db37686`). Assert the
 > final state, not a delta. Verifiable by someone who did not do the work.
@@ -164,7 +169,32 @@ What someone would reasonably expect to be included and is not:
 
 ---
 
-## Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 3, set by one agent; not a sealed round.
+- Why this card: each advisory needs a judgement on reach and on whether a
+  bump is safe.
+- Process: sonnet, about $2.00 (compared with MIS-272, harden repository
+  settings, weight 2, budgeted $2.10 and 18 minutes, and with the closed
+  MIS-278, weight 3, budgeted $1.00 and 5 minutes).
+
+**Time — how much work there is**
+- 18 minutes.
+- Like: MIS-272, by its budget, not a measured time.
+- Biggest risk: the Dependabot alerts cannot be read with the agent's
+  token.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes. Not before, and not with intentions.
 Add here — never edit `Scope` or the criteria to match what happened.)*
@@ -175,3 +205,7 @@ Add here — never edit `Scope` or the criteria to match what happened.)*
 - **Closed:** YYYY-MM-DD · **by:**
 
 ---
+
+## 6. Invoice
+
+Not measured yet.

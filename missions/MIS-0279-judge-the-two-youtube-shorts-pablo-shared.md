@@ -3,10 +3,10 @@ id: "MIS-279"
 uid: ""
 title: "Judge the two YouTube shorts Pablo shared"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Operations"
@@ -20,7 +20,7 @@ budget_usd: 0.34
 budget_minutes: 2
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 parent_mission: "MIS-216"
 ---
 
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-279 — Judge the two YouTube shorts Pablo shared
 
-> **Summary:** A child of MIS-216. Its 1 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-279 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Judges two shared YouTube shorts and records a short verdict.
+> For the owner deciding if they are worth it.
+> **Epistemic:** Which aspects of the two short videos support the intended
+> message?
+> **Pragmatic:** Choose what to keep or change in the next recording.
 > **Audience:** Agents · Oracles
 
 ---
@@ -47,6 +48,9 @@ As Pablo, I want the shorts assessed, so that I know if they are worth acting on
 
 ## 2. Scope
 
+- Short verdict on the diagrams and «is it worth it» for both shorts
+- Verdict written where the owner can read it
+
 The 1 cards titled `MIS-279 · …` on the board `motor-vr`, in the repository
 numinia-engine.
 
@@ -58,9 +62,9 @@ The rest of MIS-216: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-279 · …` is open on the Hermes boards — today 1 are open
-- [ ] A short verdict covers the diagrams and «is it worth it» for both shorts — today they are unreviewed
-- [ ] The verdict is written where Pablo can read it — today there is none
+- [x] No card titled `MIS-279 · …` is open on the Hermes boards — today 1 are open
+- [x] A short verdict covers the diagrams and «is it worth it» for both shorts — today they are unreviewed
+- [x] The verdict is written where Pablo can read it — today there is none
 
 ---
 
@@ -76,6 +80,12 @@ The rest of MIS-216: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: The verdict on both shorts is written in
+the browser study, note 54, dated 2026-10-26. Tests were not run again.
 
 ---
 

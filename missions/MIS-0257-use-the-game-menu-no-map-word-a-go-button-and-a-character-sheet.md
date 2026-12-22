@@ -4,9 +4,9 @@ uid: ""
 title: "Use the game menu: no «map» word, a Go button and a character sheet"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-257 — Use the game menu: no «map» word, a Go button and a character sheet
 
-> **Summary:** A child of MIS-212. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-257 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Improves the game menu: no «map» word, a working Go button and
+> a one-screen character sheet. For players.
+> **Epistemic:** Can a visitor find the intended destination without guessing
+> menu terminology?
+> **Pragmatic:** Navigate to another location directly from the game menu.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As a player, I want a menu that is easy to read, so that I can reach my map, she
 ---
 
 ## 2. Scope
+
+- Menu drops the word «map» and shows the north as a button
+- «Go» walks the character to the marked destination
+- Character sheet with name, inventory and adventures on one screen
+- Top line says «Pieces gathered 3/3» when the group completes
 
 The 4 cards titled `MIS-257 · …` on the board `motor-vr`, in the repository
 numinia-engine.

@@ -4,9 +4,9 @@ uid: ""
 title: "A machine never takes more than it holds: each world reserves its share, the machine refuses a world that does not fit, and the room says why"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, capacity, admission-control, numinia-web]
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 12.50
+budget_minutes: 75
 effort: M
 executor: hybrid
 assigned_to: null
@@ -33,14 +37,8 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-163 — A machine never takes more than it holds
 
-> **Summary:** A machine's door accepts any Create or Start today, whatever
-> the machine already carries: open-1 runs two worlds whose ceilings add up
-> to 4 GB of memory and 3 processors, the whole machine and more. This
-> mission gives each world a reservation — the memory and processor its
-> machine sets aside for it — beside its ceiling; the machine counts
-> reservations against what it can give and refuses a world that does not
-> fit; the room shows *open-1: 3 of 3.5 GB reserved* and switches Create and
-> Start off, saying why.
+> **Summary:** Each world reserves its share of a machine; the machine
+> refuses a world that does not fit, and the Worlds room explains why.
 > **Epistemic:** The difference between what a world is promised (its
 > reservation, which the count uses) and what it spends this minute
 > (`MIS-162`, which the count shows but does not use: an empty world can fill
@@ -49,9 +47,17 @@ SPDX-License-Identifier: CC0-1.0
 > goes to sleep to make room.
 > **Audience:** Agents · Oracles
 
+
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want a machine to refuse a world that does not fit, so that
+it never carries more than it holds.
+
+---
+
+## 2. Scope
 
 - **The order gains a reservation** (memory and processor) beside its
   ceiling. The starting point is what César's paused AWS cluster asked for
@@ -91,7 +97,7 @@ counting network bandwidth.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] `curl -s https://open-1.numinia.com/fleet/v1/machine` answers memory,
   processors and disk: total, kept for the machine, reserved by worlds,
@@ -114,6 +120,33 @@ counting network bandwidth.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8. Why: admission control across the door, the reconciler and the
+  room, where two requests at once must not both pass.
+- Process: Sonnet with an Opus rescue, about $12.50, by comparison with
+  MIS-0244 (weight 8, $12.50, 75 minutes, budgeted).
+
+**Time — how much work there is**
+- 75 minutes, by the same comparison.
+- Over 30 minutes, so it needs more than one board card.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

@@ -4,9 +4,9 @@ uid: ""
 title: "The first machine of the public fleet obeys the order book: open-1 brings up the first world from its card and its order"
 type: mission
 status: todo
-version: "0.3.1"
+version: "0.3.2"
 created: "2026-10-09T17:30:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, gitops, numinia-assets, reconciler]
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 12.50
+budget_minutes: 75
 effort: M
 executor: hybrid
 assigned_to: null
@@ -33,11 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-156 — The first machine of the public fleet obeys the order book
 
-> **Summary:** One new, small server in France (`open-1`) reads the order
-> book that `ADR-069` decides (numinia-assets `open-worlds/`) and brings up,
-> stops and starts the worlds whose orders name it. The first world gets a
-> card in `objects/` and an order. Turning a world on or off becomes one
-> word in one file and a merged pull request.
+> **Summary:** Brings up the first machine of the public fleet, open-1, which
+> reads the order book and starts, stops and runs the first world named in
+> its order.
 > **Epistemic:** The smallest fleet that proves the model: a machine that
 > obeys git and nothing else. Copies, the console and keys are their own
 > missions (`MIS-158`, `MIS-159`, `MIS-160`); the cost model is `MIS-161`.
@@ -48,7 +50,15 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want a fleet machine to bring up a world from its card and
+its order, so that turning a world on or off is one signed change, with no
+login at the machine.
+
+---
+
+## 2. Scope
 
 - **The order book** (done 2026-10-09, numinia-assets #8): the folder
   `open-worlds/`, its README, its CC0 row and the test that refuses a
@@ -84,7 +94,7 @@ Out of scope, each its own mission:
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] `https://<the first world's domain>/status` answers with uptime and an
   engine commit equal to the image named in its order. Today: no world runs
@@ -108,7 +118,30 @@ Out of scope, each its own mission:
 
 ---
 
-## Execution log
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8 «hace sudar», not sealed in a round.
+- Why this card: a new machine, a bootstrap and a reconciler that must obey
+  signed or written orders safely, across a server and a repository.
+- Process: Sonnet with an Opus rescue, about $12.50 (compared with MIS-244
+  (server commands to players; weight 8, $12.50, 75 minutes budgeted); no
+  measured cost).
+
+**Time — how much work there is**
+- 75 minutes.
+- Like: MIS-244, a budgeted card, not a measured one.
+- Biggest risk: the real server: bootstrap failures that only show on a
+  fresh VPS.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 **2026-10-12 — the Oracle replaced the pull-request book.** Each machine now
 keeps its own book and obeys requests the Oracle's wallet signs, checked by
@@ -124,8 +157,12 @@ the machine itself; no pull request and no login at the machine
 - the card for OVH is written (`SYS-012`); no world has its card yet
   (`DBT-025`).
 
----
-
-## 3. Closure
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

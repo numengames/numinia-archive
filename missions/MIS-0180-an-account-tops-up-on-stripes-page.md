@@ -4,9 +4,9 @@ uid: ""
 title: "An account tops up on Stripe's page: one Stripe customer per account, each country's tax computed and the tax ID collected, invoices on Stripe's portal, and every Stripe event counted once"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,6 +14,10 @@ tags: [payments, stripe, vat, invoices, pay-per-use, numinia-web]
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 15.00
+budget_minutes: 90
 effort: M
 executor: hybrid
 assigned_to: null
@@ -34,13 +38,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-180 — An account tops up on Stripe's page
 
-> **Summary:** A top-up happens on Stripe's own page, from 10 euros. Each
-> account — personal or team — is one Stripe customer, so its billing
-> details stay for the next top-up and its invoices sit together on
-> Stripe's portal. Stripe computes each country's tax and collects a
-> company's tax ID, and issues one invoice per top-up. The till learns of a
-> payment only from Stripe's events, each verified and counted once, and
-> holds a key that cannot refund.
+> **Summary:** An account tops up on the payment provider's page: one
+> customer per account, tax computed and tax ID collected, invoices on its
+> portal, and each event counted once.
 > **Epistemic:** What proves a top-up, how VAT splits it, and which Stripe
 > permissions the till holds and which it lacks.
 > **Pragmatic:** The balance rises within a minute of paying, whether or
@@ -49,7 +49,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an account holder, I want to top up my account with the right tax and
+invoice, so that my balance and records are correct.
+
+---
+
+## 2. Scope
 
 - **The Oracle, in Stripe's test mode first** (`STD-033` PAY-004,
   `PRO-020`): creates the top-up products and prices — for consumers with
@@ -83,7 +90,7 @@ request; the screens (`MIS-183`); the monthly cross-check (`MIS-184`).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] In test mode, "+10 euros" from a personal account writes one lot of
   8.26 euros with 1.74 of VAT and its Stripe invoice, and "+10 euros" from a
@@ -104,6 +111,34 @@ request; the screens (`MIS-183`); the monthly cross-check (`MIS-184`).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, one agent's estimate, no round.
+- Why this card: money, tax and signed events that must count once, with an
+  opus rescue.
+- Process: sonnet, about $15.00 (compared with MIS-250 (weight 8, $15.00,
+  90 min, budgeted, not closed); an estimate, not a measured cost).
+
+**Time — how much work there is**
+- 90 minutes.
+- Like: MIS-250 (weight 8, $15.00, 90 min, budgeted, not closed).
+- Biggest risk: Stripe test mode depends on the Oracle's setup; over 30
+  minutes, so it should be split.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

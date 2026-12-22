@@ -4,9 +4,9 @@ uid: ""
 title: "The house enters a client's world only when the client asks or for security: the signed request says why, the door's log keeps it, and the contract says so"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T22:13:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, admin-code, data-protection, contracts, n
 license: "CC0-1.0"
 
 priority: medium
+weight: 5
+model_planned: sonnet
+budget_usd: 6.25
+budget_minutes: 38
 effort: S
 executor: hybrid
 assigned_to: null
@@ -32,14 +36,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-176 — The house enters a client's world only when the client asks or for security
 
-> **Summary:** Once a client's world runs on the fleet, the house holds two
-> ways into it: it operates the machine, and an Oracle can see or change
-> the world's admin code with one signature (`MIS-170`), and with it act
-> inside the world. This mission keeps the two apart. The house operates
-> every machine; inside a client's world the owner is the client, and the
-> house enters only when the client asks or for security, with the reason
-> signed in the request and kept in the door's log — and the hosting terms
-> and the data processing agreement say so.
+> **Summary:** The house enters a client's world only when the client asks or
+> for security: each signed code request states its reason, the door's log
+> keeps it, and the contract says so.
 > **Epistemic:** Who may enter a client's world, why, and where each entry
 > is written down.
 > **Pragmatic:** A client reads in its contract when the house may enter
@@ -48,7 +47,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want the house to enter my world only when I ask or for
+security, so that my world stays mine.
+
+---
+
+## 2. Scope
 
 - **Two roles.** The house operates every machine: it stops, starts,
   copies and deletes any world, for security, illegal content or
@@ -82,7 +88,7 @@ by itself when its payment stops (`MIS-169`).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] Every signed `ShowWorldCode` and `RotateWorldCode` carries its reason
   — the client asked, security, or the house's own world — in the typed
@@ -108,6 +114,36 @@ by itself when its payment stops (`MIS-169`).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5 «sube el nivel», not sealed in a round.
+- Why this card: a change to signed data and the door, a dialog in five
+  languages and legal wording that must match both.
+- Process: Sonnet, about $6.25 (compared with MIS-261 (an organisation
+  writes and publishes its conditions; weight 5, $6.25, 38 minutes
+  budgeted); no measured cost).
+
+**Time — how much work there is**
+- 38 minutes.
+- Like: MIS-261, a budgeted card, not a measured one.
+- Biggest risk: review of the legal text by a person.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

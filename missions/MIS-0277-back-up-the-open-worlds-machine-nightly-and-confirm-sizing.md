@@ -4,9 +4,9 @@ uid: ""
 title: "Back up the open-worlds machine nightly and confirm sizing"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Operations"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-277 — Back up the open-worlds machine nightly and confirm sizing
 
-> **Summary:** A child of MIS-216. Its 3 cards on the Hermes board
-> `numen-games` carry the title prefix `MIS-277 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Backs up the open-worlds machine nightly and confirms server
+> sizing. For fleet operators.
+> **Epistemic:** What evidence shows that the expected nightly backup exists
+> and is recoverable?
+> **Pragmatic:** Identify a missing or incomplete backup before it is needed.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,10 @@ As an operator, I want nightly backups and verified release assumptions, so that
 ---
 
 ## 2. Scope
+
+- Nightly backup timer with 14-day retention on open-worlds/machine
+- Verify release.py's three assumptions on open-1
+- VPS-3 OVH load test confirming the Large size
 
 The 3 cards titled `MIS-277 · …` on the board `numen-games`, in the repository
 numengames-web.

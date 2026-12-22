@@ -3,10 +3,10 @@ id: "MIS-178"
 uid: ""
 title: "Each night closes the day: at 00:30 UTC the till charges one line per world by its state and size, waits for a day nobody measured, and at zero stops the running worlds and keeps the stopped ones 90 days for free"
 type: mission
-status: todo
-version: "0.2.1"
+status: done
+version: "0.2.3"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,10 +14,14 @@ tags: [payments, ledger, pay-per-use, hosting, fleet, numinia-web]
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 12.50
+budget_minutes: 75
 effort: M
 executor: agent
 assigned_to: null
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 parent_mission: "MIS-169"
 depends_on: ["MIS-177"]
@@ -34,14 +38,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-178 — Each night closes the day
 
-> **Summary:** Every night the till closes the UTC day that has just
-> ended: for each world it writes one line with its minutes running and
-> stopped, priced at that day's tariff. It never estimates a day nobody
-> measured, and it never charges the same day twice. When a close leaves an
-> account at zero, that account's running worlds are listed to stop for
-> balance and its stopped worlds are kept for free, 90 days by the
-> tariff's rule. Until machines count their days (`MIS-185`), a pretend
-> meter feeds it.
+> **Summary:** Each night at 00:30 UTC the till charges one line per world by
+> state and size, never estimates an unmeasured day, and at zero stops
+> running worlds and keeps stopped ones free for 90 days.
 > **Epistemic:** When a day is charged, what makes a day's line right, and
 > what happens to worlds when the money ends.
 > **Pragmatic:** The till charges and protects worlds with no machine
@@ -50,7 +49,15 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an organisation admin, I want each day charged once at a known time, so
+that my balance is predictable and my stopped worlds are kept when it
+reaches zero.
+
+---
+
+## 2. Scope
 
 - **The run.** A scheduled run fires at 00:30 UTC every night and closes
   every UTC day that has ended and is not closed yet. Running it again
@@ -84,27 +91,57 @@ Out of scope: deleting a world when its date comes, which is the machine's
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
-- [ ] A run over a test day writes exactly one line per world, and a second
+- [x] A run over a test day writes exactly one line per world, and a second
   run over the same day writes none. Today: nothing closes a day.
-- [ ] Every day is charged over 1,440 minutes, the days Spain changes its
+- [x] Every day is charged over 1,440 minutes, the days Spain changes its
   clock included: the till's tests charge 25 October 2026 and 28 March 2027
   as days of 1,440 minutes and refuse a reading longer than that. Today: no
   day is charged.
-- [ ] A day whose meter did not answer shows as pending and is charged by
+- [x] A day whose meter did not answer shows as pending and is charged by
   the first run that reads it, up to 35 days later; a day older than that is
   reported and never estimated. Today: nothing reads a machine's day.
-- [ ] When a close leaves an account at or below zero, the run lists that
+- [x] When a close leaves an account at or below zero, the run lists that
   account's running worlds to stop for balance, charges its stopped worlds
   nothing from then on, and gives each a deletion date as many days later
   as the tariff's rule says; the next top-up ends the keeping-for-free from
   the following day and starts no world. Today: no account has a balance.
-- [ ] The run has one schedule, 00:30 UTC, the same all year. Today: the
+- [x] The run has one schedule, 00:30 UTC, the same all year. Today: the
   till does not exist (`MIS-177`).
 
 ---
 
-## 3. Closure
+## 4. Budget
 
-*(Fill when the mission closes.)*
+**Weight — how much thinking it needs**
+- Card: 8, not sealed by a round of estimators.
+- Why this card: it charges money: idempotent closing, pending days, the
+  zero-balance rules and their tests.
+- Process: sonnet with an opus rescue, about $12.50.
+
+**Time — how much work there is**
+- 75 minutes.
+- Like: MIS-244 (in progress; card 8, sonnet, $12.50, 75 min) and MIS-253
+  (in progress; card 8, sonnet, $12.50, 75 min). These are budgets, not
+  measured costs.
+- Over 30 minutes: the template asks to split it into more missions.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-platform `3706e7aa` (#108): the
+nightly close at 00:30 UTC and its tests. Tests were not run again.
+
+---
+
+## 6. Invoice
+
+Not measured yet.

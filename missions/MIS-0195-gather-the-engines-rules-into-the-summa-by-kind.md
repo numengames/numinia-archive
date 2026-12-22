@@ -4,9 +4,9 @@ uid: ""
 title: "Gather the engine's rules into the Summa by kind"
 type: mission
 status: in-progress
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-16T14:20:00Z"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [engine, principles, standards, procedures, vocabulary, summa]
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 20.00
+budget_minutes: 120
 effort: XL
 executor: agent
 assigned_to: "ursa"
@@ -33,13 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-195 — Gather the engine's rules into the Summa by kind
 
-> **Summary:** Numinia Engine is being built faster than the archive learns
-> of it, and what binds its work lives only in its own repository and in a
-> study folder outside git. The Oracle ruled that the source of truth is the
-> Summa: what is a principle goes to `principles/`, what is a policy to
-> `standards/`, what is a procedure to `procedures/`, and the engine is
-> defined in the vocabulary as a product. The engine's repository then
-> points at the Summa instead of holding the rules.
+> **Summary:** Moves the rules binding the engine's work from its repository
+> into the Summa, filed by kind (principles, standards, procedures), with the
+> engine's AGENTS.md citing them.
 > **Epistemic:** Which of the engine's rules are principles, which are
 > policies and which are procedures, and which existing document already
 > carries each.
@@ -49,7 +49,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an engine maintainer, I want the engine's binding rules held in the
+Summa by kind, so that there is one source of truth.
+
+---
+
+## 2. Scope
 
 The Oracle's ruling (chat, 2026-10-16): the Summa is the source of truth; each
 engine rule goes to the series of its kind; Numinia Engine is a word of the
@@ -79,7 +86,7 @@ book that is the set of those documents, built like every other book.
 > the first draft of the mission, written the same day before the Oracle's
 > ruling; nothing had been pushed.)
 
-## Out of scope
+### Out of scope
 
 The engine's book. It is a view over the documents (`web/src/lib/book.ts`:
 chapters, parts, sections read from the files), so it is built after they are
@@ -89,7 +96,7 @@ becomes a proposed `ADR`).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] `STD-026` defines *Numinia Engine*. Today (base commit):
   `git grep -c "Numinia Engine" -- standards/STD-026-operative-vocabulary.md`
@@ -106,6 +113,36 @@ becomes a proposed `ADR`).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, not sealed by a round of estimators.
+- Why this card: every binding rule has to be classified, matched to an
+  existing document or written, across two repositories.
+- Process: sonnet with an opus rescue, about $20.00.
+
+**Time — how much work there is**
+- 120 minutes.
+- Like: MIS-266 (in progress; card 8, sonnet, $20.00, 120 min) and MIS-256
+  (todo; card 5, sonnet, $6.25, 38 min), a narrower documentation card.
+  These are budgets, not measured costs.
+- Over 30 minutes: the template asks to split it into more missions.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Filled when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

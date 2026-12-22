@@ -3,10 +3,10 @@ id: "MIS-253"
 uid: ""
 title: "Make worlds load fast: zone manifests, model LOD and a client size gate"
 type: mission
-status: in-progress
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 12.50
 budget_minutes: 75
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:11:24Z"
 parent_mission: "MIS-210"
 ---
 
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-253 — Make worlds load fast: zone manifests, model LOD and a client size gate
 
-> **Summary:** A child of MIS-210. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-253 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes worlds load faster with model LOD, zone manifests and a
+> client size limit. For players and engine maintainers.
+> **Epistemic:** Which assets delay first entry and which can wait?
+> **Pragmatic:** Load nearby content before distant detail.
 > **Audience:** Agents · Oracles
 
 ---
@@ -50,6 +50,14 @@ As a visitor, I want worlds to load fast, so that I am in quickly even on a weak
 The 5 cards titled `MIS-253 · …` on the board `motor-vr`, in the repository
 numinia-engine.
 
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- LOD for models at ingest
+- sha256 manifest per zone with hash cache
+- Client ≤ 300 kB gz in npm run gates
+- Distant people drawn as one call; decided far behaviour for VRM avatars
+
 ### Out of scope
 
 The rest of MIS-210: its other children.
@@ -58,9 +66,9 @@ The rest of MIS-210: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-253 · …` is open on the Hermes boards — today 5 are open
+- [x] No card titled `MIS-253 · …` is open on the Hermes boards — today 5 are open
 - [ ] Models get LOD at ingest, each zone has a sha256 manifest with hash cache, and the client stays ≤ 300 kB gz in npm run gates — today there is no LOD, manifest or size gate
-- [ ] People far away draw as one call and VRM avatars have a decided far behaviour, with the PR open — today far avatars cost full draw calls
+- [x] People far away draw as one call and VRM avatars have a decided far behaviour, with the PR open — today far avatars cost full draw calls
 
 ---
 
@@ -76,6 +84,14 @@ The rest of MIS-210: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code. Evidence, numinia-engine main: LOD at ingest, `/manifiesto.json` with
+sha256, a size gate, and far avatars as capsules, `3f78cc57` (#258). The
+second criterion stays unticked: the gate is 1 MB, not 300 kB, because the
+Oracle raised it on 2026-10-19. Tests were not run again.
 
 ---
 

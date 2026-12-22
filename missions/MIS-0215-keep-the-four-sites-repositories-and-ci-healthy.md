@@ -4,9 +4,9 @@ uid: ""
 title: "Keep the four sites' repositories and CI healthy"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-25T15:30:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_minutes: 45
 executor: agent
 assigned_to: "ursa"
 completed: null
-sub_missions: ["MIS-270", "MIS-271", "MIS-272", "MIS-273"]
+sub_missions: ["MIS-271", "MIS-272", "MIS-273"]
 ---
 
 <!--
@@ -30,13 +30,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-215 — Keep the four sites' repositories and CI healthy
 
-> **Summary:** A parent mission, split into 4 child missions
-> (MIS-270, MIS-271, MIS-272, MIS-273); each child holds the board cards
+> **Summary:** A parent mission, split into 3 child missions
+> (MIS-271, MIS-272, MIS-273); each child holds the board cards
 > titled with its own number.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-215 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** Which of the four sites can accept changes without running
+> the intended checks?
+> **Pragmatic:** See which release needs attention before delivery.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,7 +48,7 @@ As anyone who opens a pull request on one of our sites, I want real CI, formatti
 
 ## 2. Scope
 
-Real CI for pull requests to «tren» branches, formatting and lint enforced on numengames-web, Dependabot's cool-down, the rollback workflow's shell injection, the PR template's checkboxes, missing community files in numinia-assets.
+Formatting and lint enforced on numengames-web, Dependabot's cool-down, the rollback workflow's shell injection, the PR template's checkboxes, missing community files in numinia-assets.
 
 Repositories: numinia-web · numengames-web · numinia-assets. A parent: each child card is one pull request in one
 repository.
@@ -62,8 +61,7 @@ Each site's features.
 
 ## 3. Acceptance criteria
 
-- [ ] Its 4 child missions are done — today none is
-- [ ] Pull requests to «tren/*» branches run the full CI — today they do not
+- [ ] Its 3 child missions are done — on 2026-12-22, MIS-272 and MIS-273 are
 - [ ] numengames-web's CI fails on unformatted code — today lint does not block
 
 ---

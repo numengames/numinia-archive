@@ -4,9 +4,9 @@ uid: ""
 title: "The till signs three things a machine checks — a short team pass, 'this account has credit for a world of this size' and 'stop this world for balance' — with keys of its own that change without stopping a machine"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [payments, fleet, signatures, eip-712, capabilities, security, numinia-web
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 10.00
+budget_minutes: 60
 effort: S
 executor: agent
 assigned_to: null
@@ -34,13 +38,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-181 — The till signs three things a machine checks
 
-> **Summary:** Money and machines never touch directly (`ADR-070`). The
-> till signs three short statements a machine can check by itself: a team
-> pass, "this wallet is a member of this team with this role until this
-> time"; "this account has credit for a world of this size until this
-> time"; and "stop this world for balance". None of them deletes, copies
-> or opens a world. They are signed with keys of the till's own, one for
-> passes and one for money, that a machine can change without stopping.
+> **Summary:** The till signs three statements a machine can check alone
+> (team pass, credit for a world size, stop for balance), with keys that can
+> be changed without stopping a machine.
 > **Epistemic:** What the till may vouch for, and why a stolen till still
 > cannot delete or copy a world.
 > **Pragmatic:** The machine's side (`MIS-186`) is built against a file of
@@ -49,7 +49,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an engine maintainer, I want machines to verify the till's signed
+statements by themselves, so that money and machines never touch directly.
+
+---
+
+## 2. Scope
 
 - **Typed data** in the fleet's signature format (EIP-712), under a domain
   of the till's own, so that no signature of the till can pass for an
@@ -76,7 +83,7 @@ asks for, and when (`MIS-183`).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] The till signs a team pass only for a wallet that is a member of that
   team, with that member's role, expiring at most 15 minutes ahead, and a
@@ -97,6 +104,35 @@ asks for, and when (`MIS-183`).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+**Weight — how much thinking it needs**
+- Card: 8 «hace sudar». Signatures that authorise money and machine actions
+  leave little room for error.
+- Process: sonnet with an opus rescue, about $10.00 (compared with MIS-260,
+  budgeted: weight 8, $10.00).
+
+**Time — how much work there is**
+- 60 minutes. Over 30: split before starting.
+- Like: MIS-260, budgeted at 60 minutes.
+- Biggest risk: the typed data and the examples file having to change once
+  the machine side reads them.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

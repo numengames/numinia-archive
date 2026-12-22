@@ -4,9 +4,9 @@ uid: ""
 title: "A world is paid for by the day from a prepaid balance: an account tops up on Stripe's page, each night charges each of its worlds by state and size, and at zero the worlds stop and nothing is lost"
 type: mission
 status: in-progress
-version: "0.4.1"
+version: "0.4.2"
 created: "2026-10-12T13:27:54+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, payments, stripe, ledger, pay-per-use, teams, fl
 license: "CC0-1.0"
 
 priority: high
+weight: 5
+model_planned: sonnet
+budget_usd: 7.50
+budget_minutes: 45
 effort: XL
 executor: hybrid
 assigned_to: "ursa"
@@ -34,22 +38,26 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-169 — A world is paid for by the day from a prepaid balance
 
-> **Summary:** numen.games/hosting sells a world's hosting by request,
-> proposal and invoice, and no site takes a payment for a world. This
-> mission makes a world payable the way Hermes Cloud is: an account — a
-> person's own or a team's — tops up a balance in euros on Stripe's page,
-> each night each of its worlds costs one line by its state and size, and
-> at zero the worlds stop and nothing is lost (`ADR-070`). It carries the
-> whole route; each piece is a child mission.
+> **Summary:** Makes a world payable by the day from a prepaid balance: an
+> account tops up, each night charges each world by state and size, and at
+> zero the worlds stop with nothing lost.
 > **Epistemic:** What a world is sold as, what proves it was paid, and the
 > order in which the pieces land.
 > **Pragmatic:** A client gets a world without a call, sees what it costs
 > before creating it, and leaves with it whole.
 > **Audience:** Agents · Oracles · Clients
 
+
 ---
 
-## 1. Scope
+## 1. Story
+
+As an organisation admin, I want to pay for my worlds from a prepaid
+balance charged by the day, so that I pay for use and lose nothing at zero.
+
+---
+
+## 2. Scope
 
 - **What is sold:** a world's day, running or stopped, priced by the size
   its machine reserves for it; a running day costs far more than a stopped
@@ -94,7 +102,7 @@ proposal and invoice; Metronome.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] In Stripe's test mode the whole path runs once, end to end, and its
   evidence is linked here: a person signs in, creates a team and invites a
@@ -118,7 +126,27 @@ proposal and invoice; Metronome.
 
 ---
 
-## Execution log
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5. Why: one end-to-end run in test mode that crosses every piece
+  and keeps its evidence.
+- Process: Sonnet, about $7.50, by comparison with MIS-0233 (weight 5,
+  $7.50, 45 minutes, budgeted).
+
+**Time — how much work there is**
+- 45 minutes, by the same comparison.
+- The estimate covers this parent mission only; each child mission carries
+  its own work.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 **2026-10-12 — the route to the first paid world, measured against
 numen.games/hosting as published that day.** The order of work below is the
@@ -179,8 +207,12 @@ a button to publish, because prices will change often: `MIS-184` becomes
 that price room, and the screen of the till's money it also held moves to
 `MIS-189`, after Stripe.
 
----
-
-## 3. Closure
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

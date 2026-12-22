@@ -4,9 +4,9 @@ uid: ""
 title: "Ask Invopop whether gobl.es.verifactu is Apache or AGPL"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-282 — Ask Invopop whether gobl.es.verifactu is Apache or AGPL
 
-> **Summary:** A child of MIS-217. Its 1 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-282 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Asks the vendor which licence gobl.es.verifactu really has and
+> records the answer. For maintainers deciding whether it can be used.
+> **Epistemic:** Which licence governs the exact version of the invoicing
+> library?
+> **Pragmatic:** Decide whether the intended integration is compatible with
+> that licence.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,9 @@ As the Numinia team, I want the licence clarified, so that we can use the Verifa
 ---
 
 ## 2. Scope
+
+- Ask whether gobl.es.verifactu is Apache (README) or AGPL (LICENSE)
+- Record the answer
 
 The 1 cards titled `MIS-282 · …` on the board `numinia-com`, in the repository
 numinia-web.

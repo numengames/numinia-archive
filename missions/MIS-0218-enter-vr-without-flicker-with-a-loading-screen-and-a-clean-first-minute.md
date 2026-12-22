@@ -4,9 +4,9 @@ uid: ""
 title: "Enter VR without flicker, with a loading screen and a clean first minute"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-218 — Enter VR without flicker, with a loading screen and a clean first minute
 
-> **Summary:** A child of MIS-200. Its 6 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-218 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Entering VR is smooth: no flicker when turning the head, a
+> loading screen first, a clean exit from the Town Hall, and readable tips.
+> **Epistemic:** At what point in the first minute does the headset display
+> flicker?
+> **Pragmatic:** Enter VR through a continuous loading sequence.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,14 @@ As a visitor putting on a headset, I want to enter a world smoothly, so that I d
 
 The 6 cards titled `MIS-218 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- No flicker when entering VR and turning the head
+- 2D loading screen appears first on entry
+- No jolt leaving the Town Hall; nobody buried in the floor
+- Entry bubble and walking tips readable with hands or controller
 
 ### Out of scope
 

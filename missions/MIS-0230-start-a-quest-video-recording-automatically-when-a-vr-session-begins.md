@@ -4,9 +4,9 @@ uid: ""
 title: "Start a Quest video recording automatically when a VR session begins"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-230 — Start a Quest video recording automatically when a VR session begins
 
-> **Summary:** A child of MIS-202. Its 1 cards on the Hermes board
-> `hermes-mejora` carry the title prefix `MIS-230 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Starts video recording automatically when a VR session begins
+> on the headset, so it can be reviewed afterwards.
+> **Epistemic:** Does recording begin at the intended point in a headset
+> session?
+> **Pragmatic:** Capture the start of an authorised VR test without a second
+> manual action.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,9 @@ As Pablo, I want Quest sessions recorded automatically, so that I do not forget 
 ---
 
 ## 2. Scope
+
+- VR session start begins video recording without a manual step
+- Recording available for review after the session
 
 The 1 cards titled `MIS-230 · …` on the board `hermes-mejora`, in the repository
 hermes-mejora.

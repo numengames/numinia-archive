@@ -4,9 +4,9 @@ uid: ""
 title: "Finish the Gallery and let each world set its own Ancestors hall"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-228 — Finish the Gallery and let each world set its own Ancestors hall
 
-> **Summary:** A child of MIS-201. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-228 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Finishes the Gallery and lets each world set its own Ancestors
+> hall.
+> **Epistemic:** Which gallery choices are specific to a world rather than
+> shared globally?
+> **Pragmatic:** Prepare a gallery without changing another world’s settings.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,13 @@ As a world owner, I want my own gallery people and Ancestors hall, so that my wo
 
 The 3 cards titled `MIS-228 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Own models for curator, critic and visitors (part 1 of 2)
+- Ancestors hall has its own ceiling and light
+- Any world can set its Ancestors from a world file
 
 ### Out of scope
 

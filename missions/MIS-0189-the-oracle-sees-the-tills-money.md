@@ -4,9 +4,9 @@ uid: ""
 title: "The Oracle sees the till's money: collected against consumed in a month, the client balances, the month's cross-check with Stripe, and every adjustment by hand with who and why"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-13T14:17:50+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,6 +14,10 @@ tags: [payments, ledger, reconciliation, pay-per-use, numinia-web]
 license: "CC0-1.0"
 
 priority: medium
+weight: 3
+model_planned: sonnet
+budget_usd: 5.00
+budget_minutes: 23
 effort: M
 executor: agent
 assigned_to: null
@@ -34,21 +38,25 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-189 — The Oracle sees the till's money
 
-> **Summary:** A screen for Oracles only, beside the price room
-> (`MIS-184`): what came in and what was consumed in a month, the client
-> balances — paid and not yet consumed — whether the ledger matches
-> Stripe's report for that month, the accounts and their state, and
-> adjustments by hand, each with who and why. It was the first half of
-> `MIS-184` until the price room was built on its own, and it waits for
-> Stripe (`MIS-180`).
+> **Summary:** An Oracle-only screen shows a month's money collected against
+> consumed, client balances, the cross-check with the payment provider, and
+> manual adjustments with who and why.
 > **Epistemic:** Whether the till's money matches the payment processor's.
 > **Pragmatic:** The Oracle closes each month knowing the ledger and Stripe
 > agree, and corrects a balance by hand with the reason written.
 > **Audience:** Agents · Oracles
 
+
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want to see the till's money and any manual adjustment, so
+that I can check the books match the payment provider.
+
+---
+
+## 2. Scope
 
 - **The month:** for a chosen month, collected (net and VAT), consumed, the
   client balances (collected and not yet consumed: advances, whose account
@@ -69,7 +77,7 @@ Out of scope: refunds, which an Oracle makes in Stripe's dashboard
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] The till screen shows, for any month, collected, consumed and client
   balances, and says whether the ledger matches Stripe's report for that
@@ -83,6 +91,32 @@ Out of scope: refunds, which an Oracle makes in Stripe's dashboard
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 3. Why: one Oracle-only screen and one adjustment action, with
+  judgement in the cross-check with Stripe.
+- Process: Sonnet, about $5.00, by comparison with MIS-0255 (weight 3,
+  $5.00, 23 minutes, budgeted).
+
+**Time — how much work there is**
+- 23 minutes, by the same comparison.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

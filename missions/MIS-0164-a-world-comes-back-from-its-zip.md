@@ -4,9 +4,9 @@ uid: ""
 title: "A world comes back from its zip: an Oracle uploads a world's copy from the room and a fleet machine brings it up with its data"
 type: mission
 status: todo
-version: "0.2.1"
+version: "0.2.2"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, portability, import, upload-security, alc
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 15.00
+budget_minutes: 90
 effort: L
 executor: hybrid
 assigned_to: null
@@ -33,13 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-164 — A world comes back from its zip
 
-> **Summary:** Since site v0.77.0 a world can leave the fleet as a zip
-> (*Download*), but it cannot come back: no request carries a world, and a
-> machine's door reads at most 16 KB per request. This mission adds the way
-> back, one signed `ImportWorld`, so the copies the house already holds — the
-> Alchemists' Tower's backups, the five worlds of the hand-run server, any
-> world downloaded from the fleet — come up on a fleet machine, to be turned
-> on and off and tested.
+> **Summary:** Adds a signed ImportWorld so an Oracle can upload a world's
+> zip in the room and a fleet machine brings it up with its data, refusing
+> hostile zips.
 > **Epistemic:** Which of the house's old worlds run on today's engine build,
 > and what a copy may and may not bring with it.
 > **Pragmatic:** Closes `PRI-012`'s round trip for worlds — what leaves can
@@ -48,7 +48,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want to bring a world back from its zip onto a fleet
+machine, so that backups and downloaded copies run again with their data.
+
+---
+
+## 2. Scope
 
 - **What comes in:** a zip whose `world/` folder holds the world's
   `db.sqlite` and its files. The fleet's own copy (`numinia-world-copy/1`,
@@ -80,7 +87,7 @@ SPDX-License-Identifier: CC0-1.0
 - The machine README's table of what a theft gives gains the import: an
   imported world's scripts run like any world's, inside its container.
 
-### Standards to select when the mission opens (not the selection)
+#### Standards to select when the mission opens (not the selection)
 
 | Area | What it covers here | Candidates |
 |---|---|---|
@@ -98,7 +105,7 @@ at once.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A copy made by the fleet's *Download*, brought back from the room
   under a new name, opens at its address with the same scene: the same rows
@@ -121,7 +128,29 @@ at once.
 
 ---
 
-## Execution log
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, not sealed by a round of estimators.
+- Why this card: hostile uploads, a signed request, the room, the door and
+  the reconciler, where a mistake is a security hole.
+- Process: sonnet with an opus rescue, about $15.00.
+
+**Time — how much work there is**
+- 90 minutes.
+- Like: MIS-250 (in progress; card 8, sonnet, $15.00, 90 min) and MIS-245
+  (in progress; card 8, sonnet, $15.00, 90 min). These are budgets, not
+  measured costs.
+- Over 30 minutes: the template asks to split it into more missions.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 **2026-10-12 — the Oracle's direction: an imported world is always born
 stopped, and the Oracle picks its machine.** Read against the scope and the
@@ -137,8 +166,12 @@ criteria above:
   machine, with the bucket as the source instead of an upload — a
   hypothesis, not a selection.
 
----
-
-## 3. Closure
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

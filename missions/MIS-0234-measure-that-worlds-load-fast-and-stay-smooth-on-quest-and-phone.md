@@ -4,9 +4,9 @@ uid: ""
 title: "Measure that worlds load fast and stay smooth on Quest and phone"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-234 — Measure that worlds load fast and stay smooth on Quest and phone
 
-> **Summary:** A child of MIS-202. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-234 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Measures that worlds load fast and stay smooth on a headset
+> and a phone. For players and engine maintainers.
+> **Epistemic:** How long does each device take to enter and reach steady
+> play?
+> **Pragmatic:** Compare loading and movement against the same device budget.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,12 @@ As a visitor on a Quest or phone, I want worlds to load quickly, so that I do no
 ---
 
 ## 2. Scope
+
+- Measure cold-load time with the mobile profile and for the compressed
+  Ship on Quest and phone
+- Check the Tower view stays under 80 calls
+- Check Gallery Stoa draw calls and fast load of 21 large artworks on a
+  real Quest
 
 The 5 cards titled `MIS-234 · …` on the board `motor-vr`, in the repository
 numinia-engine.

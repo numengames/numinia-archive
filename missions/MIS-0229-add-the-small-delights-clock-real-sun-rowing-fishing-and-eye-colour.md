@@ -3,10 +3,10 @@ id: "MIS-229"
 uid: ""
 title: "Add the small delights: clock, real sun, rowing, fishing and eye colour"
 type: mission
-status: in-progress
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 6.00
 budget_minutes: 28
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 parent_mission: "MIS-201"
 ---
 
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-229 — Add the small delights: clock, real sun, rowing, fishing and eye colour
 
-> **Summary:** A child of MIS-201. Its 6 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-229 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Adds small touches to the world: a clock, the real sun,
+> rowing, fishing and eye colour.
+> **Epistemic:** Which small activities are discoverable during free
+> exploration?
+> **Pragmatic:** Offer optional activities without requiring a guided route.
 > **Audience:** Agents · Oracles
 
 ---
@@ -50,6 +51,16 @@ As a visitor, I want small touches in the worlds, so that they feel alive and pe
 The 6 cards titled `MIS-229 · …` on the board `motor-vr`, in the repository
 numinia-engine.
 
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Clock beside the minimap
+- World sun can follow the real sun
+- Rowing with hands accelerates backwards and brakes forwards
+- Fishing shows the catch name and stores the fish in the backpack
+- Special beam animation for the daily mission; AI eyes coloured by model
+  size
+
 ### Out of scope
 
 The rest of MIS-201: its other children.
@@ -58,9 +69,9 @@ The rest of MIS-201: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-229 · …` is open on the Hermes boards — today 6 are open
-- [ ] A clock sits by the minimap, the world sun can follow the real sun, and rowing with hands accelerates backwards and brakes forwards — today none of these exist
-- [ ] Fishing shows the correct catch name and stores the fish in the backpack, the daily mission beam has a special animation, and AI eyes are coloured by model size — today the catch name is wrong and the fish is not stored
+- [x] No card titled `MIS-229 · …` is open on the Hermes boards — today 6 are open
+- [x] A clock sits by the minimap, the world sun can follow the real sun, and rowing with hands accelerates backwards and brakes forwards — today none of these exist
+- [x] Fishing shows the correct catch name and stores the fish in the backpack, the daily mission beam has a special animation, and AI eyes are coloured by model size — today the catch name is wrong and the fish is not stored
 
 ---
 
@@ -76,6 +87,13 @@ The rest of MIS-201: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-engine main: clock, real sun,
+rowing, fishing with its inventory test, beam and eye colours. Rowing has
+no headset record. Tests were not run again.
 
 ---
 

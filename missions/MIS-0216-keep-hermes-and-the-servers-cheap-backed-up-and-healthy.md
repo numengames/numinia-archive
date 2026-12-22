@@ -4,9 +4,9 @@ uid: ""
 title: "Keep Hermes and the servers cheap, backed up and healthy"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-25T15:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Operations"
@@ -33,10 +33,9 @@ SPDX-License-Identifier: CC0-1.0
 > **Summary:** A parent mission, split into 6 child missions
 > (MIS-274, MIS-275, MIS-276, MIS-277, MIS-278, MIS-279); each child holds the board cards
 > titled with its own number.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-216 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** What do routine agent and server operations cost, and what
+> can be recovered?
+> **Pragmatic:** Schedule maintenance with evidence of cost and recovery.
 > **Audience:** Agents · Oracles
 
 ---

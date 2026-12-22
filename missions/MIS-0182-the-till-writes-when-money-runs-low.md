@@ -4,9 +4,9 @@ uid: ""
 title: "The till writes to whoever may pay when money runs low: below a few days at the current pace, at zero, each week a world is kept for free, twice before a deletion and before a price rises — through Amazon SES in Paris"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,6 +14,10 @@ tags: [payments, email, notifications, aws, pay-per-use, numinia-web]
 license: "CC0-1.0"
 
 priority: medium
+weight: 5
+model_planned: sonnet
+budget_usd: 6.25
+budget_minutes: 38
 effort: S
 executor: hybrid
 assigned_to: null
@@ -34,13 +38,8 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-182 — The till writes when money runs low
 
-> **Summary:** A balance that ends without warning stops a client's worlds
-> by surprise. The till writes to each account's billing roles when the
-> balance will last less than a few days at the current pace, when it
-> reaches zero, every week a world is kept for free, twice before a
-> deletion and the day a price rise is scheduled. It also carries the
-> invitations of `MIS-179`. Mail leaves through Amazon SES in Paris, in the
-> house's own AWS account.
+> **Summary:** The till emails the people who may pay when money runs low,
+> reaches zero, a kept world nears deletion, or a price rises.
 > **Epistemic:** Who is told what, when, and why a warning is not repeated.
 > **Pragmatic:** Nobody's world stops or disappears without at least one
 > mail to whoever can pay.
@@ -48,7 +47,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an organisation admin, I want warnings before my balance runs out, so
+that my worlds are not stopped by surprise.
+
+---
+
+## 2. Scope
 
 - **Who:** the account's owners, administration and finance; for a
   personal account, its person. Members get no money mail.
@@ -76,7 +82,7 @@ team; marketing of any kind.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A test run that takes an account below its threshold writes one
   low-balance mail to each of its billing roles and none to its members,
@@ -95,6 +101,37 @@ team; marketing of any kind.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5 «sube el nivel», not sealed in a round.
+- Why this card: several triggers that must each mail the right roles once,
+  and an outside carrier with retries.
+- Process: Sonnet, about $6.25 (compared with MIS-261 (an organisation
+  writes and publishes its conditions; weight 5, $6.25, 38 minutes
+  budgeted); no measured cost).
+
+**Time — how much work there is**
+- 38 minutes.
+- Like: MIS-261, a budgeted card, not a measured one.
+- Biggest risk: the verified sender and access key in Amazon SES, which
+  only an Oracle can set.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

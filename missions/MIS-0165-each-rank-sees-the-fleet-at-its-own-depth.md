@@ -4,9 +4,9 @@ uid: ""
 title: "Each rank sees the fleet at its own depth: an owner sees their worlds, an Archon every number without acting, the Oracle everything — written in STD-003 and built in the worlds room"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, metrics, ranks, multi-tenant, numinia-web
 license: "CC0-1.0"
 
 priority: medium
+weight: 8
+model_planned: sonnet
+budget_usd: 10.00
+budget_minutes: 60
 effort: M
 executor: agent
 assigned_to: null
@@ -33,10 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-165 — Each rank sees the fleet at its own depth
 
-> **Summary:** The worlds room is all or nothing today: an Oracle sees and
-> does everything, anyone else gets 403. With the numbers of `MIS-162`, this
-> mission writes who sees what about machines and worlds — by rank and by
-> ownership — into `STD-003`, and builds it in the room.
+> **Summary:** Writes in STD-003 what each rank and a world's owner see in
+> the Worlds room, and builds it: owners see their worlds, Archons see all
+> numbers without acting, the Oracle does everything.
 > **Epistemic:** What each rank may read about the fleet, and whether that
 > limit is the room's display or the machine's lock.
 > **Pragmatic:** A world's owner or an Archon follows the worlds without
@@ -45,7 +48,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Archon, I want to see every machine and world number without being
+able to change anything, so that I can watch the fleet safely.
+
+---
+
+## 2. Scope
 
 **Who sees what**, a hypothesis to settle when the mission opens; ranks add
 up (`STD-003`):
@@ -87,7 +97,7 @@ alerts; a private fleet.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] `STD-003` says, in one table, what each rank and a world's owner see
   and do in the worlds room, and numinia-web's permissions match it. Today:
@@ -108,6 +118,37 @@ alerts; a private fleet.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, set by one agent; not a sealed round.
+- Why this card: access control over the fleet, where a wrong check exposes
+  another tenant or lets a reader act; sonnet with an opus rescue.
+- Process: sonnet, about $10.00 (compared with MIS-260: block world entry
+  until conditions are accepted, weight 8, budgeted $10.00 and 60 minutes).
+
+**Time — how much work there is**
+- 60 minutes.
+- Like: MIS-260, by its budget, not a measured time.
+- Biggest risk: the decision on the lock (public facts or a signed reading
+  pass).
+- Over 30 minutes: split into child missions before it starts.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

@@ -3,10 +3,10 @@ id: "MIS-177"
 uid: ""
 title: "The till keeps each account's balance in euros as lines that are only ever added: each top-up a lot spent oldest first, each world's day a line, and the tariff as dated versions"
 type: mission
-status: todo
-version: "0.2.1"
+status: done
+version: "0.2.3"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,10 +14,14 @@ tags: [payments, ledger, pay-per-use, hosting, cloudflare, numinia-web]
 license: "CC0-1.0"
 
 priority: high
+weight: 5
+model_planned: sonnet
+budget_usd: 6.25
+budget_minutes: 38
 effort: M
 executor: agent
 assigned_to: null
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 parent_mission: "MIS-169"
 requires_owner_approval: false
@@ -33,21 +37,26 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-177 — The till keeps each account's balance in euros
 
-> **Summary:** The first piece of `ADR-070`, and the house's first
-> database: a service apart from the website — the till — where each
-> account's balance is the sum of lines that are only ever added. A top-up
-> is a lot, spent oldest first; a world's day is a line; a correction is a
-> new line. The prices live in the same database as tariff versions with a
-> start date, and every line keeps the version it was charged with.
+> **Summary:** Builds the till: its own service and database where each
+> account's balance is a sum of append-only lines, with top-up lots spent
+> oldest first and dated tariff versions.
 > **Epistemic:** What a balance is made of, and why it can always be
 > walked back to the payment and the day behind each euro.
 > **Pragmatic:** The nightly close (`MIS-178`), the top-ups (`MIS-180`) and
 > every screen read one ledger.
 > **Audience:** Agents · Oracles · Technical reviewers
 
+
 ---
 
-## 1. Scope
+## 1. Story
+
+As an organisation admin, I want my balance kept as lines that are only
+ever added, so that every charge can be traced and none rewritten.
+
+---
+
+## 2. Scope
 
 - **The service.** A Cloudflare Worker with its own database (D1), built
   for its trial as a folder of numinia-web beside the site, with its own
@@ -79,29 +88,57 @@ Out of scope: who may read or change what (`MIS-179`); the nightly close
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
-- [ ] The till runs as its own Worker with its own database, and its tests
+- [x] The till runs as its own Worker with its own database, and its tests
   run in numinia-web's CI. Today: numinia-web at `5811252` holds two apps,
   `com` and `store`, and no Wrangler file binds a database
   (`git grep -c d1_databases` returns nothing).
-- [ ] The database refuses to change or delete a ledger line — an update or
+- [x] The database refuses to change or delete a ledger line — an update or
   a delete fails with an error — and a correction is a new line that names
   the line it corrects. Today: no ledger exists.
-- [ ] An account's balance is the sum of its lines, and each lot's remainder
+- [x] An account's balance is the sum of its lines, and each lot's remainder
   is known at any date: a test with three top-ups, a week of world-days and
   a refund of the middle lot gives every remainder to the cent, oldest lot
   spent first. Today: no lot exists.
-- [ ] A tariff version starts on its date: a test schedules a new version
+- [x] A tariff version starts on its date: a test schedules a new version
   and every line charged before it keeps its version and its amount.
   Today: no tariff exists; numen.games/hosting gives its fee "in the
   proposal".
-- [ ] Every library file of the till is covered 100 % by lines, functions
+- [x] Every library file of the till is covered 100 % by lines, functions
   and statements and 95 % by branches, numinia-web's bar for its
   libraries. Today: the till has no library.
 
 ---
 
-## 3. Closure
+## 4. Budget
 
-*(Fill when the mission closes.)*
+**Weight — how much thinking it needs**
+- Card: 5. Why: a money ledger with append-only rules, lots and dated
+  tariffs; the design is already given.
+- Process: Sonnet, about $6.25, by comparison with MIS-0246 (weight 5,
+  $6.25, 38 minutes, budgeted).
+
+**Time — how much work there is**
+- 38 minutes, by the same comparison.
+- Over 30 minutes, so it needs more than one board card.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-platform `3706e7aa` (#108): the
+till with its own database, triggers that refuse to change or delete a
+line, and its tests. Tests were not run again.
+
+---
+
+## 6. Invoice
+
+Not measured yet.

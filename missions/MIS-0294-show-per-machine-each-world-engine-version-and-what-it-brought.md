@@ -3,10 +3,10 @@ id: "MIS-294"
 uid: ""
 title: "Show in the Worlds room, per machine, each world's engine version and what that version brought"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-11-06T12:45:00Z"
-updated: "2026-11-06T12:45:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -20,7 +20,7 @@ budget_usd: 0.00
 budget_minutes: 30
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 parent_mission: "MIS-291"
 context: "2026-11-06T12:45:00Z"
@@ -78,10 +78,10 @@ Notes of older releases, and changing how or when worlds update (put off by the 
 
 ## 3. Acceptance criteria
 
-- [ ] With `DATA_SOURCE=fixture`, the built Worlds room shows a semantic version beside the build in the «Motor» block (today: build only). A Gherkin scenario in `features/` checks it.
-- [ ] The same fixture with two machines shows each machine's alias as a heading with its worlds beneath, each marked (today: one list of the worlds behind, no machine headings).
-- [ ] A release fixture without `version` or `novedades.json` still renders the block as today (a test in `lib/worlds.test.ts`).
-- [ ] `npm run verify` passes, the visual baselines included.
+- [x] With `DATA_SOURCE=fixture`, the built Worlds room shows a semantic version beside the build in the «Motor» block (today: build only). A Gherkin scenario in `features/` checks it.
+- [x] The same fixture with two machines shows each machine's alias as a heading with its worlds beneath, each marked (today: one list of the worlds behind, no machine headings).
+- [x] A release fixture without `version` or `novedades.json` still renders the block as today (a test in `lib/worlds.test.ts`).
+- [x] `npm run verify` passes, the visual baselines included.
 
 ---
 
@@ -101,7 +101,12 @@ Notes of older releases, and changing how or when worlds update (put off by the 
 
 ## 5. What we learned
 
-*(Written at the end.)*
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-platform `202bae62` (#314), with
+its scenario and tests. The verify run was not repeated for this closure.
+Tests were not run again.
 
 ---
 

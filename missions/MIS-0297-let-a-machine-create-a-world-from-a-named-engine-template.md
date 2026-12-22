@@ -3,10 +3,10 @@ id: "MIS-297"
 uid: ""
 title: "Let a machine create a world from a named engine template"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-11-06T12:45:00Z"
-updated: "2026-11-06T12:45:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 0.00
 budget_minutes: 30
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 parent_mission: "MIS-296"
 context: "2026-11-06T12:45:00Z"
@@ -74,10 +74,10 @@ The room's side (`MIS-298`), and a list of templates kept on the machine. The na
 
 ## 3. Acceptance criteria
 
-- [ ] A test signs a `CreateWorldFromTemplate` with `template: "hermes"` and finds `MOTOR_PLANTILLA=hermes` in the rendered compose for that world (today: no such request).
-- [ ] A test with `template: "../x"` is refused with a reason that names the rule, not the value.
-- [ ] A test with plain `CreateWorld` renders the same compose as before this change.
-- [ ] The repository's checks pass (the machine's Python tests and REUSE).
+- [x] A test signs a `CreateWorldFromTemplate` with `template: "hermes"` and finds `MOTOR_PLANTILLA=hermes` in the rendered compose for that world (today: no such request).
+- [x] A test with `template: "../x"` is refused with a reason that names the rule, not the value.
+- [x] A test with plain `CreateWorld` renders the same compose as before this change.
+- [x] The repository's checks pass (the machine's Python tests and REUSE).
 
 ---
 
@@ -97,7 +97,12 @@ The room's side (`MIS-298`), and a list of templates kept on the machine. The na
 
 ## 5. What we learned
 
-*(Written at the end.)*
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-assets `f7e4211` (#54), with its
+tests. Trying it on a real machine belongs to MIS-296. Tests were not run
+again.
 
 ---
 
