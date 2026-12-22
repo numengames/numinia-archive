@@ -4,9 +4,9 @@ uid: ""
 title: "Retire old rules and the old dial from the archive"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-12-22T11:22:12+01:00"
+updated: "2026-12-22T18:06:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -84,6 +84,13 @@ The rest of MIS-217: its other children.
 ---
 
 ## 5. What we learned
+
+### Evidence, 2026-12-22
+
+No `MIS-280 · …` card is open. `SEC-004`, `RPR-004` and `PRI-019` are done.
+`STD-052` and `STD-053` are still `draft` and cannot be activated under
+`PRO-023`: `STD-052` has no check and `STD-053` has ten rules checked by hand.
+The slug of `PRO-013` still says «guard».
 
 ---
 

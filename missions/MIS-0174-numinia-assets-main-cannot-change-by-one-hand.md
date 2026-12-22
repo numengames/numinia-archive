@@ -4,9 +4,9 @@ uid: ""
 title: "numinia-assets' main cannot change by one hand: one approval from someone other than the last pusher, stale approvals dismissed, the CI check required, no bypass"
 type: mission
 status: todo
-version: "0.1.2"
+version: "0.1.3"
 created: "2026-10-12T16:58:38+02:00"
-updated: "2026-12-22T09:30:00Z"
+updated: "2026-12-22T18:06:50+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -89,7 +89,7 @@ of what a machine installs (`MIS-173`).
   a pull request with 0 approvals, keeps stale approvals and requires no
   status check (read from `GET /repos/numengames/numinia-assets/rules/branches/main`
   on 2026-10-12).
-- [ ] numinia-assets' public OpenSSF Scorecard reads Branch-Protection 6 or
+- [x] numinia-assets' public OpenSSF Scorecard reads Branch-Protection 6 or
   more out of 10. Today: 3 out of 10, "branch protection is not maximal on
   development and all release branches" (its scan of 2026-10-12, at
   `f3de8dd`).
@@ -118,9 +118,12 @@ by the estimators.
 
 ## 5. What we learned
 
-Nothing yet: the mission has not closed.
+### Evidence, 2026-12-22
 
-*(Fill when the mission closes.)*
+Read without credentials from ruleset `23865799`: one approval, last-push
+approval, stale approvals dismissed, code-owner review, `build` required.
+Scorecard Branch-Protection reads 8 (scan of 2026-12-21). Not provable without
+an administrator: that the bypass list is empty.
 
 ---
 

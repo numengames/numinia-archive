@@ -17,11 +17,11 @@ started: null
 completed: null
 
 type: mission
-version: "1.2.7"
+version: "1.2.8"
 created: "2026-08-18T14:47:39Z"
 created_source: "git:b91848e"
 created_confidence: exact
-updated: "2026-12-22T09:30:00Z"
+updated: "2026-12-22T18:06:50+01:00"
 author: "claude-opus-5"
 owner: "oracle"
 requested_by: "oracle"
@@ -182,6 +182,14 @@ by the estimators.
 *(Fill when closing)*
 
 > *"The ideal plans show the intention. The real plans show the knowledge."*
+
+### Evidence, 2026-12-22
+
+Met on the local branch `feat/mis-101-mould`, not part of this change: the five files, the blocking
+`type-check → lint → test → build`, the surfaced errors, `CLAUDE.md`. They
+count once merged; `.github/workflows/ci.yml` has to travel in the same
+merge and needs an account with the `workflows` permission. Not met: the
+shared workflow has no presence job to pass (`numengames/.github`, `017d1ce`).
 
 ---
 
