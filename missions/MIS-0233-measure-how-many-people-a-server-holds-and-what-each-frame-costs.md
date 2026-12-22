@@ -4,9 +4,9 @@ uid: ""
 title: "Measure how many people a server holds and what each frame costs"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-233 — Measure how many people a server holds and what each frame costs
 
-> **Summary:** A child of MIS-202. Its 6 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-233 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Measures how many people one server instance holds and what
+> each frame costs, replacing estimates with numbers. For engine maintainers
+> sizing servers.
+> **Epistemic:** How does the cost of a frame change as more people join?
+> **Pragmatic:** Estimate a sustainable group size for a world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,12 @@ As an operator, I want measured server and frame costs, so that I can size world
 ---
 
 ## 2. Scope
+
+- Measure people per instance and CPU/RAM on the swarm.sh ladder and
+  locally
+- Measure frame cost of the scene walk, disconnects, background mobile
+  input and avatar LOD
+- Measure the cost of state.set in combat
 
 The 6 cards titled `MIS-233 · …` on the board `motor-vr`, in the repository
 numinia-engine.

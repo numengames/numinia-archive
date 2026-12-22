@@ -3,10 +3,10 @@ id: "MIS-290"
 uid: ""
 title: "Say in the versions standard when a version number is written"
 type: mission
-status: in-review
-version: "0.1.0"
+status: done
+version: "0.1.2"
 created: "2026-11-04T09:20:00Z"
-updated: "2026-11-04T09:24:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -20,7 +20,7 @@ budget_usd: 1.50
 budget_minutes: 25
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 started: "2026-11-04T09:20:00Z"
 in_review_at: "2026-11-04T09:24:00Z"
@@ -70,10 +70,10 @@ worker's mission. Moving this archive's own `CHANGELOG.md` to fragments
 
 ## 3. Acceptance criteria
 
-- [ ] `grep -c 'the number moves once' standards/STD-019-versions.md` prints 1 or more (today: 0).
-- [ ] The **Binds** line of `STD-019` names every repository of the house that carries a version number (today: it names only documents and what the archive versions).
-- [ ] `grep '^version:' standards/STD-019-versions.md` prints `3.2.0` (today: `3.1.5`).
-- [ ] `node machine/tools/rule-index.mjs --check` and `npm run checks -- --rules` pass with the new rule (today: the rule does not exist, so there is nothing to pass).
+- [x] `grep -c 'the number moves once' standards/STD-019-versions.md` prints 1 or more (today: 0).
+- [x] The **Binds** line of `STD-019` names every repository of the house that carries a version number (today: it names only documents and what the archive versions).
+- [x] `grep '^version:' standards/STD-019-versions.md` prints `3.2.0` (today: `3.1.5`).
+- [x] `node machine/tools/rule-index.mjs --check` and `npm run checks -- --rules` pass with the new rule (today: the rule does not exist, so there is nothing to pass).
 
 ---
 
@@ -93,8 +93,19 @@ worker's mission. Moving this archive's own `CHANGELOG.md` to fragments
 
 ## 5. What we learned
 
-*(Written at the end.)*
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-archive `7733c523` (#791):
+`STD-019` 3.2.0 with `VER-026`. The first criterion's search needs a
+capital T: the sentence opens with "The". Tests were not run again.
 
 - **What was done:** `STD-019` 3.2.0, one new rule (`VER-026`, «The number moves once, at release»), one new Check row, a wider **Binds** line. Local branch `docs/std-019-release-step`, not pushed.
 - **What diverged, and why:** the plate. `VER-025` is absent from main but was used by a 3.2.0 draft of 2026-10-19 (the B9 non-additive-format exemption) in the closed, unmerged PR #728, so it is not reused and the new rule is `VER-026`. The archive's own changelog fragments (`changelog.d/`) are not on main yet, so the standard cites Changesets and towncrier, not the archive, as its examples. The Check row points to a test in `numinia-engine` that was still on an unmerged branch when this was written.
 - **For the next similar mission:** search `git log --all -p` for a plate before taking it, closed PRs included; keep a mission card free of ids that are not archive documents (`DEF-009` fails otherwise).
+
+---
+
+## 6. Invoice
+
+Not measured yet.

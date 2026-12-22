@@ -3,10 +3,10 @@ id: "MIS-254"
 uid: ""
 title: "Write the research plans for adaptive quality, competitive mode and procedural gates"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 3.00
 budget_minutes: 14
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:11:24Z"
 parent_mission: "MIS-210"
 ---
 
@@ -31,10 +31,13 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-254 — Write the research plans for adaptive quality, competitive mode and procedural gates
 
-> **Summary:** A child of MIS-210. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-254 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Writes research plans for adaptive quality and competitive
+> mode, plus a study note on procedural geometry gates. Research only, for
+> engine maintainers.
+> **Epistemic:** What comparisons would distinguish adaptive quality from a
+> faster device?
+> **Pragmatic:** Run a reproducible study before selecting a rendering
+> policy.
 > **Audience:** Agents · Oracles
 
 ---
@@ -47,6 +50,10 @@ As Pablo, I want researched plans before building, so that we choose quality and
 
 ## 2. Scope
 
+- Plans Q1–Q7 for adaptive quality
+- Plans C1–C8 for competitive mode
+- Study note on quality gates for agent-generated procedural geometry
+
 The 3 cards titled `MIS-254 · …` on the board `motor-vr`, in the repository
 numinia-engine.
 
@@ -58,9 +65,9 @@ The rest of MIS-210: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-254 · …` is open on the Hermes boards — today 3 are open
-- [ ] Plans Q1–Q7 (adaptive quality) and C1–C8 (competitive mode) exist as research only — today neither plan exists
-- [ ] A study note on quality gates for agent-generated procedural geometry exists — today it does not
+- [x] No card titled `MIS-254 · …` is open on the Hermes boards — today 3 are open
+- [x] Plans Q1–Q7 (adaptive quality) and C1–C8 (competitive mode) exist as research only — today neither plan exists
+- [x] A study note on quality gates for agent-generated procedural geometry exists — today it does not
 
 ---
 
@@ -76,6 +83,13 @@ The rest of MIS-210: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+records. The browser study holds the adaptive quality plan, the
+competitive mode plan and note 52 on quality gates for geometry made by
+agents. Building any of them was outside this mission.
 
 ---
 

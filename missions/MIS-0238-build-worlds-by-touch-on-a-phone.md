@@ -4,9 +4,9 @@ uid: ""
 title: "Build worlds by touch on a phone"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-238 — Build worlds by touch on a phone
 
-> **Summary:** A child of MIS-203. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-238 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets people build worlds by touch on a phone. For world
+> builders on mobile.
+> **Epistemic:** Can a visitor place, rotate and resize an object by touch?
+> **Pragmatic:** Build a scene on a phone.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +49,13 @@ As a phone builder, I want a touch builder, so that I can place and shape object
 
 The 3 cards titled `MIS-238 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Minimal touch builder with tap, drag and a bottom sheet
+- Object bar that fits 360 px, including «Delete»
+- Two-finger rotate and scale of the selected object
 
 ### Out of scope
 

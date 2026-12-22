@@ -4,9 +4,9 @@ uid: ""
 title: "A person has a personal account and can create teams: four roles, invitations by email that expire in seven days, and each role does only what its row allows"
 type: mission
 status: todo
-version: "0.3.1"
+version: "0.3.2"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [payments, teams, roles, multi-tenant, identity, numinia-web]
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 15.00
+budget_minutes: 90
 effort: M
 executor: agent
 assigned_to: null
@@ -34,12 +38,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-179 — A person has a personal account and can create teams
 
-> **Summary:** As in Nous Portal, every person has a personal account of
-> their own and may create teams that share a balance, worlds and billing
-> details. A team has four roles — owner, administration, finance and
-> member — and the till checks each act against the role table of
-> `ADR-070`. People join by an invitation sent by email, which carries its
-> role and expires in seven days.
+> **Summary:** Every person gets a personal account and can create teams with
+> four roles and expiring email invitations; each role does only what its row
+> allows.
 > **Epistemic:** Who may pay, create, start, delete or invite, in a team
 > and alone, and how a team keeps an owner.
 > **Pragmatic:** Lucía's studio tops up once and its four people work on
@@ -48,7 +49,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a team owner, I want to create a team and invite people into roles, so
+that we share a balance and worlds with the right limits.
+
+---
+
+## 2. Scope
 
 - **A person** is whoever numinia.com signs in, today by a wallet. The till
   keys each person by an id of its own and records the wallet as one way
@@ -90,7 +98,7 @@ Out of scope: the machine obeying team members (`MIS-186`), the screens
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A person's first request to the till creates their personal account,
   and it admits no members. Today: numinia.com knows a wallet and a rank,
@@ -106,9 +114,33 @@ Out of scope: the machine obeying team members (`MIS-186`), the screens
   from its link, can be withdrawn, and dies when the person who sent it
   leaves the team. Today: no invitation exists.
 
-## Execution log
+---
 
-### 2026-10-14 — the roles become each organisation's own (`ADR-071`)
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, set by one agent; not a sealed round.
+- Why this card: identity, roles and money permissions, where one wrong
+  cell is a security fault; sonnet with an opus rescue.
+- Process: sonnet, about $15.00 (compared with MIS-250: add an AI to a
+  community on numinia.com, weight 8, budgeted $15.00 and 90 minutes).
+
+**Time — how much work there is**
+- 90 minutes.
+- Like: MIS-250, by its budget, not a measured time.
+- Biggest risk: the identity design, still open.
+- Over 30 minutes: split into child missions before it starts.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
+
+#### 2026-10-14 — the roles become each organisation's own (`ADR-071`)
 
 The Oracle decided that each organisation runs its own roles, as a Discord
 server does. The four roles of the table above become the Team template of
@@ -118,7 +150,7 @@ the acts in the owners' column stay theirs alone. The criteria keep
 holding: the test that walks every cell of the table walks the Team
 template. The rules are `STD-051`.
 
-### 2026-10-15 — any member tops up; billing details stay with finance
+#### 2026-10-15 — any member tops up; billing details stay with finance
 
 The Oracle split the table's row «Top up and change billing details»:
 adding to the team's balance takes nothing from anyone, and the ledger
@@ -130,8 +162,12 @@ billing details stays with owners, administration and finance
 changes only the templates' default. `STD-052` 0.2.0 says so; the test that
 walks every cell of the table walks the split row.
 
----
-
-## 3. Closure
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

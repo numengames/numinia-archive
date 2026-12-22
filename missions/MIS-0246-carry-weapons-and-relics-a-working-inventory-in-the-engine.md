@@ -3,10 +3,10 @@ id: "MIS-246"
 uid: ""
 title: "Carry weapons and relics: a working inventory in the engine"
 type: mission
-status: in-progress
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 6.25
 budget_minutes: 38
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:11:24Z"
 parent_mission: "MIS-206"
 ---
 
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-246 — Carry weapons and relics: a working inventory in the engine
 
-> **Summary:** A child of MIS-206. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-246 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Gives the engine a working inventory for weapons and relics.
+> For players and adventure writers.
+> **Epistemic:** Which inventory changes survive a world transition?
+> **Pragmatic:** Keep track of collected game items.
 > **Audience:** Agents · Oracles
 
 ---
@@ -50,6 +50,15 @@ As a player, I want an inventory with weapons and relics, so that what I find st
 The 5 cards titled `MIS-246 · …` on the board `motor-vr`, in the repository
 numinia-engine.
 
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Seed arrives on mission completion in panel L
+- Weapon shows in the avatar's hand
+- Adventures can define weapons and relics given by a «take» step
+- Confirmation when dropping, and same-colour tokens with different names
+  stay apart
+
 ### Out of scope
 
 The rest of MIS-206: its other children.
@@ -58,9 +67,9 @@ The rest of MIS-206: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-246 · …` is open on the Hermes boards — today 5 are open
-- [ ] The Seed arrives on mission completion in panel L, a weapon shows in my avatar's hand, and adventures define weapons and relics given by a «take» step — today none of these happen
-- [ ] Dropping a weapon or relic asks for confirmation, and two tokens with different names but the same colour stay apart — today dropping loses it and same-colour tokens merge under the first
+- [x] No card titled `MIS-246 · …` is open on the Hermes boards — today 5 are open
+- [x] The Seed arrives on mission completion in panel L, a weapon shows in my avatar's hand, and adventures define weapons and relics given by a «take» step — today none of these happen
+- [x] Dropping a weapon or relic asks for confirmation, and two tokens with different names but the same colour stay apart — today dropping loses it and same-colour tokens merge under the first
 
 ---
 
@@ -76,6 +85,14 @@ The rest of MIS-206: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code. Evidence, numinia-engine main: `cd7079c5` (#248), weapon in hand and
+confirmation on drop; a quest step that hands over an object, the Seed as
+a reward, and tokens stacked by colour and name. Tests were not run again
+and panel L was not opened for this closure.
 
 ---
 

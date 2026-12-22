@@ -4,9 +4,9 @@ uid: ""
 title: "Make worlds prettier: interface images, post-processing, sky and screens"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-252 — Make worlds prettier: interface images, post-processing, sky and screens
 
-> **Summary:** A child of MIS-210. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-252 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes worlds prettier with interface images, post-processing,
+> sky controls and screen fixes. For players and world builders.
+> **Epistemic:** Which visual effects improve the scene without obscuring its
+> interface?
+> **Pragmatic:** Configure images and post-processing for the world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As a visitor, I want better-looking worlds, so that they feel rich where the dev
 ---
 
 ## 2. Scope
+
+- UI images and panels with an HTML twin
+- Bloom/AO and soft shadows at level A, only with the FPS gate green
+- Fine sky/fog/sun/HDR panel
+- Avatar in front of a web screen is no longer hidden
 
 The 4 cards titled `MIS-252 · …` on the board `motor-vr`, in the repository
 numinia-engine.

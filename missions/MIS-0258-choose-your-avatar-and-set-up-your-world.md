@@ -4,9 +4,9 @@ uid: ""
 title: "Choose your avatar and set up your world"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-258 — Choose your avatar and set up your world
 
-> **Summary:** A child of MIS-212. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-258 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets players choose and save an avatar, and world owners set
+> up their world. For players and world owners.
+> **Epistemic:** Which avatar and world settings persist on re-entry?
+> **Pragmatic:** Choose a character and return to the configured world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +49,13 @@ As a player or world owner, I want avatar and world settings, so that I look and
 
 The 3 cards titled `MIS-258 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Pick a house avatar or drop a VRM, saved with the player
+- World settings: title, image, default avatar, person limit
+- Every world template ships a first mission
 
 ### Out of scope
 

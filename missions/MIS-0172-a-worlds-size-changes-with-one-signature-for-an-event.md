@@ -4,9 +4,9 @@ uid: ""
 title: "A world's size changes with one signature for an event, and goes back by itself: the event boost numen.games/hosting sells"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T16:48:26+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, capacity, events, numinia-web]
 license: "CC0-1.0"
 
 priority: medium
+weight: 8
+model_planned: sonnet
+budget_usd: 10.00
+budget_minutes: 60
 effort: M
 executor: hybrid
 assigned_to: null
@@ -32,13 +36,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-172 — A world's size changes with one signature for an event
 
-> **Summary:** numen.games/hosting sells an *event boost*: give the date,
-> the world gets more power that day, and afterwards it goes back to its
-> normal size. No request changes a world's size today; its memory and
-> processors are fixed when it is created. This mission adds one signed
-> resize with an end time: the machine applies it the way it stops a world,
-> after the world's next save, puts the world back to its order's size by
-> itself when the time comes, and refuses a size that does not fit.
+> **Summary:** One signed resize raises a world's memory and processors until
+> an end time; the world then returns to its normal size by itself, for event
+> days.
 > **Epistemic:** What a world may take for a day, and whether the machine
 > can give it.
 > **Pragmatic:** The Oracle boosts a client's world for an event from the
@@ -47,7 +47,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want my world to get more power for an event and go
+back afterwards, so that I pay for the extra only on that day.
+
+---
+
+## 2. Scope
 
 - **The request:** a signed resize naming the machine, the world, its new
   memory and processors and the time the boost ends, checked like the other
@@ -83,7 +90,7 @@ inside (`MIS-162` measures it first).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] One signature raises a running world's memory and processors until a
   stated time, and the world's container runs with the new limits within two
@@ -103,6 +110,36 @@ inside (`MIS-162` measures it first).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, set by one agent; not a sealed round.
+- Why this card: a running world is resized and put back without losing
+  edits; sonnet with an opus rescue.
+- Process: sonnet, about $10.00 (compared with MIS-243: solid scenery and
+  fast physics, weight 8, budgeted $10.00 and 60 minutes).
+
+**Time — how much work there is**
+- 60 minutes.
+- Like: MIS-243, by its budget, not a measured time.
+- Biggest risk: work on a live machine that waits for the owner's approval.
+- Over 30 minutes: split into child missions before it starts.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

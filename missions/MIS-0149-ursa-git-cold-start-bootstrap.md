@@ -9,6 +9,10 @@ status: todo
 #   surviving equivalent is `todo`, per MIS-135 row 1. Decided by the Oracle
 #   2026-09-02.)
 priority: high
+weight: 5
+model_planned: sonnet
+budget_usd: 5.00
+budget_minutes: 30
 effort: L
 guild: "Sentinels"
 section: "People and culture"
@@ -19,11 +23,11 @@ completed: null
 # REGISTRO — not consumed by the build, but every document in this archive
 # carries them (`STD-024`).
 type: mission
-version: "2.0.7"
+version: "2.0.8"
 created: "2026-09-02T09:40:00Z"
 created_source: "git:68bd5f1"
 created_confidence: exact
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 tags: [ursa, bootstrap, context, hermes, onboarding, continuity, cold-start]
@@ -74,7 +78,7 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## Story
+## 1. Story
 
 As the Oracle, I want a new Ursa conversation to reconstruct its full
 operational context from its own persistent, versioned definition — so that
@@ -83,56 +87,7 @@ conversation no longer forces the operator to rebuild context by hand.
 
 ---
 
-## Problem context (measured at `68bd5f1`)
-
-A new Ursa conversation currently begins with:
-
-> “Bájate los repos a los que tienes acceso, usa tu skill de $GITHUB y la de
-> $HERMES_HOME.”
-
-After that, the operator must manually prompt:
-
-- review what information was missing and what would have enabled better
-  inference;
-- analyse how to reduce surprise;
-- explicitly adopt / incorporate `agents/ursa`;
-- re-evaluate what context was missing;
-- inspect repositories, branches and concurrent work;
-- not trample other agents' work;
-- find an isolated branch or worktree;
-- consult the mission board;
-- choose a small mission;
-- plan it;
-- stop;
-- ask whether execution is authorised.
-
-That sequence is the problem this mission removes. Losing a conversation
-must not force the operator to rebuild all of it manually.
-
-## Architectural principle
-
-**Not** URSA → discovers an external BOOTSTRAP → reads it → learns what to
-do.
-
-**Yes** URSA → retrieves its persistent sources → reconstructs who it is,
-what it can do, where to look, and how to act → continues autonomously.
-
-- The **existing canonical definition of Ursa must contain, directly or by
-  reference, everything needed.** Hermes is the runtime and adapter; Ursa is
-  the agent. The information we are persisting belongs to Ursa, not to
-  Hermes.
-- **No new conceptual artefact** (a `BOOTSTRAP` or `STARTUP` document, or any
-  new layer) unless execution demonstrates — with evidence, written in this
-  mission's execution log — that the existing layers are insufficient and a
-  new one is truly necessary.
-- **One canonical source per responsibility**, with clear references between
-  layers. The mission must reduce redundant context, not increase it: the
-  same full procedure must NOT be copied into SOUL.md, OPERATOR.md,
-  SOURCES.md, the adapter, Hermes config, and an extra file.
-
----
-
-## Scope
+## 2. Scope
 
 Integrate into Ursa's **existing canonical definition** the behaviour and
 context that the operator currently supplies manually, completing the
@@ -166,7 +121,54 @@ house the responsibility without mixing concepts or generating duplication
   converted into Ursa-specific Hermes configuration. Hermes is runtime; the
   adapter is the only layer that speaks Hermes.
 
-## Out of scope
+### Problem context (measured at `68bd5f1`)
+
+A new Ursa conversation currently begins with:
+
+> “Bájate los repos a los que tienes acceso, usa tu skill de $GITHUB y la de
+> $HERMES_HOME.”
+
+After that, the operator must manually prompt:
+
+- review what information was missing and what would have enabled better
+  inference;
+- analyse how to reduce surprise;
+- explicitly adopt / incorporate `agents/ursa`;
+- re-evaluate what context was missing;
+- inspect repositories, branches and concurrent work;
+- not trample other agents' work;
+- find an isolated branch or worktree;
+- consult the mission board;
+- choose a small mission;
+- plan it;
+- stop;
+- ask whether execution is authorised.
+
+That sequence is the problem this mission removes. Losing a conversation
+must not force the operator to rebuild all of it manually.
+
+### Architectural principle
+
+**Not** URSA → discovers an external BOOTSTRAP → reads it → learns what to
+do.
+
+**Yes** URSA → retrieves its persistent sources → reconstructs who it is,
+what it can do, where to look, and how to act → continues autonomously.
+
+- The **existing canonical definition of Ursa must contain, directly or by
+  reference, everything needed.** Hermes is the runtime and adapter; Ursa is
+  the agent. The information we are persisting belongs to Ursa, not to
+  Hermes.
+- **No new conceptual artefact** (a `BOOTSTRAP` or `STARTUP` document, or any
+  new layer) unless execution demonstrates — with evidence, written in this
+  mission's execution log — that the existing layers are insufficient and a
+  new one is truly necessary.
+- **One canonical source per responsibility**, with clear references between
+  layers. The mission must reduce redundant context, not increase it: the
+  same full procedure must NOT be copied into SOUL.md, OPERATOR.md,
+  SOURCES.md, the adapter, Hermes config, and an extra file.
+
+### Out of scope
 
 What someone would reasonably expect to be included and is not:
 
@@ -182,15 +184,13 @@ What someone would reasonably expect to be included and is not:
   (MIS-096), **GitHub-independent continuity** (MIS-069), and **non-Ursa
   agents**.
 
----
-
-## Required persisted behaviour
+### Required persisted behaviour
 
 After the initial human instruction to retrieve repositories and context,
 Ursa must be able to continue alone. The definition of Ursa must make the
 following happen deterministically:
 
-### 1. Retrieval and reconstruction
+#### 1. Retrieval and reconstruction
 - retrieve/sync the repositories it has access to;
 - use the available GitHub and HERMES_HOME capabilities correctly;
 - identify the canonical sources;
@@ -198,13 +198,13 @@ following happen deterministically:
   conversations;
 - reconstruct its context from persistent information.
 
-### 2. Reconstruction of Ursa itself
+#### 2. Reconstruction of Ursa itself
 It must know to recover from its sources: identity, role, principles,
 authority, limits, sources, applicable protocols, current work state. The
 operator must never again type “adopta `agents/ursa`”: being Ursa and
 knowing how to reconstruct itself as Ursa is part of the agent.
 
-### 3. Surprise reduction (persisted, not prompted)
+#### 3. Surprise reduction (persisted, not prompted)
 The function of the prompts “¿qué mejorarías del proceso?”, “¿qué te habría
 facilitado una mejor inferencia?”, “¿cómo podemos reducir la sorpresa?”
 becomes persistent behaviour. During context reconstruction it must detect:
@@ -222,35 +222,33 @@ When an uncertainty can be resolved by consulting available sources, it must
 do so before asking. Relevant improvement findings may be summarised later
 but must not unnecessarily interrupt the operational flow.
 
-### 4. Work-state reconstruction
+#### 4. Work-state reconstruction
 Inspect, per the applicable protocols: Git state, branches, worktrees,
 local changes, concurrent work, active missions, assignments,
 `in-progress` and `in-review` missions, and any signal that another agent
 is working on the same scope. Never assume it works alone; never trample
 another agent's work.
 
-### 5. Recover work before seeking new work
+#### 5. Recover work before seeking new work
 Before choosing a new mission: check whether Ursa already has an active
 mission or work; reconstruct that state from the persistent sources; and
 continue it if appropriate. Only if no active work exists, look for a new
 mission.
 
-### 6. Mission selection and planning
+#### 6. Mission selection and planning
 If no active work: consult the real mission register/board; apply the
 corresponding protocols; select a small mission appropriate for Ursa; review
 dependencies; check conflicts or concurrent work; create Git isolation when
 appropriate; read the necessary context; produce an execution plan.
 
-### 7. Mandatory STOP
+#### 7. Mandatory STOP
 Autonomy ends at planning. Ursa must stop before executing the mission when
 operator authorisation is required, presenting compactly: the relevant
 reconstructed context, important anomalies found, the selected or recovered
 mission, the Git isolation used, and the execution plan — then ask
 explicitly whether the operator authorises execution.
 
----
-
-## Deliverables
+### Deliverables
 
 The mission is **not** resolved by delivering an analysis of technical
 alternatives. It must produce concrete changes to Ursa's persistent
@@ -258,7 +256,7 @@ definition. After execution, the question “¿Dónde está escrito ahora lo que
 hará Ursa en una conversación nueva?” must be answerable by pointing at the
 specific canonical files containing each part of the behaviour.
 
-### D1 — Responsibility matrix (defined in advance, verified at execution)
+#### D1 — Responsibility matrix (defined in advance, verified at execution)
 
 The mission defines up front a responsibility matrix of the form:
 
@@ -284,7 +282,7 @@ belongs there, and record any move with its reason. **A responsibility must
 not appear in two artefacts** — that is the anti-duplication criterion, and
 it is verifiable by grep.
 
-### D2 — Concrete edits to the canonical definition
+#### D2 — Concrete edits to the canonical definition
 
 Changes to `SOUL.md`, `OPERATOR.md`, `SOURCES.md`, `AGENT.yaml`,
 `PRO-001`, `PRO-003`, and the Hermes adapter — each edit justified by the
@@ -292,18 +290,18 @@ matrix. The minimal Hermes-side change needed for an Ursa instance to
 discover its canonical definition is valid; hiding Ursa's knowledge inside
 HERMES_HOME or Hermes-specific config is not the solution.
 
-### D3 — No-new-artefact proof (or demonstrated exception)
+#### D3 — No-new-artefact proof (or demonstrated exception)
 
 If execution concludes that a new file is needed, the demonstration of
 insufficiency must be written in the execution log: which layer(s) were
 tried, why each mixes concepts or duplicates, and why the new artefact is
 the smallest option. Default outcome: no new artefact.
 
-### D4 — Cold-start acceptance test + measurement
+#### D4 — Cold-start acceptance test + measurement
 
 Defined below, run end-to-end, with results recorded.
 
-### D5 — Inconsistency detection (verified, not assumed)
+#### D5 — Inconsistency detection (verified, not assumed)
 
 From the tree: PRO-001 §1 STEP 1 reads a `STATUS` file under
 `agents/{my-name}/`, which does not exist (the per-agent STATUS and MEMORY
@@ -312,9 +310,25 @@ still lists them). Any other bootstrap-blocking inconsistency found is
 recorded with evidence and routed to its owning mission or to MIS-135, not
 silently fixed.
 
+### Measurement protocol
+
+| Metric | Recorded for old process | Recorded for new cold start |
+|---|---|---|
+| Human interventions | yes | yes (target 1) |
+| Initialisation prompts | yes | yes (target: only the first) |
+| Tokens/context to “planned, awaiting authorisation” | yes | yes |
+| Sources/files loaded | yes | yes |
+| Information inferred | yes | yes |
+| Unnecessary questions to operator | yes | yes |
+| Contradictions detected | yes | yes |
+| Reconstruction success after new conversation | yes | yes |
+
+The measurements are recorded in the mission's Closure (or an attached
+runbook) with the exact commands used to run the cold-start test.
+
 ---
 
-## Acceptance criteria
+## 3. Acceptance criteria
 
 > Every criterion must be FALSE at the base commit (`68bd5f1`). Assert the
 > final state, not a delta. Verifiable by someone who did not do the work.
@@ -388,25 +402,30 @@ silently fixed.
 
 ---
 
-## Measurement protocol
+## 4. Budget
 
-| Metric | Recorded for old process | Recorded for new cold start |
-|---|---|---|
-| Human interventions | yes | yes (target 1) |
-| Initialisation prompts | yes | yes (target: only the first) |
-| Tokens/context to “planned, awaiting authorisation” | yes | yes |
-| Sources/files loaded | yes | yes |
-| Information inferred | yes | yes |
-| Unnecessary questions to operator | yes | yes |
-| Contradictions detected | yes | yes |
-| Reconstruction success after new conversation | yes | yes |
+**Weight — how much thinking it needs**
+- Card: 5, not sealed by a round of estimators.
+- Why this card: it spreads one behaviour over several governed canonical
+  files without duplicating it, and must pass a real cold-start test.
+- Process: sonnet, about $5.00.
 
-The measurements are recorded in the mission's Closure (or an attached
-runbook) with the exact commands used to run the cold-start test.
+**Time — how much work there is**
+- 30 minutes.
+- Like: MIS-275 (todo; card 5, sonnet, $5.00, 30 min) and MIS-256 (todo;
+  card 5, sonnet, $6.25, 38 min), engine guides for people and AIs. These
+  are budgets, not measured costs.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
 
 ---
 
-## Closure
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes. Not before, and not with intentions.
 Add here — never edit `Scope` or the criteria to match what happened.)*
@@ -417,3 +436,7 @@ Add here — never edit `Scope` or the criteria to match what happened.)*
 - **Closed:** YYYY-MM-DD · **by:**
 
 ---
+
+## 6. Invoice
+
+Not measured yet.

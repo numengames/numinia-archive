@@ -3,10 +3,10 @@ id: "MIS-231"
 uid: ""
 title: "Check that the nightly watchdog is quiet and the web tests run faster"
 type: mission
-status: in-progress
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-29T09:25:00Z"
+updated: "2026-12-22T10:06:48Z"
 in_review_at: "2026-10-27T03:30:00Z"
 author: "ursa"
 owner: "oracle"
@@ -21,7 +21,7 @@ budget_usd: 0.84
 budget_minutes: 7
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 parent_mission: "MIS-202"
 ---
 
@@ -32,10 +32,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-231 — Check that the nightly watchdog is quiet and the web tests run faster
 
-> **Summary:** A child of MIS-202. Its 2 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-231 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Confirms the nightly watchdog of numinia.com raises no alert
+> and measures how long the web tests take. For the team that maintains the
+> site.
+> **Epistemic:** Which nightly warnings require an intervention?
+> **Pragmatic:** Distinguish routine test activity from a failed check.
 > **Audience:** Agents · Oracles
 
 ---
@@ -51,6 +52,13 @@ As a maintainer, I want the nightly watchdog and tests verified, so that alerts 
 The 2 cards titled `MIS-231 · …` on the board `numinia-com`, in the repository
 numinia-web.
 
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Verify the nightly watchdog opens no alert after #179 and #180
+- Measure the duration of the web tests
+- List the tests to run only on touched code
+
 ### Out of scope
 
 The rest of MIS-202: its other children.
@@ -59,9 +67,9 @@ The rest of MIS-202: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-231 · …` is open on the Hermes boards — today 2 are open
-- [ ] The nightly watchdog of numinia.com opens no alert after #179 and #180 — today unverified
-- [ ] The duration of numinia-web tests is measured and a list of tests to run only on touched code exists — today test time is unmeasured
+- [x] No card titled `MIS-231 · …` is open on the Hermes boards — today 2 are open
+- [x] The nightly watchdog of numinia.com opens no alert after #179 and #180 — today unverified
+- [x] The duration of numinia-web tests is measured and a list of tests to run only on touched code exists — today test time is unmeasured
 
 ---
 
@@ -77,6 +85,14 @@ The rest of MIS-202: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: Both board cards are done, with a quiet
+watchdog, measured test times and the list of tests by folder. Running
+tests only on touched code was listed, not applied. Tests were not run
+again.
 
 ---
 

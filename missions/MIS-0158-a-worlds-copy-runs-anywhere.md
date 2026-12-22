@@ -4,9 +4,9 @@ uid: ""
 title: "A world's copy runs anywhere: each fleet machine makes, every night, a self-contained zip of each world it serves"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, backups, portability, alchemists-tower]
 license: "CC0-1.0"
 
 priority: high
+weight: 5
+model_planned: sonnet
+budget_usd: 7.50
+budget_minutes: 45
 effort: M
 executor: hybrid
 assigned_to: null
@@ -33,11 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-158 — A world's copy runs anywhere
 
-> **Summary:** Every night, each fleet machine packs each world it serves
-> into one zip that runs on its own: the world's state and files, a
-> `docker-compose.yml`, an `.env` with fresh keys, a `world.json`, a README
-> and step-by-step guides for running it on a laptop or on a cloud. Unpack,
-> `docker compose up`, and the world is yours, anywhere.
+> **Summary:** Every night each fleet machine packs each world it serves into
+> a self-contained zip that can run on a laptop or a cloud with docker
+> compose.
 > **Epistemic:** This is the Alchemists' Tower backup format
 > (`numengames/alchemists-tower`, `lib/backup/*`), the best-built part of
 > that panel, ported as a pattern. Our worlds already live as a folder
@@ -49,7 +51,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want a nightly self-contained copy of my world, so that
+I can run it anywhere with Docker.
+
+---
+
+## 2. Scope
 
 - **The zip** (one per world per night, on the machine's disk, kept 14
   days):
@@ -74,7 +83,7 @@ console (`MIS-160`, `MIS-159`); bundling the engine image inside the zip
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] On `open-1`, each served world has a zip dated within the last 24
   hours, and none older than 14 days. Today: no copy.
@@ -92,6 +101,36 @@ console (`MIS-160`, `MIS-159`); bundling the engine image inside the zip
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5, not sealed by a round of estimators.
+- Why this card: a tested packing script with fresh secrets, a consistent
+  database copy, deploy guides and a feed line, on live machines.
+- Process: sonnet, about $7.50.
+
+**Time — how much work there is**
+- 45 minutes.
+- Like: MIS-233 (todo; card 5, sonnet, $7.50, 45 min) and MIS-237 (in
+  progress; card 5, sonnet, $7.50, 45 min). These are budgets, not measured
+  costs.
+- Over 30 minutes: the template asks to split it into more missions.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

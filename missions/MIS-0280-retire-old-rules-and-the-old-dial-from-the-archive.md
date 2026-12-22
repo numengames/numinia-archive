@@ -4,9 +4,9 @@ uid: ""
 title: "Retire old rules and the old dial from the archive"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-280 — Retire old rules and the old dial from the archive
 
-> **Summary:** A child of MIS-217. Its 5 cards on the Hermes board
-> `numinia-org` carry the title prefix `MIS-280 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Retires old rules and the old dial from the archive and
+> activates the new standards. For archive maintainers.
+> **Epistemic:** Which retired rules or old terms are still presented as
+> current?
+> **Pragmatic:** Follow current terminology without losing historical
+> references.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +48,12 @@ As an archive reader, I want retired rules gone, so that I follow only live rule
 ---
 
 ## 2. Scope
+
+- Remove guard, plate and threshold leftovers from numinia.org
+- Stop citing SEC-004 in secrets.yml; RPR-004 of STD-043 allows labelled
+  estimates
+- Activate STD-051/052/053 with each rule linked to its test
+- Add the «copy, transform, combine» principle to the Summa
 
 The 5 cards titled `MIS-280 · …` on the board `numinia-org`, in the repository
 numinia-archive.

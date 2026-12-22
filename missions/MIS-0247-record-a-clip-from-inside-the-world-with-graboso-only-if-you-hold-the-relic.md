@@ -4,9 +4,9 @@ uid: ""
 title: "Record a clip from inside the world with Graboso, only if you hold the relic"
 type: mission
 status: in-review
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-29T09:25:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -32,10 +32,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-247 — Record a clip from inside the world with Graboso, only if you hold the relic
 
-> **Summary:** A child of MIS-206. Its 3 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-247 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets a player record a clip from inside the world with
+> Graboso, only when holding the relic. For players.
+> **Epistemic:** When is an in-world clip allowed to start and stop?
+> **Pragmatic:** Capture an authorised clip without leaving the world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -50,6 +50,13 @@ As a player, I want to record clips in the world, so that I can share my moments
 
 The 3 cards titled `MIS-247 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Record a clip from inside the world
+- Graboso button shows only with the «graboso» relic in the inventory
+- Graboso head uses a fine own CC0 GLB model in assets
 
 ### Out of scope
 

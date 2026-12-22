@@ -4,9 +4,9 @@ uid: ""
 title: "Add an AI to a community on numinia.com and have it answer for real"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-250 — Add an AI to a community on numinia.com and have it answer for real
 
-> **Summary:** A child of MIS-207. Its 6 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-250 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets a community add an AI on numinia.com and have it answer
+> for real within a trial limit. For organisation admins.
+> **Epistemic:** Does the agent added to a community answer in the intended
+> context?
+> **Pragmatic:** Reach a community assistant from its own space.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,14 @@ As a community member, I want to add an AI that really answers, so that my commu
 
 The 6 cards titled `MIS-250 · …` on the board `numinia-com`, in the repository
 numinia-web.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- «Add an AI» dialog with two paths in 5 languages
+- Community list marks each AI «lives here» or «comes from outside»
+- AI answers for real and stops after its $1.50 trial
+- End-to-end tests, screenshots and the access-token PR
 
 ### Out of scope
 

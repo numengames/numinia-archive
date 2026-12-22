@@ -4,9 +4,9 @@ uid: ""
 title: "Finish the Event Hall: counter, eyes, QR and a light event zip"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-227 — Finish the Event Hall: counter, eyes, QR and a light event zip
 
-> **Summary:** A child of MIS-201. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-227 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Finishes the Event Hall: completion counter, guests' eyes, a
+> QR, and a lighter event zip.
+> **Epistemic:** Can a newcomer find the Event Hall controls and follow the
+> event route?
+> **Pragmatic:** Welcome visitors and direct them to the event.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,14 @@ As an event organiser, I want a complete Event Hall, so that guests see the coun
 
 The 4 cards titled `MIS-227 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- «Pieces gathered 3/3» counter shows when complete
+- The five guests have eyes
+- Event template zip ships the compressed Ship at 1 MB
+- TRG26 Awakening QR works as a first test
 
 ### Out of scope
 

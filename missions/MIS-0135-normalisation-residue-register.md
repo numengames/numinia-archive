@@ -5,6 +5,10 @@ title: "Register of incoherences found outside missions/ during the missions/ no
 status: in-progress
 started: "2026-09-02T10:30:00+02:00"
 priority: high
+weight: 3
+model_planned: sonnet
+budget_usd: 3.00
+budget_minutes: 14
 effort: M
 guild: "Sentinels"
 section: "Knowledge and quality"
@@ -13,11 +17,11 @@ assigned_to: "ursa"
 completed: null
 
 type: mission
-version: "1.1.9"
+version: "1.1.10"
 created: "2026-09-02T02:10:00+02:00"
 created_source: declared
 created_confidence: exact
-updated: "2026-10-05T10:38:00+02:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 requested_by: "oracle"
@@ -36,18 +40,32 @@ SPDX-License-Identifier: CC0-1.0
 -->
 # MIS-135 — Register of incoherences found outside missions/ during the missions/ normalisation
 
-> **Summary:** what the four lots of the missions/ normalisation (PR #198) saw at other levels of the system and, by instruction, did not touch — each item with where it was measured, so the next refactor starts from evidence instead of a re-audit.
+> **Summary:** Records, row by row, the contradictions seen outside missions/
+> during the missions/ normalisation, with evidence, so the Oracle can rule
+> on each and the next refactor starts from them.
 > **Epistemic:** which contradictions between norms, guards and corpus survive after `reports/`, `operations/`, `principles/`, `decisions/` and `missions/` were normalised, and why each survived (out of scope, Oracle-owned, or another repository).
 > **Pragmatic:** a numbered list the Oracle can rule on line by line; each line is one PR or one ruling.
 > **Audience:** Oracle · Sentinels · Ursa
 
-## Origin
+---
+
+## 1. Story
+
+As an Oracle, I want each incoherence found outside missions/ listed with
+its evidence and a disposition, so that the next refactor starts from
+evidence instead of a new audit.
+
+---
+
+## 2. Scope
+
+### Origin
 
 The Oracle's instruction of 2026-09-01: *"si ves incoherencia en otros niveles las apuntamos en una nueva misión para continuar con el refactor y la normalización del sistema — estamos buscando estabilizarlo y reducir la sorpresa."* The missions/ work is `MIS-127`'s row 10 (ledger). This mission is its residue.
 
 Everything below was measured against `7f51235` (main, 2026-09-01) and the four commits of PR #198. Nothing here was changed by that PR unless the line says so.
 
-## Register
+### Register
 
 Severity: **A** — a norm and a guard, or two norms, contradict each other; **B** — a norm says something false about the corpus; **C** — housekeeping.
 
@@ -74,26 +92,49 @@ Severity: **A** — a norm and a guard, or two norms, contradict each other; **B
 | 19 | A | `web/astro.config.mjs` L143 `"/misiones/[id]": "/missions/[id]"` | Parameterised redirect: `check-url-lifecycle` declares it *"matched literally … neither verified nor expanded"* (its own blind-spot list). The 130 `/misiones/mis-NNN` URLs in `url-baseline.json` are therefore covered by an unverified rule; #198 had to add explicit rules for `mis-115a/b`. | `machine/scripts/check-url-lifecycle.mjs` blind spots; `grep -c '/misiones/mis-' machine/scripts/url-baseline.json` | **defer** → design choice (expand `[id]` rules in the guard vs. 134 explicit redirects); the Oracle picks. Fact for the choice: `web/dist/misiones/mis-NNN/` pages are materialised today, so the alias works; the guard simply cannot see it. |
 | 20 | B | `missions/` — 30 of 52 `done` missions | No filled `## Closure` (What was done / diverged / evidence / closed-by). `MIS-134` (ex-PROPOSAL) is the guard for this; the 30 are its baseline. Not touched in #198: substance of closed records (PRO-010 §3.4 rule 2). | `.hermes` census in PR #198 description | **defer** → MIS-134 (the ratchet). Measured 2026-09-02 on main (`68bd5f1`), definition = `done` mission with no `## Closure` section: **34 of 62** (31 of 52 before #199; the ten closed there carry a Closure). *Amended 2026-09-02, v1.1.1: v1.1.0 printed "43 of 62" — a figure from a script with a different, unrecorded definition; not reproducible, withdrawn.* MIS-134 fixes the definition before it baselines. *Superseded 2026-09-09: MIS-134 closed unimplemented (mission purge — its own evidence showed the design would fail against MIS-109, the best-executed record in the corpus). The closure-guard mechanism this row deferred to does not exist. Re-open under a new mission if the Oracle still wants it enforced.* |
 
-## What this mission is not
+### What this mission is not
 
 - It does not re-open any `done` mission. Where a closed record contradicts today's tree (MIS-066's 90 old basenames, RPT-004's `queue/`…`done/` paths) the contradiction is the record doing its job; `check-references` baselines it by class.
 - It does not decide status. The 55 `Status check` sections written by PR #198 into live missions are recommendations; the Oracle's rulings on them are `MIS-127`'s decision queue, not this register.
 - It does not touch other repositories (numinia-web, numengames-web, nwos-workspace-template). Missions parked here for those repos (MIS-074, 077, 085, 102, 106, 107, 108) are flagged in their own Status check.
 
-## Acceptance criteria
+---
+
+## 3. Acceptance criteria
 
 - [ ] Every row above has a disposition signed by the Oracle (execute · defer · reject), recorded in the row. — *proposed in every row, #200; signature = merge*
 - [ ] Rows marked *execute* are each closed by one PR that cites this mission and the row number. — *7 execute rows, all in #200; row 7 partial (the close is the Oracle's)*
 - [ ] Rows 1, 3 and 8 (the three A-severity norm/guard contradictions) are closed before any further series-level refactor opens.
 - [x] `MIS-127`'s ledger carries this mission as a row. — row 10 (#198)
 
-## Execution log
+---
+
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 3. Why: judgement on contradictions between norms and guards; what
+  remains open is mostly rulings and a few small pull requests.
+- Process: Sonnet, about $3.00, by comparison with MIS-0226 (weight 3,
+  $3.00, 14 minutes, budgeted).
+
+**Time — how much work there is**
+- 14 minutes, by the same comparison.
+- The estimate covers what is left, not the rows already executed.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 *(one line per row closed: date · row · PR)*
 
 - 2026-09-02 — rows 1, 2, 4, 7 (partial), 11, 12, 17 executed; 3 awaits signature; 5, 8, 9, 10, 15, 16, 18, 19, 20 deferred to named work; 6, 13, 14 rejected with the reason in the row (14: the finding was a missing build, not a failing guard). #200.
 
-## Closure
+### Closure
 
 *(Fill when the mission closes. Not before, and not with intentions.)*
 
@@ -101,3 +142,9 @@ Severity: **A** — a norm and a guard, or two norms, contradict each other; **B
 - **What diverged, and why:**
 - **Evidence:**
 - **Closed:** YYYY-MM-DD · **by:**
+
+---
+
+## 6. Invoice
+
+Not measured yet.

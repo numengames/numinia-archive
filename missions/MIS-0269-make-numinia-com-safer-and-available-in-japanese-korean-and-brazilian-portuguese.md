@@ -4,9 +4,9 @@ uid: ""
 title: "Make numinia.com safer and available in Japanese, Korean and Brazilian Portuguese"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-269 — Make numinia.com safer and available in Japanese, Korean and Brazilian Portuguese
 
-> **Summary:** A child of MIS-214. Its 5 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-269 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes numinia.com safer and adds Japanese, Korean and
+> Brazilian Portuguese. For visitors and maintainers.
+> **Epistemic:** Which user journeys work in each supported language?
+> **Pragmatic:** Use the platform in the visitor’s preferred language.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +49,14 @@ As a visitor, I want a safe site in my language, so that I can use it with confi
 
 The 5 cards titled `MIS-269 · …` on the board `numinia-com`, in the repository
 numinia-web.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- CSP with hashed inline scripts and a narrowed connect-src
+- Entry door closes with Escape without empty links
+- Canon in ja, ko and pt-BR
+- CODE_OF_CONDUCT.md and check-version-bump.mjs matching nwos-deploy
 
 ### Out of scope
 

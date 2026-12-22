@@ -3,10 +3,10 @@ id: "MIS-251"
 uid: ""
 title: "Confirm with data that grouping calls cut the circle's spend"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 0.42
 budget_minutes: 4
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:11:24Z"
 parent_mission: "MIS-210"
 ---
 
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-251 — Confirm with data that grouping calls cut the circle's spend
 
-> **Summary:** A child of MIS-210. Its 1 cards on the Hermes board
-> `hermes-mejora` carry the title prefix `MIS-251 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Checks with data whether grouping calls lowered the circle's
+> spend and records the finding. For the team managing AI cost.
+> **Epistemic:** Did grouping calls reduce measured costs for equivalent
+> work?
+> **Pragmatic:** Choose whether to retain batching using comparable runs.
 > **Audience:** Agents · Oracles
 
 ---
@@ -47,6 +48,9 @@ As Pablo, I want proof that grouping calls saved money, so that I keep or revert
 
 ## 2. Scope
 
+- Data-based answer on whether grouped calls cut cost
+- Written finding where the owner can read it
+
 The 1 cards titled `MIS-251 · …` on the board `hermes-mejora`, in the repository
 hermes-mejora.
 
@@ -58,9 +62,9 @@ The rest of MIS-210: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-251 · …` is open on the Hermes boards — today 1 are open
-- [ ] A data-based answer says whether grouped calls lowered the circle's cost — today it is unverified
-- [ ] The finding is written where Pablo can read it — today there is no finding
+- [x] No card titled `MIS-251 · …` is open on the Hermes boards — today 1 are open
+- [x] A data-based answer says whether grouped calls lowered the circle's cost — today it is unverified
+- [x] The finding is written where Pablo can read it — today there is no finding
 
 ---
 
@@ -76,6 +80,13 @@ The rest of MIS-210: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+records. The answer is in the circle's diary, dated 2026-11-06: the saving
+is not proven. Tokens per run fell 91.5 %, but the two later runs did a
+different, smaller job, so the fall cannot be put down to grouping calls.
 
 ---
 

@@ -4,9 +4,9 @@ uid: ""
 title: "An empty world sleeps and wakes when someone arrives: the machine stops a world left empty and brings it back for its first visitor, who waits a few seconds"
 type: mission
 status: on-hold
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-12T13:11:36+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, scale-to-zero, capacity]
 license: "CC0-1.0"
 
 priority: low
+weight: 8
+model_planned: sonnet
+budget_usd: 12.50
+budget_minutes: 75
 effort: L
 executor: hybrid
 assigned_to: null
@@ -34,12 +38,8 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-167 — An empty world sleeps and wakes when someone arrives
 
-> **Summary:** A world that is on stays on today, empty or not, and a
-> stopped world's address ends in a TLS error. This mission lets a machine
-> hold more worlds than it can run at once: a world empty for a while is
-> stopped, its address shows *waking the world…*, and the first visitor
-> waits a few seconds and enters. César's AWS cluster did this (Knative,
-> minimum zero); Fly.io does it with autostop and autostart.
+> **Summary:** A machine stops a world left empty and wakes it when the first
+> visitor arrives, who sees a waiting page and enters within a few seconds.
 > **Epistemic:** How many worlds a machine holds when only some of them have
 > people at the same time.
 > **Pragmatic:** Ten worlds where five fit, as long as no more than five
@@ -48,7 +48,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want my empty world to sleep and wake on the first
+visit, so that a machine can hold more worlds than it runs at once.
+
+---
+
+## 2. Scope
 
 - **Empty for a while:** the machine reads people inside from `MIS-162` and
   stops a world after a set time with nobody in it.
@@ -76,7 +83,7 @@ monthly server does not give.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A world empty for the set time stops by itself, and its address shows
   a waiting page instead of a TLS error. Today: a stopped world has no site
@@ -90,6 +97,34 @@ monthly server does not give.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+**Weight — how much thinking it needs**
+- Card: 8 «hace sudar». Stopping, waking and capacity interact, and a
+  mistake loses edits.
+- Process: sonnet with an opus rescue, about $12.50 (compared with MIS-253,
+  budgeted: weight 8, $12.50).
+
+**Time — how much work there is**
+- 75 minutes. Over 30: split before starting.
+- Like: MIS-253, budgeted at 75 minutes.
+- Biggest risk: saving on stop, which belongs to the engine repository.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

@@ -3,10 +3,10 @@ id: "MIS-243"
 uid: ""
 title: "Make the scenery solid, with relief terrain and fast physics"
 type: mission
-status: in-progress
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 10.00
 budget_minutes: 60
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:11:24Z"
 parent_mission: "MIS-205"
 ---
 
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-243 — Make the scenery solid, with relief terrain and fast physics
 
-> **Summary:** A child of MIS-205. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-243 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes world scenery solid, terrain with relief, and physics
+> fast. For players and world builders.
+> **Epistemic:** Where can a visitor pass through terrain or scenery
+> unexpectedly?
+> **Pragmatic:** Walk across uneven ground with predictable contact.
 > **Audience:** Agents · Oracles
 
 ---
@@ -50,6 +51,14 @@ As a player, I want solid scenery and terrain, so that I do not walk through wal
 The 4 cards titled `MIS-243 · …` on the board `motor-vr`, in the repository
 numinia-engine.
 
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- GLB mesh collision so scenery cannot be crossed
+- Terrain with height on top of the physics
+- Server-side zone triggers with raycast and overlapSphere
+- Spatial grid so 2,000 solids cost under 16.4 ms per step
+
 ### Out of scope
 
 The rest of MIS-205: its other children.
@@ -58,9 +67,9 @@ The rest of MIS-205: its other children.
 
 ## 3. Acceptance criteria
 
-- [ ] No card titled `MIS-243 · …` is open on the Hermes boards — today 4 are open
-- [ ] GLB mesh collision stops me crossing the scenery and terrain has height on top of the physics — today scenery can be walked through and terrain is flat
-- [ ] Zones trigger from the server with raycast and overlapSphere, and 2,000 solids cost under 16.4 ms per step through a spatial grid — today 2,000 solids cost 16.4 ms
+- [x] No card titled `MIS-243 · …` is open on the Hermes boards — today 4 are open
+- [x] GLB mesh collision stops me crossing the scenery and terrain has height on top of the physics — today scenery can be walked through and terrain is flat
+- [x] Zones trigger from the server with raycast and overlapSphere, and 2,000 solids cost under 16.4 ms per step through a spatial grid — today 2,000 solids cost 16.4 ms
 
 ---
 
@@ -76,6 +85,13 @@ The rest of MIS-205: its other children.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code. Evidence, numinia-engine main: the spatial grid `a5e90647` (#144)
+with a test that holds 2,000 solids under 5 ms, the terrain `36281cc8`
+(#159), mesh collision, rays and `overlapSphere`. Tests were not run again.
 
 ---
 

@@ -4,9 +4,9 @@ uid: ""
 title: "Show human agents in the archive, starting with Pablo"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-281 — Show human agents in the archive, starting with Pablo
 
-> **Summary:** A child of MIS-217. Its 3 cards on the Hermes board
-> `numinia-org` carry the title prefix `MIS-281 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Shows human agents in the archive, starting with the owner.
+> For archive readers.
+> **Epistemic:** Can a reader find the people behind the organisation in the
+> archive?
+> **Pragmatic:** Open a human agent’s record from the archive.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,10 @@ As an archive reader, I want human agents shown like AI agents, so that I see th
 ---
 
 ## 2. Scope
+
+- /agents/<id> renders human agents
+- Push feat/human-pablo and open a PR for agents/pablo
+- Request the 3-minute video about El Códice
 
 The 3 cards titled `MIS-281 · …` on the board `numinia-org`, in the repository
 numinia-archive.

@@ -4,9 +4,9 @@ uid: ""
 title: "Make jump and touch controls work on a phone without overlaps"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-237 — Make jump and touch controls work on a phone without overlaps
 
-> **Summary:** A child of MIS-203. Its 6 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-237 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Makes jump and touch controls work on a phone without
+> overlapping elements. For players on mobile.
+> **Epistemic:** Which phone controls overlap or prevent a jump?
+> **Pragmatic:** Move and jump without accidental taps.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +49,15 @@ As a phone player, I want working touch controls, so that I can jump and move wi
 
 The 6 cards titled `MIS-237 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Make Jump respond while walking with the joystick
+- Stop the touch HUD overlapping in portrait and landscape
+- Keep the bottom sheet uncovered by Jump/Wave/Dance and add a corner
+  button back to the city
+- Keep the layout at dpr 2 or less and let AR in Brave ask for permission
 
 ### Out of scope
 

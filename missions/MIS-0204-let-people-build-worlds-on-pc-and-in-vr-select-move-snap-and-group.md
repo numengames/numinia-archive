@@ -4,9 +4,9 @@ uid: ""
 title: "Let people build worlds on PC and in VR: select, move, snap and group"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-25T15:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -33,10 +33,9 @@ SPDX-License-Identifier: CC0-1.0
 > **Summary:** A parent mission, split into 3 child missions
 > (MIS-240, MIS-241, MIS-242); each child holds the board cards
 > titled with its own number.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-204 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** Which editing actions behave differently with a mouse and a
+> hand ray?
+> **Pragmatic:** Use the same building workflow on desktop and in VR.
 > **Audience:** Agents · Oracles
 
 ---

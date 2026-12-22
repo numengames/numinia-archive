@@ -4,9 +4,9 @@ uid: ""
 title: "Prove Hermes agents work safely: delivery, shadow Doulos and a free model"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Operations"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-276 — Prove Hermes agents work safely: delivery, shadow Doulos and a free model
 
-> **Summary:** A child of MIS-216. Its 3 cards on the Hermes board
-> `hermes-mejora` carry the title prefix `MIS-276 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Proves Hermes agents work safely: delivery, a shadow run and a
+> free model. For whoever runs the agents.
+> **Epistemic:** Which agent deliveries can be independently verified?
+> **Pragmatic:** Review agent work against explicit delivery evidence.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +46,10 @@ As Pablo, I want agents proven in practice, so that I can trust their delivery a
 ---
 
 ## 2. Scope
+
+- Verify entrega_numinia_com.py end to end, promoting only the right card
+- Doulos runs a real BACKLOG row in a disposable worktree
+- Test a free Hermes Cloud/Nous Portal model building through MCP
 
 The 3 cards titled `MIS-276 · …` on the board `hermes-mejora`, in the repository
 hermes-mejora.

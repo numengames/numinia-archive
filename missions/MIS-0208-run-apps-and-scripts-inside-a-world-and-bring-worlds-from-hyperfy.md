@@ -4,9 +4,9 @@ uid: ""
 title: "Run apps and scripts inside a world, and bring worlds from Hyperfy"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T15:30:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -32,10 +32,9 @@ SPDX-License-Identifier: CC0-1.0
 > **Summary:** A parent mission. Its children are the 6 cards on the
 > Hermes boards whose title starts with `MIS-208 · `; each becomes one pull
 > request, budgeted on its own when it opens.
-> **Epistemic:** What the boards held on 2026-10-25 for this area, gathered
-> into one mission so that the archive shows the work the boards carry.
-> **Pragmatic:** Pick a card titled `MIS-208 · …`, seal its weight, open its
-> pull request.
+> **Epistemic:** Which behaviours survive when an app or a world is brought
+> into the engine?
+> **Pragmatic:** Reuse compatible interactive content in a new world.
 > **Audience:** Agents · Oracles
 
 ---

@@ -3,10 +3,10 @@ id: "MIS-300"
 uid: ""
 title: "Decide the avatar format and how a person chooses an avatar in a world"
 type: mission
-status: todo
-version: "0.1.1"
+status: done
+version: "0.1.2"
 created: "2026-11-06T12:45:00Z"
-updated: "2026-11-10T14:46:23+01:00"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 0.00
 budget_minutes: 30
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 context: "2026-11-06T12:45:00Z"
 paths: ["designs/"]
@@ -81,7 +81,7 @@ Building the selection flow or converting avatars: missions after the decision.
 
 - [x] A design in `designs/` (`DES-020`) compares at least three formats on the six criteria above, each claim with its source (today: no such document).
 - [x] The design ends with one recommendation, and the decisions backlog holds the matching question for the Oracle.
-- [ ] `npm run checks` passes on the pull request.
+- [x] `npm run checks` passes on the pull request.
 
 ---
 
@@ -100,6 +100,13 @@ Building the selection flow or converting avatars: missions after the decision.
 ---
 
 ## 5. What we learned
+
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-archive `250230dd` (#806):
+`DES-020`. The question it raises stays open in the decisions backlog as
+D-111. Tests were not run again.
 
 - VRM is the right avatar format; plain glTF has no ratified humanoid rig yet, and the engine reads VRM only.
 - The format was not the problem. The picker refuses any dropped avatar that is not CC0, and VRoid avatars rarely are; the decisions backlog asks the Oracle to change that.

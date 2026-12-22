@@ -4,9 +4,9 @@ uid: ""
 title: "What a world costs: a cost model by piece — machine share, hours on, voice, agents, event boost — before any public price"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, pricing, cost-model, pay-as-you-go, offers]
 license: "CC0-1.0"
 
 priority: medium
+weight: 5
+model_planned: sonnet
+budget_usd: 6.25
+budget_minutes: 38
 effort: S
 executor: hybrid
 assigned_to: null
@@ -33,13 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-161 — What a world costs
 
-> **Summary:** The earlier AWS setup scaled well but came as one block:
-> everything on, about 500 € a month, or nothing. The fleet of small
-> machines makes a world a sum of pieces, each with a cost: its share of a
-> machine (size), the hours it is on, voice (LiveKit), agents inside it, an
-> event-day boost. This mission writes that cost model — the house's real
-> costs per piece — so the offer can charge by use, and so each world's
-> order carries the fields the model needs.
+> **Summary:** Writes a cost model by piece (machine share, hours on, voice,
+> agents, event boost) with worked examples, so offers can charge by use
+> before any public price.
 > **Epistemic:** numen.games/hosting sells two plans (shared or own
 > server) by monthly fee. The model underneath is missing; without it
 > "pay as you go" cannot be measured or shown in the Worlds room.
@@ -49,7 +49,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want the house's real cost of each piece of a world written
+down, so that I can set prices that charge by use.
+
+---
+
+## 2. Scope
 
 - A design page: the pieces, each with its unit (machine-month share,
   world-hour on, voice-minute or voice-room-hour, agent-hour, boost-day),
@@ -65,7 +72,7 @@ page; metering code (a later mission once the model stands).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] The design page lists every piece with a unit, a source for its cost
   and a date. Today: no such page.
@@ -78,6 +85,34 @@ page; metering code (a later mission once the model stands).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+**Weight — how much thinking it needs**
+- Card: 5 «sube el nivel». A cost model needs judgement on units, sources
+  and how they combine.
+- Process: sonnet, about $6.25 (compared with MIS-256, budgeted: a written
+  deliverable, weight 5, $6.25).
+
+**Time — how much work there is**
+- 38 minutes. Over 30: split before starting.
+- Like: MIS-256, budgeted at 38 minutes.
+- Biggest risk: price lists that give no clear cost per unit.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

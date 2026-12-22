@@ -3,10 +3,10 @@ id: "MIS-292"
 uid: ""
 title: "Publish every engine release with its semantic version and its notes"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-11-06T12:45:00Z"
-updated: "2026-11-06T12:45:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 0.00
 budget_minutes: 30
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 parent_mission: "MIS-291"
 context: "2026-11-06T12:45:00Z"
@@ -74,10 +74,10 @@ If the change needs `.github/workflows/publicar-motor.yml`, the mission stops an
 
 ## 3. Acceptance criteria
 
-- [ ] `curl -sL https://github.com/numengames/numinia-engine/releases/latest/download/imagen.json` holds a `version` field that is a valid semantic version (today: no such field).
-- [ ] `curl -sL https://github.com/numengames/numinia-engine/releases/latest/download/novedades.json` returns JSON with at least one entry, each entry with `kind` and `text` (today: 404).
-- [ ] A test in `test/` builds both files from a fixture of fragments and fails if either field is missing (today: no such test).
-- [ ] `numinia-engine/docs/VERSIONES.md` says where a release publishes its version and its notes (today: it says only that the page shows the version at the foot of the settings).
+- [x] `curl -sL https://github.com/numengames/numinia-engine/releases/latest/download/imagen.json` holds a `version` field that is a valid semantic version (today: no such field).
+- [x] `curl -sL https://github.com/numengames/numinia-engine/releases/latest/download/novedades.json` returns JSON with at least one entry, each entry with `kind` and `text` (today: 404).
+- [x] A test in `test/` builds both files from a fixture of fragments and fails if either field is missing (today: no such test).
+- [x] `numinia-engine/docs/VERSIONES.md` says where a release publishes its version and its notes (today: it says only that the page shows the version at the foot of the settings).
 
 ---
 
@@ -97,7 +97,12 @@ If the change needs `.github/workflows/publicar-motor.yml`, the mission stops an
 
 ## 5. What we learned
 
-*(Written at the end.)*
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: The latest engine release serves both
+files: version 0.109.0 and notes with `kind` and `text` (read on
+2026-12-22). Tests were not run again.
 
 ---
 

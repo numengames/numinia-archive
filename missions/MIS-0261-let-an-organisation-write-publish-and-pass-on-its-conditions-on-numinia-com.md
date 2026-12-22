@@ -4,9 +4,9 @@ uid: ""
 title: "Let an organisation write, publish and pass on its conditions on numinia.com"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Legal and compliance"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-261 — Let an organisation write, publish and pass on its conditions on numinia.com
 
-> **Summary:** A child of MIS-213. Its 5 cards on the Hermes board
-> `numinia-com` carry the title prefix `MIS-261 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets an organisation write, publish and pass on its conditions
+> on numinia.com. For organisation admins.
+> **Epistemic:** Which published version of an organisation’s conditions
+> reaches a world?
+> **Pragmatic:** Maintain the terms once and make them available to visitors.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,14 @@ As an organisation owner, I want to publish conditions, so that they apply in ev
 
 The 5 cards titled `MIS-261 · …` on the board `numinia-com`, in the repository
 numinia-web.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Versioned conditions format with required and optional points
+- Write and publish conditions in settings, with a public page
+- Copy conditions into each of the organisation's worlds
+- World pass lists which conditions the person accepted
 
 ### Out of scope
 

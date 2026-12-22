@@ -4,9 +4,9 @@ uid: ""
 title: "Give Kairos its own GitHub App, installed on the feed only, and take the feed out of Ursa's"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-07T21:57:34+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [agents, identity, github-app, feed, radar]
 license: "CC0-1.0"
 
 priority: medium
+weight: 3
+model_planned: sonnet
+budget_usd: 3.00
+budget_minutes: 14
 effort: S
 executor: hybrid
 assigned_to: null
@@ -31,10 +35,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-155 — Give Kairos its own GitHub App, installed on the feed only, and take the feed out of Ursa's
 
-> **Summary:** The radar's publication to `numinia-archive-feed` is Kairos's
-> work, and today it signs as Ursa. Kairos gets its own GitHub App, installed
-> on the feed alone with write access to its contents and nothing else, and
-> the feed leaves Ursa's installation.
+> **Summary:** Gives Kairos its own GitHub App with write access to the
+> archive feed only, so the radar publishes as Kairos and the feed leaves
+> Ursa's installation.
 > **Epistemic:** Who writes to the feed, under which identity, with which
 > permission.
 > **Pragmatic:** Each agent signs its own work, and cutting one agent's access
@@ -43,7 +46,15 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As an Oracle, I want Kairos to publish the feed with its own narrowly
+scoped App, so that its commits are its own and no other agent's access
+reaches the feed.
+
+---
+
+## 2. Scope
 
 - A GitHub App for Kairos in the `numengames` organisation, created by the
   person responsible: installable only on this account; repository
@@ -62,7 +73,7 @@ agent's identity.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A token minted from Kairos's installation lists exactly one repository,
   `numengames/numinia-archive-feed`, and exactly the permissions `contents:
@@ -80,6 +91,35 @@ agent's identity.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+**Weight — how much thinking it needs**
+- Card: 3 «criterio de diseño». Permissions and identity need care, but the
+  change is narrow and each criterion is a single check.
+- Process: sonnet, about $3.00 (compared with MIS-277, budgeted: weight 3,
+  $3.00).
+
+**Time — how much work there is**
+- 14 minutes.
+- Like: MIS-277, budgeted at 14 minutes.
+- Biggest risk: waiting for the person responsible to create and install
+  the App, which these minutes do not count.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

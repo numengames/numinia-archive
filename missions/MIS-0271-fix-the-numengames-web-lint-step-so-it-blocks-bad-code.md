@@ -4,9 +4,9 @@ uid: ""
 title: "Fix the numengames-web lint step so it blocks bad code"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-271 — Fix the numengames-web lint step so it blocks bad code
 
-> **Summary:** A child of MIS-215. Its 1 cards on the Hermes board
-> `numen-games` carry the title prefix `MIS-271 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Fixes the numengames-web lint step so it blocks badly
+> formatted code. For maintainers of that repo.
+> **Epistemic:** Does the site’s lint step reject a known failing example?
+> **Pragmatic:** Stop a broken contribution before it lands.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +46,10 @@ As a maintainer, I want lint to block, so that unformatted code does not merge.
 ---
 
 ## 2. Scope
+
+- Apply pnpm run format
+- Lint step blocks in numengames-web CI
+- A badly formatted PR fails CI
 
 The 1 cards titled `MIS-271 · …` on the board `numen-games`, in the repository
 numengames-web.

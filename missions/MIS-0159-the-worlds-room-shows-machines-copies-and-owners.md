@@ -4,9 +4,9 @@ uid: ""
 title: "The Worlds room shows machines, copies and owners: an owner sees and downloads their own worlds, the Oracle sees all"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-10T12:00:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [virtual-worlds, hosting, fleet, console, numinia-web, multi-tenant, ranks
 license: "CC0-1.0"
 
 priority: medium
+weight: 5
+model_planned: sonnet
+budget_usd: 5.00
+budget_minutes: 30
 effort: M
 executor: hybrid
 assigned_to: null
@@ -33,12 +37,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-159 — The Worlds room shows machines, copies and owners
 
-> **Summary:** The Worlds room on numinia.com (`/lap/admin/worlds`, site
-> v0.74.0) already proposes orders as pull requests. This mission adds what
-> the Alchemists' Tower had and the room lacks: each machine as a thing you
-> can see, each world's copies with a *Download* button, and owners — a
-> wallet named in a world's order sees only its worlds, with their copies
-> and their admin code; the Oracle sees all.
+> **Summary:** Extends the Worlds room to show machines, each world's copies
+> with a Download button, and owners: an owner sees only their worlds, the
+> Oracle sees all.
 > **Epistemic:** The Tower's organisations become wallets; its "show admin
 > code" and "download a backup" become the two things an owner comes for.
 > Which store the room reads them from is `MIS-160`'s question; this mission
@@ -49,7 +50,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want to see and download my own worlds in the Worlds
+room, so that I hold a copy of them without asking the Oracle.
+
+---
+
+## 2. Scope
 
 - **Machines.** The by-server view names each machine with its alias, how
   many worlds it carries and their states; a machine with no order is
@@ -75,7 +83,7 @@ a zip of zips; any analytics page; users with passwords, 2FA or lockouts
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] An order with `owners` passes numinia-assets' tests; one with a name,
   e-mail or IP in `owners` fails. Today: the field does not exist.
@@ -92,6 +100,36 @@ a zip of zips; any analytics page; users with passwords, 2FA or lockouts
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5, set by one agent; not a sealed round.
+- Why this card: ownership rights checked route by route, and signed
+  download links.
+- Process: sonnet, about $5.00 (compared with MIS-267: publish and pin
+  engine releases from the worlds room, weight 5, budgeted $5.00 and 30
+  minutes).
+
+**Time — how much work there is**
+- 30 minutes.
+- Like: MIS-267, by its budget, not a measured time.
+- Biggest risk: the source of copies (MIS-160) is not settled.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

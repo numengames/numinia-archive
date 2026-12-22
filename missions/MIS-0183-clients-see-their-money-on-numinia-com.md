@@ -4,9 +4,9 @@ uid: ""
 title: "Clients see their money on numinia.com: the account switcher, each world's price per day, the balance and how long it lasts, usage by day with its CSV, invoices, the team and the thanks page — in five languages"
 type: mission
 status: todo
-version: "0.2.1"
+version: "0.2.2"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Products and services"
@@ -14,6 +14,10 @@ tags: [payments, pay-per-use, ux, accessibility, i18n, numinia-web]
 license: "CC0-1.0"
 
 priority: high
+weight: 5
+model_planned: sonnet
+budget_usd: 10.00
+budget_minutes: 60
 effort: L
 executor: agent
 assigned_to: null
@@ -34,22 +38,27 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-183 — Clients see their money on numinia.com
 
-> **Summary:** The screens a client lives in, built from the clickable
-> prototype the Oracle reviewed with the design of `ADR-070`: switching
-> between the personal account and each team; each world with its price per
-> day and what it spent; the balance and how many days it lasts; usage by
-> day, by world or by concept, with its table and its CSV; invoices; the
-> team with its roles; and a thanks page after paying. Consumers see VAT
-> included, companies do not, and every refusal says what to do next.
+> **Summary:** Builds the client's money screens on numinia.com: account
+> switcher, price per day, balance and days left, usage with CSV, invoices,
+> team and thanks page, in five languages.
 > **Epistemic:** What a client sees before and after paying, and the words
 > for each refusal.
 > **Pragmatic:** A client knows what a world costs before creating it, and
 > never meets a bare "error".
 > **Audience:** Agents · Oracles · Clients
 
+
 ---
 
-## 1. Scope
+## 1. Story
+
+As an organisation admin, I want to see my balance, usage and invoices on
+numinia.com, so that I know what my worlds cost and how long the balance
+lasts.
+
+---
+
+## 2. Scope
 
 - **The switcher:** the personal account and each team the person belongs
   to, top right, as in Nous Portal.
@@ -91,7 +100,7 @@ flow for team members, which comes with the machine's side (`MIS-186`).
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A person sees each world's price per day running and stopped and what
   it spent this month, and, before creating one, its price per day and how
@@ -114,6 +123,33 @@ flow for team members, which comes with the machine's side (`MIS-186`).
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 5. Why: many screens with refusals, two tax views and five
+  languages, on a design already given.
+- Process: Sonnet, about $10.00, by comparison with MIS-0268 (weight 5,
+  $10.00, 60 minutes, budgeted).
+
+**Time — how much work there is**
+- 60 minutes, by the same comparison.
+- Over 30 minutes, so it needs more than one board card.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
+
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

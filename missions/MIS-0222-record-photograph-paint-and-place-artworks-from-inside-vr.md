@@ -4,9 +4,9 @@ uid: ""
 title: "Record, photograph, paint and place artworks from inside VR"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,10 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-222 — Record, photograph, paint and place artworks from inside VR
 
-> **Summary:** A child of MIS-200. Its 4 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-222 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Players can record, photograph and place artworks from inside
+> VR, and painting in VR gets a first design.
+> **Epistemic:** Which creative actions still require leaving VR?
+> **Pragmatic:** Capture, paint and exhibit a work from inside the world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +46,11 @@ As a VR visitor, I want creation tools in the headset, so that I can record clip
 ---
 
 ## 2. Scope
+
+- Graboso starts from a controller button
+- Photo mode works in VR
+- Artwork with uploaded images can be placed in a slot from VR
+- First painting-in-VR design story written and agreed
 
 The 4 cards titled `MIS-222 · …` on the board `motor-vr`, in the repository
 numinia-engine.

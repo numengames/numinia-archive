@@ -4,9 +4,9 @@ uid: ""
 title: "A machine obeys a world's owners and the till: the order names the world's account and owners, only an owner signs the delicate, a team pass with the person's own signature does the daily, a client's world starts only with credit, and stops for balance after saving"
 type: mission
 status: todo
-version: "0.1.1"
+version: "0.1.2"
 created: "2026-10-13T08:24:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [fleet, signatures, eip-712, capabilities, teams, numinia-assets, numinia-
 license: "CC0-1.0"
 
 priority: high
+weight: 8
+model_planned: sonnet
+budget_usd: 20.00
+budget_minutes: 120
 effort: L
 executor: hybrid
 assigned_to: null
@@ -34,15 +38,9 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-186 — A machine obeys a world's owners and the till
 
-> **Summary:** A fleet machine obeys only its Oracles today (`SYS-014`).
-> To sell worlds, it must also obey a world's owners and the till, each
-> within its reach (`ADR-070`). A world's order names its account and its
-> owners' wallets; only an owner — or an Oracle — signs deleting it,
-> seeing or changing its code and downloading it; a member creates, starts
-> or stops with a team pass from the till beside their own signature; a
-> client's world is created or started only with the till's "has credit";
-> and the till's "stop for balance" stops a world after its save, like any
-> stop.
+> **Summary:** Fleet machines obey a world's owners and the till: orders name
+> account and owners, owners sign delicate acts, team passes cover daily
+> ones, and a client's world starts only with credit.
 > **Epistemic:** Who may move a client's world, with which signatures, and
 > what a stolen till still cannot do.
 > **Pragmatic:** Lucía's team runs its worlds from the worlds room with no
@@ -51,7 +49,14 @@ SPDX-License-Identifier: CC0-1.0
 
 ---
 
-## 1. Scope
+## 1. Story
+
+As a world owner, I want my machine to accept my signature and my team's
+pass for my world, so that I control it without the Oracle.
+
+---
+
+## 2. Scope
 
 - **The order** gains the world's account and its owners' wallets; an
   owner may add another with their signature. The house's own worlds
@@ -80,7 +85,7 @@ owners alone, which the identity design weighs for later.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] A world's order names its account and at least one owner's wallet,
   and an order without them is created only by an Oracle, for the house.
@@ -102,6 +107,34 @@ owners alone, which the identity design weighs for later.
 
 ---
 
-## 3. Closure
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 8, one agent's estimate, no round.
+- Why this card: signatures, roles and a stolen-till threat model across
+  the machine and the worlds room, with an opus rescue.
+- Process: sonnet, about $20.00 (compared with MIS-266 (weight 8, $20.00,
+  120 min, budgeted, not closed); an estimate, not a measured cost).
+
+**Time — how much work there is**
+- 120 minutes.
+- Like: MIS-266 (weight 8, $20.00, 120 min, budgeted, not closed).
+- Biggest risk: it spans two repositories and depends on the till's passes;
+  over 30 minutes, so it should be split.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+Nothing yet: the mission has not closed.
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

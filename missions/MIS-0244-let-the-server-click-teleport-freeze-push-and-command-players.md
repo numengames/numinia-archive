@@ -4,9 +4,9 @@ uid: ""
 title: "Let the server click, teleport, freeze, push and command players"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,12 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-244 — Let the server click, teleport, freeze, push and command players
 
-> **Summary:** A child of MIS-205. Its 5 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-244 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Lets the server click, teleport, freeze, push and command
+> players, with basic chat commands. For world builders and engine
+> maintainers.
+> **Epistemic:** Which interaction requests produce the same result for every
+> participant?
+> **Pragmatic:** Coordinate movement and object actions in a shared world.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +51,14 @@ As a world owner, I want the server to act on a player, so that I can run events
 
 The 5 cards titled `MIS-244 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- Clickable world things that open links
+- Server orders: teleport, freeze, push, seat, permitted flight
+- Commands /name, /spawn and /chat clear
+- Active heartbeat and non-interpolated teleport
 
 ### Out of scope
 

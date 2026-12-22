@@ -4,9 +4,9 @@ uid: ""
 title: "Bring numinia.com's sign-in, sessions, ranks and bans up to published industry standards, and make its code keep STD-003"
 type: mission
 status: todo
-version: "0.2.1"
+version: "0.2.2"
 created: "2026-10-09T20:02:00+02:00"
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-22T09:30:00Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -14,6 +14,10 @@ tags: [identity, authentication, sessions, authorization, ranks, security, numin
 license: "CC0-1.0"
 
 priority: high
+weight: 13
+model_planned: sonnet
+budget_usd: 30.60
+budget_minutes: 180
 effort: L
 executor: hybrid
 assigned_to: null
@@ -32,21 +36,27 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-157 — Bring numinia.com's sign-in, sessions, ranks and bans up to published standards
 
-> **Summary:** Members of numinia.com sign in, hold a session and a rank,
-> and may one day be banned. Each of those is a solved problem with
-> published standards, protocols and best practices. This mission selects
-> them, writes down how the site works today, makes the code keep the
-> platform-ranks standard (`STD-003`) and builds what is missing on the
-> selected standards, never on a house invention.
+> **Summary:** Selects published standards for numinia.com's sign-in,
+> sessions, ranks and bans, documents how they work today, and makes the code
+> keep the platform-ranks standard.
 > **Epistemic:** Which published standard governs each part of identity and
 > access on numinia.com, and how far the site is from each today.
 > **Pragmatic:** When this closes, an auditor can check numinia.com's
 > sign-in and permissions against lists they already hold.
 > **Audience:** Agents · Oracles
 
+
 ---
 
-## 1. Scope
+## 1. Story
+
+As an organisation admin, I want sign-in, sessions, ranks and bans built on
+published standards and on the ranks standard, so that members' access is
+predictable and safe.
+
+---
+
+## 2. Scope
 
 ### The rule of this mission: the industry first
 
@@ -127,7 +137,7 @@ step 5; payments (`STD-033`); sign-in on any site other than numinia.com.
 
 ---
 
-## 2. Acceptance criteria
+## 3. Acceptance criteria
 
 - [ ] `decisions/` holds an ADR that names, for each of the seven areas
   above, the selected standard and its version, or says why the area takes
@@ -160,7 +170,26 @@ step 5; payments (`STD-033`); sign-in on any site other than numinia.com.
 
 ---
 
-## Execution log
+## 4. Budget
+
+**Weight — how much thinking it needs**
+- Card: 13. Why: standards selection, an ADR, a system document and
+  security changes to sessions, ranks, bans and throttling.
+- Process: Sonnet, about $30.60, by comparison with MIS-0214 ($30.60, 180
+  minutes, budgeted), a card of similar size.
+
+**Time — how much work there is**
+- 180 minutes, by the same comparison.
+- At weight 13 the mission is split before it starts.
+
+Estimated on 2026-12-22 by one agent while documenting the card; not sealed
+by the estimators.
+
+---
+
+## 5. What we learned
+
+### Execution log
 
 **2026-10-09 — the Oracle's working hypothesis: the wallet first.** Not a
 selection yet; the ADR of step 1 still decides.
@@ -198,8 +227,12 @@ selection yet; the ADR of step 1 still decides.
 - **Done today.** The Oracle's wallet is in the Oracle list, set as a Worker
   secret so that deploys keep it, and the site reads it.
 
----
-
-## 3. Closure
+### Closure
 
 *(Fill when the mission closes.)*
+
+---
+
+## 6. Invoice
+
+Not measured yet.

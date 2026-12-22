@@ -4,9 +4,9 @@ uid: ""
 title: "Fight creatures in the engine: they move, hit back and hurt"
 type: mission
 status: in-progress
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-27T03:30:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-245 — Fight creatures in the engine: they move, hit back and hurt
 
-> **Summary:** A child of MIS-206. Its 6 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-245 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Adds creature combat to the engine: creatures move, hit back
+> and hurt, with player states kept on the server. For players.
+> **Epistemic:** Can a player observe a consistent encounter from start to
+> finish?
+> **Pragmatic:** Complete a creature encounter in the game.
 > **Audience:** Agents · Oracles
 
 ---
@@ -49,6 +50,15 @@ As a player, I want creatures that fight back, so that combat has stakes and fee
 
 The 6 cards titled `MIS-245 · …` on the board `motor-vr`, in the repository
 numinia-engine.
+
+**What the cards cover** (written out on 2026-12-22; the scope above is the
+one the mission opened with):
+
+- More creatures appear; the beast moves toward the player and hits
+- Player hurt and fallen states kept on the server
+- Real-browser test showing creature, hit and the −N
+- D6-by-Successes damage in the simulator and a procedural background
+  creature without a GLB
 
 ### Out of scope
 

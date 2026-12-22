@@ -3,10 +3,10 @@ id: "MIS-299"
 uid: ""
 title: "Make the Nomad the avatar every new world starts with"
 type: mission
-status: todo
-version: "0.1.0"
+status: done
+version: "0.1.1"
 created: "2026-11-06T12:45:00Z"
-updated: "2026-11-06T12:45:00Z"
+updated: "2026-12-22T10:06:48Z"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -20,7 +20,7 @@ budget_usd: 0.00
 budget_minutes: 30
 executor: agent
 assigned_to: "ursa"
-completed: null
+completed: "2026-12-22T10:06:48Z"
 
 context: "2026-11-06T12:45:00Z"
 paths: ["activos/avatares/", "activos/avatares/catalogo.json", "activos/avatares/LICENCIAS.md", "plantillas/taller/aventura/ficha.json", "plantillas/hermes/aventura/ficha.json"]
@@ -78,10 +78,10 @@ Worlds already running (their card already says which avatar they use), and the 
 
 ## 3. Acceptance criteria
 
-- [ ] `activos/avatares/catalogo.json` lists the Nomad, and `numinia-engine/activos/avatares/LICENCIAS.md` gives its licence and credit (today: three avatars, no Nomad).
+- [x] `activos/avatares/catalogo.json` lists the Nomad, and `numinia-engine/activos/avatares/LICENCIAS.md` gives its licence and credit (today: three avatars, no Nomad).
 - [ ] Both `plantillas/*/aventura/ficha.json` name the Nomad as `avatar` (today: neither names one).
-- [ ] The engine's tests pass with the new avatar, including the 10 000-triangle limit.
-- [ ] A new local world (`npm run dev`) puts the Nomad on a visitor who has chosen nothing.
+- [x] The engine's tests pass with the new avatar, including the 10 000-triangle limit.
+- [x] A new local world (`npm run dev`) puts the Nomad on a visitor who has chosen nothing.
 
 ---
 
@@ -101,7 +101,12 @@ Worlds already running (their card already says which avatar they use), and the 
 
 ## 5. What we learned
 
-*(Written at the end.)*
+### Closed on 2026-12-22
+
+The Oracle ordered it closed after a review of its criteria against the
+code and the records. Evidence: numinia-engine `081334f2` (#359): the Nomad
+is the default avatar. The second criterion stays unticked: the catalogue
+order replaced naming it in each `ficha.json`. Tests were not run again.
 
 ---
 

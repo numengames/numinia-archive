@@ -4,9 +4,9 @@ uid: ""
 title: "Run one real mission end to end on the boards: cards, model by weight, full invoice, what was learned"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T14:30:00Z"
-updated: "2026-10-25T14:30:00Z"
+updated: "2026-12-22T10:11:24Z"
 author: "ursa"
 owner: "oracle"
 section: "Knowledge and quality"
@@ -34,7 +34,7 @@ SPDX-License-Identifier: CC0-1.0
 
 > **Summary:** A parent mission. Its children are the board cards titled
 > `MIS-199 · …` in Hermes: a complete invoice, the model chosen by the card,
-> the site painting weight, and the umbrella for improvised work.
+> and the umbrella for improvised work.
 > **Epistemic:** Whether `ADR-083` works outside the template: the first
 > mission whose budget is checked against what really happened.
 > **Pragmatic:** After it, any mission can say which model to try next time.
@@ -52,11 +52,14 @@ missions to smaller or larger models with evidence.
 
 ## 2. Scope
 
-The Hermes boards and the invoice scripts (`factura.py`, `enlace.py`), the
-board's model override per card, and `web/` of this archive for painting
-`weight`. A parent: each child is one pull request in one repository.
+The Hermes boards and the invoice scripts (`factura.py`, `enlace.py`), and
+the board's model override per card. A parent: each child is one pull
+request in one repository.
 
 ### Out of scope
+
+Painting `weight` on numinia.org: the Oracle deprecated that site on
+2026-12-22.
 
 Rewriting old missions or renaming the 275 old cards: they have no mission,
 and inventing one would be false.
@@ -74,8 +77,6 @@ and inventing one would be false.
       today 82 of 240 finished runs have none
 - [ ] A card of weight 0–2 is dispatched on Haiku and of weight 3–8 on Sonnet
       without anyone typing the model — today every card runs on the default
-- [ ] `/missions` on numinia.org shows a mission's weight — today it shows
-      `effort`, and «M» when there is none
 - [ ] One mission closes with its invoice pasted by the script and its card
       judged right or wrong
 

@@ -4,9 +4,9 @@ uid: ""
 title: "Test the engine on a real Quest, iPhone and Android"
 type: mission
 status: todo
-version: "0.1.0"
+version: "0.1.1"
 created: "2026-10-25T16:00:00Z"
-updated: "2026-10-25T16:00:00Z"
+updated: "2026-12-22T11:22:12+01:00"
 author: "ursa"
 owner: "oracle"
 section: "Technology"
@@ -31,10 +31,11 @@ SPDX-License-Identifier: CC0-1.0
 
 # MIS-232 — Test the engine on a real Quest, iPhone and Android
 
-> **Summary:** A child of MIS-202. Its 6 cards on the Hermes board
-> `motor-vr` carry the title prefix `MIS-232 · `.
-> **Epistemic:** One thing a person notices, cut from a parent that was too big.
-> **Pragmatic:** Take its cards in order; the Oracle owns the mission.
+> **Summary:** Tests the engine on real devices: a headset, an iPhone and an
+> Android phone. For engine maintainers who need results from real hardware,
+> not local checks.
+> **Epistemic:** What fails only on a real Quest, iPhone or Android device?
+> **Pragmatic:** Prioritise fixes by the affected device.
 > **Audience:** Agents · Oracles
 
 ---
@@ -46,6 +47,11 @@ As Pablo, I want the engine tested on real devices, so that I know what works ou
 ---
 
 ## 2. Scope
+
+- Test on a Quest 3 / Pico 4 over USB, real Safari and a real Android with
+  adb readings
+- Try the touch builder, mobile UI, clip recording and 8-voice limit by
+  hand in real browsers
 
 The 6 cards titled `MIS-232 · …` on the board `motor-vr`, in the repository
 numinia-engine.
