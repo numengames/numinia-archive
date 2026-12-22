@@ -30,6 +30,9 @@ export const RING3 = {
     // the deck: how much thinking, which model, which dollars) and time
     // (minutes). `weight` replaces `effort`, which stays legal on old cards.
     'weight', 'model_planned', 'budget_usd', 'budget_minutes',
+    // 2026-12-22: the card also says how many agents and how many tokens it
+    // planned, so a closed mission teaches on both.
+    'agents_planned', 'budget_tokens',
     // mission_id retired 2026-09-02 (missions/ normalisation): it duplicated
     // `id` in 58/58 files and now appears in none.
     // type_execution → executor and freeze_reason → hold_reason (2026-10-03):

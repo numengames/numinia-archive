@@ -653,6 +653,23 @@
         }
       ]
     },
+    "mission": {
+      "script": "machine/tools/mission.mjs",
+      "manual": "takes one card (check <file> [--close]) and is run by hand before a mission starts or closes, not by run-checks.mjs (ENG-032's registry-discovery scope)",
+      "sees": "whether one mission card fills every field and labelled line of machine/templates/MIS-TEMPLATE.md, and with --close whether its lessons and invoice are written",
+      "blind_to": [
+        {
+          "spot": "whether what is written is TRUE or good: a vague hypothesis, a criterion that already passes, or an invented figure all count as filled",
+          "covered_by": null,
+          "debt": null
+        },
+        {
+          "spot": "cards nobody runs it on. It reads the one file it is given, so a mission opened without it is not noticed",
+          "covered_by": null,
+          "debt": null
+        }
+      ]
+    },
     "rule-index": {
       "script": "machine/tools/rule-index.mjs",
       "manual": "takes arguments (--check, --print) and is run by hand or by its test, not by run-checks.mjs (ENG-032's registry-discovery scope)",
