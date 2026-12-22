@@ -7,7 +7,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { ROOT } from '../../scripts/lib/frontmatter.mjs';
-import { gaps, main } from '../mission.mjs';
+import { gaps, main, noComments } from '../mission.mjs';
 
 const DIR = path.join(ROOT, 'machine', 'templates');
 const EXAMPLE = path.join(DIR, 'MIS-TEMPLATE-EXAMPLE.md');
@@ -74,4 +74,10 @@ test('the command exits 0, 1 or 2', () => {
   assert.equal(main(['check', EXAMPLE, '--close'], quiet), 1);
   assert.equal(main(['check'], quiet), 2);
   assert.equal(main(['check', EXAMPLE, '--wat'], quiet), 2);
+});
+
+test('comments leave nothing behind, nested or unclosed', () => {
+  assert.equal(noComments('a<!-- x -->b<!-- y\nz -->c'), 'abc');
+  assert.ok(!noComments('<!<!-- x -->-- a <!-- <!-- b --> c <!-- d').includes('d'));
+  assert.equal(noComments('a <!-- never closed'), 'a ');
 });

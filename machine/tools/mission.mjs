@@ -27,7 +27,12 @@ const DECK = ['0', '1', '2', '3', '5', '8'];
 const MAX_MINUTES = 30;
 
 const flat = (s) => s.replace(/\s+/g, ' ').trim();
-const noComments = (s) => s.replace(/<!--[\s\S]*?-->/g, '');
+/** The text outside HTML comments. One that never closes hides the rest, as it does on the page. */
+export const noComments = (s) => s.split('<!--').map((part, i) => {
+  if (i === 0) return part;
+  const end = part.indexOf('-->');
+  return end < 0 ? '' : part.slice(end + 3);
+}).join('');
 
 /** The body of the numbered section whose heading starts with `name`. */
 function section(body, name) {
