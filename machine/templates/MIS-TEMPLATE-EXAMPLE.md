@@ -4,11 +4,12 @@ uid: ""
 title: "Example — a real small mission written with this template"
 type: mission
 status: done
-version: "2.0.0"
+version: "2.0.1"
 created: "2026-10-17T09:00:00Z"
-updated: "2026-10-25T12:00:00Z"
+updated: "2026-12-23T00:08:42+01:00"
 author: "ursa"
-owner: "person-responsible"
+owner: "oracle"
+requested_by: "oracle"
 section: "Technology"
 tags: [engine, vr, example]
 license: "CC0-1.0"
@@ -16,10 +17,13 @@ license: "CC0-1.0"
 priority: high
 weight: 8
 model_planned: sonnet
+agents_planned: 1
+budget_tokens: 14000000
 budget_usd: 4.00
 budget_minutes: 30
 executor: agent
 assigned_to: "ursa"
+paths: ["packages/render/src/vr.ts", "packages/sim/src/index.ts"]
 completed: "2026-10-17T11:00:00Z"
 ---
 # MIS-EXAMPLE — Make VR movement go where you look, at a human pace
@@ -30,6 +34,7 @@ completed: "2026-10-17T11:00:00Z"
 > real invoice that shows why one budget is not enough.
 > **Pragmatic:** copy this shape, not this content.
 > **Audience:** Agents · People responsible
+> **Result:** in VR the stick takes you where you look, at walking pace.
 
 ---
 
@@ -47,6 +52,11 @@ completed: "2026-10-17T11:00:00Z"
 As a visitor wearing VR goggles, I want the stick to take me where I look and
 at walking pace, so that I can move around a world without feeling sick.
 
+- **Pragmatic value:** a visitor can cross a world in VR without feeling sick.
+- **Epistemic value:** whether a bug seen only in goggles can be reproduced without them.
+  - Hypothesis: the sign of the turn is wrong
+  - Validated by: a test that turns three times right and moves forward
+
 ---
 
 ## 2. Scope
@@ -63,10 +73,12 @@ The fog (the Oracle likes it). Choosing a movement mode is another mission.
 ## 3. Acceptance criteria
 
 - [x] After three snap turns right and the stick forward, you move forward —
-      today you move to the left (a test covers both turn directions)
-- [x] Half the stick walks; only the end of its travel runs — today half the
-      stick runs
-- [x] In VR you walk at about 1.5 m/s and run at about 4 m/s — today 6 m/s
+      today: you move to the left — check: `tools/e2e-vr.mjs`, three turns to
+      each side
+- [x] Half the stick walks; only the end of its travel runs — today: half the
+      stick runs — check: a person with goggles pushes the stick halfway
+- [x] In VR you walk at about 1.5 m/s and run at about 4 m/s — today: 6 m/s —
+      check: `SPEED` and `RUN_SPEED` in `packages/sim/src/index.ts`
 
 ---
 
@@ -78,7 +90,10 @@ The fog (the Oracle likes it). Choosing a movement mode is another mission.
   Senet 5 — neighbours, the higher card.
 - Why this card: a bug only seen in real goggles, on one side only, with no
   test that reproduces it.
-- Process: Sonnet with an Opus rescue, about $4.
+- Process: Sonnet with an Opus rescue, 1 agent.
+- Money (API price): agents $4.00 + direction and review, not budgeted then = $4.00.
+- Tokens: 14,000,000, agents only.
+- Like: no VR bug measured before.
 
 **Time — how much work there is**
 - 30 minutes, in 1 board card.
@@ -102,6 +117,15 @@ The fog (the Oracle likes it). Choosing a movement mode is another mission.
   One estimator alone would have played 5, and the invoice would have read
   2.1 on weight. The round raised it to 8, and the invoice reads 1.06.
 
+  Time fell short of the budget because no goggles were needed; tokens and
+  money landed on it.
+
+### What is left
+
+- [ ] Try it with real goggles: three turns, then forward — the Oracle
+- **Not published:** the work is on a branch with no pull request; it waits
+  for the test with goggles. Ursa opens the pull request.
+
 ---
 
 ## 6. Invoice
@@ -109,8 +133,13 @@ The fog (the Oracle likes it). Choosing a movement mode is another mission.
 | | Budget | Actual | Ratio |
 |---|---|---|---|
 | Time | 30 min | 21.8 min in 1 run | 0.73 |
-| Weight | card 8 · sonnet · $4.00 | claude-sonnet-5 · $4.24 · 14,085,208 tokens | 1.06 |
+| — agents | 1 · sonnet · $4.00 | 1 · claude-sonnet-5 · $4.24 · 14,085,208 tokens | 1.06 |
+| — direction and review | not budgeted | not measured then | — |
+| Tokens | 14,000,000 | 14,085,208, a floor | 1.01 |
+| Money (API price) | $4.00 | $4.24, a floor | 1.06 |
+| People's time | — | not measured then | — |
 
 - **Was the card right?** yes.
-- **Evidence:** commit `060a3c2` on branch `vr/giro-y-velocidad`, `numinia-engine`.
+- **Evidence:** `numinia-engine`, commit `060a3c2` on branch
+  `vr/giro-y-velocidad`, with no pull request that day; `tools/e2e-vr.mjs`.
 - **Closed:** 2026-10-17 · **by:** ursa

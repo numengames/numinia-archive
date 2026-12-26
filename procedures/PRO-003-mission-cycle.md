@@ -4,11 +4,11 @@ uid: ""
 title: "Running a mission"
 type: procedure
 status: active
-version: "5.3.0"
+version: "5.3.1"
 created: "2026-04-06T18:48:56Z"
 created_source: "git:84a9f71"
 created_confidence: exact
-updated: "2026-10-25T13:00:00Z"
+updated: "2026-12-23T00:08:42+01:00"
 author: "nimrod"
 owner: "oracle"
 section: "Operations"
@@ -75,7 +75,10 @@ Executor: the agent; the Oracle at open, review and close.
    rather than execute against them.
 6. **Budget it, then announce it.** Write both budgets (`ADR-083`): weight,
    the card the estimators seal (weight 3 and above is played face down;
-   0 to 2 carries the orchestrator's card), and time in minutes. Announce a
+   0 to 2 carries the orchestrator's card), and time in minutes. The card is
+   complete when `node machine/tools/mission.mjs check <file>` says so; with
+   `--close` it also reads the result, what is left, the lessons and the
+   invoice. Announce a
    mission of weight 5 or above, or one worked live with the Oracle: the
    mission, both budgets and the first action. Smaller work may start
    silently.

@@ -5,11 +5,11 @@ title: "The header"
 type: standard
 subtype: standard
 status: active
-version: "4.20.0"
+version: "4.20.1"
 created: "2026-08-28T15:10:00Z"
 created_source: "git:4c0a02e"
 created_confidence: exact
-updated: "2026-12-04T17:18:50+01:00"
+updated: "2026-12-23T00:08:42+01:00"
 approved_by: "ADR-043"
 absorbs: ["STD-016"]
 author: "ursa"
@@ -209,7 +209,7 @@ where the industry's name is the better one.
 
 | Series | Registered fields |
 |---|---|
-| `missions/` | `priority` (HDR-037) `weight` (HDR-038) `model_planned` `budget_usd` `budget_minutes` `effort` (HDR-038, written before 2026-10-25) `assigned_to` `started` `completed` `executor` (HDR-034) `hold_reason` `in_review_at` `depends_on` `parent_mission` `sub_missions` `blocked_by` `requires_owner_approval` `human_approval_score` `paths` `context` `divergence_log` |
+| `missions/` | `priority` (HDR-037) `weight` (HDR-038) `model_planned` `agents_planned` `budget_tokens` `budget_usd` `budget_minutes` `effort` (HDR-038, written before 2026-10-25) `assigned_to` `started` `completed` `executor` (HDR-034) `hold_reason` `in_review_at` `depends_on` `parent_mission` `sub_missions` `blocked_by` `requires_owner_approval` `human_approval_score` `paths` `context` `divergence_log` |
 | `reports/` | `severity` `period` `subtype` `model` `agent` `week` `scope` `former_id` `former_id_note` `absorbs` |
 | `decisions/` | `deciders` `consulted` `outcome` `decision` `absorbs` `amends` |
 | `standards/` | `absorbs` |
