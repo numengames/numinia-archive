@@ -78,6 +78,7 @@ const STANDALONE = new Set([
   '/scheme',      // the classification in full: vocabulary, every series, the second fonds
   '/archive',     // the function pages (/archive/<function>, see URL-002); the bare address redirects to /
   '/updates',     // the site's own version timeline
+  '/download',    // where the header's Download lands: the installer's state and the public source
   '/telemetry',   // the measured figures
   '/agent',       // the roster's detail view
   '/binding',     // what is in force while the rules are draft — the regime, from AGENTS.md

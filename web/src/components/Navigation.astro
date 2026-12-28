@@ -14,6 +14,7 @@ import Icon from "@/components/Icon.astro";
 import SiteSearch from "@/components/SiteSearch.astro";
 import { BOOKS, locate } from "@/lib/summa";
 import { useT } from "@/i18n/ui";
+import { DOWNLOAD_HREF } from "@/lib/download";
 
 interface Props {
   activeNav?: string;
@@ -23,6 +24,7 @@ const { activeNav } = Astro.props;
 const path = Astro.url.pathname;
 const isHome = path === "/";
 const isMap = path.replace(/\/$/, "") === "/map";
+const isDownload = path.replace(/\/$/, "") === "/download";
 const here = locate(path);
 void activeNav;
 const t = useT("en");
@@ -54,6 +56,10 @@ import wordmark from "@/brand/Numinia_Word.svg?raw";
       <a href="/map" data-nav="map" class:list={["flex min-h-[44px] items-center gap-2 px-3 transition-colors", etiqueta, isMap ? "text-foreground border-b-2 border-teal" : "text-muted-foreground border-b-2 border-transparent hover:text-foreground"]}><Icon name="crosshair" size={14} /> Map</a>
       <SiteSearch modal={false} />
     </div>
+
+    <!-- The platform download: the glyph alone below `sm` and between `lg` and
+         `xl`, where the word does not fit beside the entries and the search. -->
+    <a href={DOWNLOAD_HREF} data-nav="download" aria-label={t("nav.download")} title={t("nav.download")} aria-current={isDownload ? "page" : undefined} class:list={["flex h-11 min-w-11 items-center justify-center gap-2 rounded-[6px] border px-3 text-foreground transition-colors hover:bg-card lg:ml-1", etiqueta, isDownload ? "border-teal" : "border-border"]}><Icon name="download-simple" size={16} /><span class="hidden sm:inline lg:hidden xl:inline">{t("nav.download")}</span></a>
 
     <!-- The narrative dial: how the archive speaks to you; each tap the next moon (new, half, full). -->
     <NarrativeDial />
@@ -113,6 +119,7 @@ import wordmark from "@/brand/Numinia_Word.svg?raw";
       <div class="mb-2"><SiteSearch modal={false} /></div>
       <a href="/" data-nav="archive" class:list={["flex min-h-[44px] items-center gap-2 border-b border-border/50", etiqueta, (isHome || here || inBook) ? "text-foreground" : "text-muted-foreground"]}><Icon name="archive" size={14} /> Archive</a>
       <a href="/map" data-nav="map" class:list={["flex min-h-[44px] items-center gap-2 border-b border-border/50", etiqueta, isMap ? "text-foreground" : "text-muted-foreground"]}><Icon name="crosshair" size={14} /> Map</a>
+      <a href={DOWNLOAD_HREF} data-nav="download" aria-current={isDownload ? "page" : undefined} class:list={["flex min-h-[44px] items-center gap-2 border-b border-border/50", etiqueta, isDownload ? "text-foreground" : "text-muted-foreground"]}><Icon name="download-simple" size={14} /> {t("nav.download")}</a>
       <NarrativeDial variant="menu" />
     </div>
   </div>

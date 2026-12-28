@@ -1,0 +1,37 @@
+---
+// SPDX-FileCopyrightText: 2026 Numen Games S.L.
+// SPDX-License-Identifier: MIT
+//
+// /download — where the header's Download lands while no installer is
+// published (@/lib/download). It states only what can be checked in the
+// platform's public repository.
+import Layout from "@/layouts/Layout.astro";
+import PageHero from "@/components/PageHero.astro";
+import { INSTALLER_URL, PLATFORM_SOURCE_URL } from "@/lib/download";
+
+const link = "text-foreground underline underline-offset-4 hover:text-accent";
+---
+
+<Layout
+  title="NWOS — Download"
+  description="Where to get the Numinia platform: the state of the installable version and the public source code."
+  canonicalPath="/download"
+  activeNav=""
+>
+  <PageHero label="Download" title="Download Numinia" />
+
+  <section class="pb-24">
+    <div class="mx-auto flex max-w-[1100px] flex-col gap-4 px-6 leading-relaxed text-muted-foreground">
+      {INSTALLER_URL ? (
+        <p><a class={link} href={INSTALLER_URL}>Download the installable version of Numinia</a>.</p>
+      ) : (
+        <p class="max-w-xl">The installable version of Numinia is not published yet.</p>
+      )}
+      <p class="max-w-xl">
+        The source code of the platform is public:
+        <a class:list={[link, "break-words"]} href={PLATFORM_SOURCE_URL}>numengames/numinia-platform on GitHub</a>.
+        Licences are declared per directory in that repository.
+      </p>
+    </div>
+  </section>
+</Layout>
