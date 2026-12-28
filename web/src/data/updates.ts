@@ -56,7 +56,7 @@ export const UPDATES: readonly UpdateVersion[] = [
     version: "v0.180.0",
     date: "2026-12-28",
     entries: [
-      { type: "ADD", text: "A Download button in the header, opening a page with the state of the installable version and the public source code." },
+      { type: "ADD", text: "A Download button in the header, opening a page for the installable version: Linux and Windows not published yet, macOS coming soon." },
     ],
   },
   {

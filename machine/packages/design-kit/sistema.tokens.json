@@ -837,8 +837,9 @@
       ]
     },
     "subconjunto": {
-      "$description": "Los 74 iconos que la casa usa (STD-023 §11): los que numinia.org sirve",
+      "$description": "Los 77 iconos que la casa usa (STD-023 §11): los que numinia.org sirve",
       "$value": [
+        "apple-logo",
         "archive",
         "arrow-down-bold",
         "arrows-clockwise",
@@ -879,6 +880,7 @@
         "hourglass",
         "house",
         "lightning",
+        "linux-logo",
         "list",
         "lock-key",
         "magnifying-glass",
@@ -911,6 +913,7 @@
         "user",
         "users",
         "warning",
+        "windows-logo",
         "x",
         "x-logo"
       ]
