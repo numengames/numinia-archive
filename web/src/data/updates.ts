@@ -53,6 +53,13 @@ export interface PendingItem {
 
 export const UPDATES: readonly UpdateVersion[] = [
   {
+    version: "v0.180.0",
+    date: "2026-12-28",
+    entries: [
+      { type: "ADD", text: "A Download button in the header, opening a page for the installable version: Linux and Windows not published yet, macOS coming soon." },
+    ],
+  },
+  {
     version: "v0.179.0",
     date: "2026-12-04",
     entries: [

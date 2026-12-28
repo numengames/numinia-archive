@@ -17,6 +17,7 @@ const en = {
   "nav.designs": "Designs",
   "nav.reports": "Reports",
   "nav.openMenu": "Open menu",
+  "nav.download": "Download",
   "nav.langSelector": "Language",
 
   // — footer —

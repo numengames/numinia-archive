@@ -1,0 +1,144 @@
+---
+// SPDX-FileCopyrightText: 2026 Numen Games S.L.
+// SPDX-License-Identifier: MIT
+//
+// /download — the platform's installable, one card per system, read from
+// @/data/downloads. The text states only what the platform's repository and the
+// installer's own notes support.
+import Layout from "@/layouts/Layout.astro";
+import PageHero from "@/components/PageHero.astro";
+import Icon from "@/components/Icon.astro";
+import { DOWNLOADS, downloadAction, PLATFORM_SOURCE_URL } from "@/data/downloads";
+
+const published = DOWNLOADS.some((d) => d.url);
+const link = "text-foreground underline underline-offset-4 hover:text-accent break-words";
+const h2 = "font-display text-2xl tracking-tight text-foreground sm:text-3xl";
+const box = "rounded-[6px] border border-border bg-card";
+const button = "flex min-h-[44px] w-full items-center justify-center gap-2 rounded-[6px] border px-4 font-mono text-xs uppercase tracking-[0.15em]";
+
+const get = [
+  ["Your own copy", "One package with the platform and the Node.js runtime it needs. There is no repository to clone."],
+  ["In your browser", "It runs on your computer and you use it in your web browser."],
+  ["No account on your own computer", "Opened from its icon, you come in as the owner."],
+  ["Your data in a folder of yours", "It is kept on your computer and copied before each update. Uninstalling keeps it."],
+  ["The source of what you run", "Each copy serves the source code of its own version."],
+];
+
+const requirements = [
+  ["Linux", "64-bit x86 (x64). Installs for your user, without root."],
+  ["Windows", "Windows 10 or 11, 64-bit (x64). Installs for your user, without administrator rights."],
+  ["macOS", "Coming soon."],
+];
+
+const faq = [
+  ["When can I download it?", "There is no date. Linux and Windows come first; macOS comes later."],
+  ["Do I need to install Node.js?", "No. The package brings its own."],
+  ["Do I need an account?", "Not on your own computer: opening Numinia from its icon signs you in as the owner."],
+  ["What happens when there is an update?", "Your data is copied first. If the new version does not start, the previous one comes back."],
+  ["Can I remove it and keep my data?", "Yes. Uninstalling removes the program and keeps your data."],
+];
+---
+
+<Layout
+  title="NWOS — Download"
+  description="Numinia on your own computer: the installable for Linux and Windows, macOS coming soon, and the public source code."
+  canonicalPath="/download"
+  activeNav=""
+>
+  <PageHero
+    label="Download"
+    title="Download Numinia"
+    description="The Numinia platform as an app on your own computer: an open source site you run yourself and open in your browser."
+  />
+
+  <div class="mx-auto flex max-w-[1100px] flex-col gap-16 px-6 pb-24 leading-relaxed text-muted-foreground">
+    <section aria-label="Downloads">
+      <p class="mb-6 max-w-xl">
+        {published
+          ? "Pick your system."
+          : "The installable version is not published yet. The first builds, for Linux and Windows, are in testing."}
+      </p>
+      <div class="grid gap-4 md:grid-cols-3">
+        {DOWNLOADS.map((d) => {
+          const action = downloadAction(d);
+          return (
+            <article data-os={d.id} class:list={[box, "flex flex-col items-center gap-4 p-6 text-center"]}>
+              <Icon name={d.icon} size={48} class="text-foreground" />
+              <h2 class={h2}>{d.name}</h2>
+              {(d.version || d.size) && <p class="font-mono text-xs">{[d.version, d.size].filter(Boolean).join(" · ")}</p>}
+              <div class="mt-auto w-full">
+                {action.enabled ? (
+                  <a href={action.href} class:list={[button, "border-teal text-foreground hover:bg-card-hover"]}>
+                    <Icon name="download-simple" size={16} />{action.label}
+                  </a>
+                ) : (
+                  <button type="button" disabled class:list={[button, "cursor-not-allowed border-dashed border-border text-muted-foreground"]}>
+                    {action.label}
+                  </button>
+                )}
+              </div>
+              {d.sha256 && <p class="w-full break-all font-mono text-[0.7rem]">SHA-256 {d.sha256}</p>}
+            </article>
+          );
+        })}
+      </div>
+    </section>
+
+    <section id="get">
+      <h2 class={h2}>What you get</h2>
+      {!published && <p class="mt-2 max-w-xl">What the first builds are designed to do. It may change before they are published.</p>}
+      <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+        {get.map(([title, text]) => (
+          <li class:list={[box, "p-5"]}>
+            <h3 class="mb-1 font-medium text-foreground">{title}</h3>
+            <p>{text}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="requirements">
+      <h2 class={h2}>Requirements</h2>
+      <dl class:list={[box, "mt-6 divide-y divide-border"]}>
+        {requirements.map(([os, text]) => (
+          <div class="flex flex-col gap-1 p-4 sm:flex-row sm:gap-4">
+            <dt class="shrink-0 font-medium text-foreground sm:w-32">{os}</dt>
+            <dd>{text}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+
+    <section id="faq">
+      <h2 class={h2}>Questions</h2>
+      <div class="mt-6 border-t border-border">
+        {faq.map(([q, a]) => (
+          <details class="border-b border-border">
+            <summary class="min-h-[44px] cursor-pointer py-3 text-foreground hover:text-accent">{q}</summary>
+            <p class="max-w-2xl pb-4">{a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section id="source">
+      <h2 class={h2}>Source code and licence</h2>
+      <div class="mt-4 flex max-w-2xl flex-col gap-3">
+        <p>
+          The platform's source code is public:{" "}
+          <a class={link} href={PLATFORM_SOURCE_URL}>numengames/numinia-platform on GitHub</a>.
+          {!published && " The installer is not part of it yet."}
+        </p>
+        <p>
+          Licences are declared per directory: applications AGPL-3.0-only, shared packages MIT, documentation CC-BY-4.0,
+          fixtures CC0-1.0; legal texts are reserved. The Numinia name and marks are not covered by those licences
+          (<a class={link} href={`${PLATFORM_SOURCE_URL}/blob/main/TRADEMARKS.md`}>trademarks</a>).
+        </p>
+        <p>
+          To run it from source you need Node.js 24 or later; the steps are in the{" "}
+          <a class={link} href={`${PLATFORM_SOURCE_URL}#readme`}>README</a>.
+        </p>
+      </div>
+    </section>
+  </div>
+</Layout>
